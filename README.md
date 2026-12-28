@@ -8,6 +8,7 @@
 | `orte.csv` | Postleitzahlen für die Umkreissuche (GeoNames, CC BY 4.0) |
 | `reise.json` | Punktkarte für die Reise aus Rumänien (Natural Earth, gemeinfrei) |
 | `schrift.woff2`, `qrcode.js` | Archivo (OFL), qrcode-generator (MIT) |
+| Tab `Zuhause gefunden` | Hunde aus früheren Jahren: Name, Text, Foto, dazu freiwillig Jahr, Alter damals, Text damals |
 | `pinwand/` | die erste Pinnwand, aufbewahrt |
 | `neu/` | leitet auf die Startseite weiter |
 
