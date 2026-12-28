@@ -1169,7 +1169,7 @@
    "Kinder": "",
    "Braucht Geduld": "",
    "Freisteller": "",
-   "Fotos": "",
+   "Fotos": "Xena.webp",
    "Video": "",
    "Paten gesucht": "",
    "Rasse": "",
@@ -1203,7 +1203,7 @@
    "Kinder": "",
    "Braucht Geduld": "",
    "Freisteller": "",
-   "Fotos": "",
+   "Fotos": "Sheepy.webp",
    "Video": "",
    "Paten gesucht": "",
    "Rasse": "",
@@ -1746,7 +1746,7 @@
   {
    "Name": "Nero",
    "Text": "Ein Zuhause bei Katzenkindern.",
-   "Foto": "",
+   "Foto": "zuhause-001-nero.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1755,7 +1755,7 @@
   {
    "Name": "Dalma",
    "Text": "Ein Platz mit ganz viel Herz für immer!",
-   "Foto": "",
+   "Foto": "zuhause-002-dalma.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1764,7 +1764,7 @@
   {
    "Name": "Belle",
    "Text": "Diese kleine Zaubermaus hat sich selbst in ihre Menschen verliebt und sie konnten nicht anders, als ihr ein Zuhause zu schenken. Clever eingefädelt, Belle. Euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-003-belle.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1773,7 +1773,7 @@
   {
    "Name": "Twinkle",
    "Text": "So ein schönes Heim wünscht man sich.",
-   "Foto": "",
+   "Foto": "zuhause-004-twinkle.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1782,7 +1782,7 @@
   {
    "Name": "Lucie",
    "Text": "Lucie durfte nun auch in ihre Familie einziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-005-lucie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1791,7 +1791,7 @@
   {
    "Name": "Ella",
    "Text": "Auch diese süße Maus durfte zu ihrer Familie ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-006-ella.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1800,7 +1800,7 @@
   {
    "Name": "Twaja",
    "Text": "Alles Gute auf dem Weg ins Leben!",
-   "Foto": "",
+   "Foto": "zuhause-007-twaja.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1809,7 +1809,7 @@
   {
    "Name": "Spotty",
    "Text": "Ein prächtiger Kerl und es war Liebe auf den ersten Blick. So wünschen wir uns das für unsere Schützlinge.",
-   "Foto": "",
+   "Foto": "zuhause-008-spotty.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1818,7 +1818,7 @@
   {
    "Name": "Tira",
    "Text": "Unser Riesen-Baby Tira hat ihren Platz gefunden! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-009-tira.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1827,7 +1827,7 @@
   {
    "Name": "Suna",
    "Text": "Wir wünschen unserem Sonnenschein Suna alles Gute in ihrer neuen Familie.",
-   "Foto": "",
+   "Foto": "zuhause-010-suna.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1836,7 +1836,7 @@
   {
    "Name": "Smilla",
    "Text": "Smilla hat den Start in ein neues Leben gefunden!",
-   "Foto": "",
+   "Foto": "zuhause-011-smilla.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1845,7 +1845,7 @@
   {
    "Name": "Tasia",
    "Text": "Eine tolle Entwicklung in kurzer Zeit, dank der Liebe und Geduld ihrer neuen Familie.",
-   "Foto": "",
+   "Foto": "zuhause-012-tasia.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1854,7 +1854,7 @@
   {
    "Name": "Teddy",
    "Text": "Auch Teddy ist in seiner neuen Familie gut angekommen. Alles Gute wünschen wir euch!",
-   "Foto": "",
+   "Foto": "zuhause-013-teddy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1863,7 +1863,7 @@
   {
    "Name": "Tara",
    "Text": "Die bezaubernde Tara hat ein schönes Zuhause gefunden! Wir wünschen euch nur das Beste!",
-   "Foto": "",
+   "Foto": "zuhause-014-tara.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1872,7 +1872,7 @@
   {
    "Name": "Thunder",
    "Text": "Wir wünschen der kleinen Thunder nur das Beste! Alles Gute, kleine Maus!",
-   "Foto": "",
+   "Foto": "zuhause-015-thunder.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1881,7 +1881,7 @@
   {
    "Name": "Snoopy",
    "Text": "Snoopy hat auch seine Familie gefunden. Wir wünschen alles erdenklich Gute euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-016-snoopy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1890,7 +1890,7 @@
   {
    "Name": "Sky",
    "Text": "Hat ein Traumzuhause gefunden!",
-   "Foto": "",
+   "Foto": "zuhause-017-sky.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1899,7 +1899,7 @@
   {
    "Name": "Summer",
    "Text": "Summer hat eine neue Familie gefunden, bei der es ihr sehr gut geht. Alles Gute, du süße Maus!",
-   "Foto": "",
+   "Foto": "zuhause-018-summer.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1908,7 +1908,7 @@
   {
    "Name": "Sissi",
    "Text": "",
-   "Foto": "",
+   "Foto": "zuhause-019-sissi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1917,7 +1917,7 @@
   {
    "Name": "Simba",
    "Text": "Ein Traumzuhause, wir wünschen dir alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-020-simba.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1926,7 +1926,7 @@
   {
    "Name": "Shiva",
    "Text": "Wir wünschen dir ein glückliches und erfülltes langes Hundeleben!",
-   "Foto": "",
+   "Foto": "zuhause-021-shiva.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1935,7 +1935,7 @@
   {
    "Name": "Simba",
    "Text": "Der süße Simba darf auch endlich ankommen. Alles Gute wünschen wir euch!",
-   "Foto": "",
+   "Foto": "zuhause-022-simba.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1944,7 +1944,7 @@
   {
    "Name": "Shiva",
    "Text": "Shiva hat ein tolles Zuhause gefunden! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-023-shiva.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1953,7 +1953,7 @@
   {
    "Name": "Sally",
    "Text": "Eine tolle Familie und Zuhause für immer!",
-   "Foto": "",
+   "Foto": "zuhause-024-sally.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1962,7 +1962,7 @@
   {
    "Name": "Sammy",
    "Text": "Sammy durfte bereits in seine neue Familie ziehen. Alles Gute, kleiner Schatz!",
-   "Foto": "",
+   "Foto": "zuhause-025-sammy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1971,7 +1971,7 @@
   {
    "Name": "Lou",
    "Text": "Dieser kleine Schatz hat ihr Zuhause gefunden. Alles Liebe und Gute euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-026-lou.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1980,7 +1980,7 @@
   {
    "Name": "Rony",
    "Text": "Ein tolles Zuhause mit viel Bewegung, ganz nach seinem Geschmack!",
-   "Foto": "",
+   "Foto": "zuhause-027-rony.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1989,7 +1989,7 @@
   {
    "Name": "Roxy",
    "Text": "Ein traumhaftes Zuhause mit ganz viel Spielzeug für einen spielbegeisterten Hund!",
-   "Foto": "",
+   "Foto": "zuhause-028-roxy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -1998,7 +1998,7 @@
   {
    "Name": "Rosie",
    "Text": "Anfangs eher zurückhaltend, hat sie in der neuen Familie ihr Glück gefunden!",
-   "Foto": "",
+   "Foto": "zuhause-029-rosie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2007,7 +2007,7 @@
   {
    "Name": "Ruby",
    "Text": "Diesem kleinen Racker wird es in seiner neuen Familie sicher gut gehen! Alles Gute euch vieren!",
-   "Foto": "",
+   "Foto": "zuhause-030-ruby.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2016,7 +2016,7 @@
   {
    "Name": "Rudi",
    "Text": "Klein-Rudi hat jetzt auch eine eigene Familie! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-031-rudi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2025,7 +2025,7 @@
   {
    "Name": "Ronja",
    "Text": "Eine sanfte Riesin hat einen Platz für immer!",
-   "Foto": "",
+   "Foto": "zuhause-032-ronja.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2034,7 +2034,7 @@
   {
    "Name": "Ryan",
    "Text": "Er ist gut angekommen und entwickelt sich prima. Weiter so.",
-   "Foto": "",
+   "Foto": "zuhause-033-ryan.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2043,7 +2043,7 @@
   {
    "Name": "Robby",
    "Text": "Dieser kleine Kerl hat ein tolles Zuhause gefunden.",
-   "Foto": "",
+   "Foto": "zuhause-034-robby.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2052,7 +2052,7 @@
   {
    "Name": "River",
    "Text": "Von der Straße in ein Zuhause mit viel Platz zum Toben.",
-   "Foto": "",
+   "Foto": "zuhause-035-river.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2061,7 +2061,7 @@
   {
    "Name": "Pico",
    "Text": "Pico hat ein wunderbares neues Zuhause gefunden. Wir wünschen ihm und seinem neuen Frauchen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-036-pico.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2070,7 +2070,7 @@
   {
    "Name": "Poky",
    "Text": "Eine ganz große Chance auf ein super Hundeleben!",
-   "Foto": "",
+   "Foto": "zuhause-037-poky.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2079,7 +2079,7 @@
   {
    "Name": "Perry",
    "Text": "Ein kleiner taffer Kerl, der seiner Familie schon jetzt viel Freude bereitet. Gut gemacht!",
-   "Foto": "",
+   "Foto": "zuhause-038-perry.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2088,7 +2088,7 @@
   {
    "Name": "Orlando",
    "Text": "Auch junge Besitzer haben die Chance auf einen tollen Hund verdient und beweisen, ein super Zuhause zu sein.",
-   "Foto": "",
+   "Foto": "zuhause-039-orlando.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2097,7 +2097,7 @@
   {
    "Name": "Paula",
    "Text": "Paula hat ein ganz tolles Frauchen gefunden! Wir freuen uns so sehr für die kleine Maus!",
-   "Foto": "",
+   "Foto": "zuhause-040-paula.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2106,7 +2106,7 @@
   {
    "Name": "Paco",
    "Text": "",
-   "Foto": "",
+   "Foto": "zuhause-041-paco.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2115,7 +2115,7 @@
   {
    "Name": "Peanut",
    "Text": "Ein kleiner schüchterner Kerl hat eine beste Freundin gefunden!",
-   "Foto": "",
+   "Foto": "zuhause-042-peanut.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2124,7 +2124,7 @@
   {
    "Name": "Pecan",
    "Text": "Pecan hat ein Traumzuhause gefunden! Wir wünschen alles, alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-043-pecan.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2133,7 +2133,7 @@
   {
    "Name": "Nero",
    "Text": "Unser süßer Nero hat ein schönes neues Zuhause gefunden! Alles Gute, Großer!",
-   "Foto": "",
+   "Foto": "zuhause-044-nero.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2142,7 +2142,7 @@
   {
    "Name": "Peaches",
    "Text": "Die clevere Peaches durfte auch in ihr neues Heim. Für Peaches und ihre neue Familie wünschen wir alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-045-peaches.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2151,7 +2151,7 @@
   {
    "Name": "Norbert",
    "Text": "Er ist glücklich, was will man mehr.",
-   "Foto": "",
+   "Foto": "zuhause-046-norbert.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2160,7 +2160,7 @@
   {
    "Name": "Nero",
    "Text": "Seine Pflegestelle konnte sich nicht mehr von ihm trennen :)",
-   "Foto": "",
+   "Foto": "zuhause-047-nero.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2169,7 +2169,7 @@
   {
    "Name": "Molly",
    "Text": "Das kleine Lockenköpfchen ist glücklich und zufrieden in ihrem neuen Zuhause.",
-   "Foto": "",
+   "Foto": "zuhause-048-molly.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2178,7 +2178,7 @@
   {
    "Name": "Nelson",
    "Text": "Nelson hat eine großartige neue Familie gefunden. Das war Liebe auf den ersten Blick. Wir wünschen ihm und seiner neuen Familie alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-049-nelson.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2187,7 +2187,7 @@
   {
    "Name": "Minna",
    "Text": "Minna-Maus durfte in ihr neues Zuhause ziehen. Mit ihrer neuen tierischen großen Schwester kann sie beruhigt in ihr neues Leben starten. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-050-minna.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2196,7 +2196,7 @@
   {
    "Name": "Mex",
    "Text": "Mex hat ein wunderbares Zuhause gefunden. Ihm wird es sicherlich gut gehen. Alles Gute, Großer!",
-   "Foto": "",
+   "Foto": "zuhause-051-mex.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2205,7 +2205,7 @@
   {
    "Name": "Mica",
    "Text": "Sie hat es ihrem Herrchen nicht leicht gemacht, aber dranbleiben zahlt sich aus. Super!",
-   "Foto": "",
+   "Foto": "zuhause-052-mica.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2214,7 +2214,7 @@
   {
    "Name": "Mia",
    "Text": "Die kleine Zuckerschnute Mia durfte gestern in ihr neues Zuhause ziehen. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-053-mia.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2223,7 +2223,7 @@
   {
    "Name": "Mico",
    "Text": "Unser Hofhund Mico hat auch endlich das passende Zuhause gefunden. Alles Gute für sein neues Zuhause.",
-   "Foto": "",
+   "Foto": "zuhause-054-mico.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2232,7 +2232,7 @@
   {
    "Name": "Milo",
    "Text": "Kampfschmuser Milo durfte auch in sein neues Leben ziehen. Wir wünschen dir dafür alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-055-milo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2241,7 +2241,7 @@
   {
    "Name": "Messie",
    "Text": "Er hat die Herzen seiner Pflegestelle erobert!",
-   "Foto": "",
+   "Foto": "zuhause-056-messie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2250,7 +2250,7 @@
   {
    "Name": "Molly",
    "Text": "Eine eigene Familie. Wir wünschen dir alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-057-molly.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2259,7 +2259,7 @@
   {
    "Name": "Melina",
    "Text": "Endlich hat sie ihr Glück gefunden und konnte dank der Pflege und Fürsorge in ihrer Pflegefamilie gesund vermittelt werden.",
-   "Foto": "",
+   "Foto": "zuhause-058-melina.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2268,7 +2268,7 @@
   {
    "Name": "Max",
    "Text": "Ein tolles Zuhause bei einer tollen Familie. Alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-059-max.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2277,7 +2277,7 @@
   {
    "Name": "Marlo",
    "Text": "Der kleine Schatz hat auch sein Für-immer-Zuhause gefunden. Alles Liebe dir!",
-   "Foto": "",
+   "Foto": "zuhause-060-marlo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2286,7 +2286,7 @@
   {
    "Name": "Manni",
    "Text": "Er hat eine tolle Familie gefunden, wir wünschen dir alles erdenklich Gute.",
-   "Foto": "",
+   "Foto": "zuhause-061-manni.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2295,7 +2295,7 @@
   {
    "Name": "Malou",
    "Text": "Malou darf jetzt auch richtig ins Leben starten! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-062-malou.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2304,7 +2304,7 @@
   {
    "Name": "Maggie",
    "Text": "Wer sie erst mal bei sich hat, gibt sie nicht wieder her.",
-   "Foto": "",
+   "Foto": "zuhause-063-maggie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2313,7 +2313,7 @@
   {
    "Name": "Maggy",
    "Text": "Maggy hat ein tolles Zuhause gefunden! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-064-maggy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2322,7 +2322,7 @@
   {
    "Name": "Maggy",
    "Text": "Wirbelwind Maggy hat eine wunderbare Familie gefunden! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-065-maggy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2331,7 +2331,7 @@
   {
    "Name": "Maila",
    "Text": "Unsere Welpen dürfen in ihrem neuen Zuhause ankommen. Wir freuen uns!",
-   "Foto": "",
+   "Foto": "zuhause-066-maila.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2340,7 +2340,7 @@
   {
    "Name": "Maja",
    "Text": "Die süße Maja durfte in ihr neues Zuhause ziehen! Alles Gute, kleine Maus!",
-   "Foto": "",
+   "Foto": "zuhause-067-maja.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2349,7 +2349,7 @@
   {
    "Name": "Maggi",
    "Text": "Dieses kleine Geschöpf durfte auch in ihre Familie ziehen. Alles Gute, kleine Maus!",
-   "Foto": "",
+   "Foto": "zuhause-068-maggi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2358,7 +2358,7 @@
   {
    "Name": "Mailo",
    "Text": "Ein liebevolles Zuhause mit Hundeerfahrung, perfekt für den Dickkopf!",
-   "Foto": "",
+   "Foto": "zuhause-069-mailo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2367,7 +2367,7 @@
   {
    "Name": "Luna",
    "Text": "Die süße kleine Luna darf mit voller Freude und einer tollen Familie in ihr neues Leben starten. Alles Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-070-luna.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2376,7 +2376,7 @@
   {
    "Name": "Lupi",
    "Text": "Der Sprung ins neue Leben ist gelungen!",
-   "Foto": "",
+   "Foto": "zuhause-071-lupi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2385,7 +2385,7 @@
   {
    "Name": "Lucky",
    "Text": "So viel Glück muss man haben und du hast es mehr als verdient!",
-   "Foto": "",
+   "Foto": "zuhause-072-lucky.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2394,7 +2394,7 @@
   {
    "Name": "Luna",
    "Text": "Ein tolles Zuhause mit Menschen, die wissen, was ein Schäferhund braucht.",
-   "Foto": "",
+   "Foto": "zuhause-073-luna.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2403,7 +2403,7 @@
   {
    "Name": "Luan",
    "Text": "Dieser Traumhund hat auch seine Familie gefunden, wo er von der ersten Sekunde an geliebt wurde. Alles Gute, Süßer!",
-   "Foto": "",
+   "Foto": "zuhause-074-luan.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2412,7 +2412,7 @@
   {
    "Name": "Lotta",
    "Text": "Für jeden Hund gibt es den richtigen Menschen und hier stimmt einfach alles.",
-   "Foto": "",
+   "Foto": "zuhause-075-lotta.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2421,7 +2421,7 @@
   {
    "Name": "Loubär",
    "Text": "Diese tolle Schäferhündin hat ein Zuhause mit Kindern gefunden.",
-   "Foto": "",
+   "Foto": "zuhause-076-loubaer.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2430,7 +2430,7 @@
   {
    "Name": "Lou",
    "Text": "In einem Zuhause angekommen. Alles Liebe dir!",
-   "Foto": "",
+   "Foto": "zuhause-077-lou.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2439,7 +2439,7 @@
   {
    "Name": "Luana",
    "Text": "Unsere Welpen dürfen in ihrem neuen Zuhause ankommen. Wir freuen uns!",
-   "Foto": "",
+   "Foto": "zuhause-078-luana.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2448,7 +2448,7 @@
   {
    "Name": "Louni",
    "Text": "Endlich eine eigene Traumfamilie!",
-   "Foto": "",
+   "Foto": "zuhause-079-louni.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2457,7 +2457,7 @@
   {
    "Name": "Lola",
    "Text": "Lola hat ein tolles neues Zuhause gefunden! Alles Gute, kleine Maus!",
-   "Foto": "",
+   "Foto": "zuhause-080-lola.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2466,7 +2466,7 @@
   {
    "Name": "Luis",
    "Text": "Senior Luis darf seine goldenen Zeiten noch in einer wunderbaren Familie verbringen. Alles Gute, Opi!",
-   "Foto": "",
+   "Foto": "zuhause-081-luis.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2475,7 +2475,7 @@
   {
    "Name": "Lotta",
    "Text": "Wir wünschen der kleinen Lotta und ihrer neuen Familie alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-082-lotta.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2484,7 +2484,7 @@
   {
    "Name": "Lockey und Gracie",
    "Text": "Wie durch ein Wunder dürfen beide zusammenbleiben, in ihrer neuen Familie. Happy End!",
-   "Foto": "",
+   "Foto": "zuhause-083-lockey-und-gracie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2493,7 +2493,7 @@
   {
    "Name": "Liza",
    "Text": "Auch diese kleine Zuckermaus hat ihr Zuhause gefunden! Alles Liebe euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-084-liza.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2502,7 +2502,7 @@
   {
    "Name": "Lizzy",
    "Text": "Nach einer harten Zeit auf der Straße nun eine neue Chance auf ein wunderbares Leben!",
-   "Foto": "",
+   "Foto": "zuhause-085-lizzy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2511,7 +2511,7 @@
   {
    "Name": "Liselotte",
    "Text": "Liselotte hat ein wunderbares Zuhause gefunden! Alles Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-086-liselotte.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2520,7 +2520,7 @@
   {
    "Name": "Lexa",
    "Text": "Lexa hat ein schönes neues Zuhause gefunden. Wir wünschen ihr und ihrer Familie alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-087-lexa.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2529,7 +2529,7 @@
   {
    "Name": "Lina",
    "Text": "Die kleine Lina hat ein neues Zuhause gefunden. Alles Gute für Lina und ihre neue Familie.",
-   "Foto": "",
+   "Foto": "zuhause-088-lina.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2538,7 +2538,7 @@
   {
    "Name": "Lilly",
    "Text": "Lilly (jetzt Ronja) hat eine tolle Familie gefunden. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-089-lilly.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2547,7 +2547,7 @@
   {
    "Name": "Lina",
    "Text": "Nach einer langen Wartezeit in Rumänien hat sie nun ihr Traumzuhause gefunden.",
-   "Foto": "",
+   "Foto": "zuhause-090-lina.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2556,7 +2556,7 @@
   {
    "Name": "Linda",
    "Text": "Diese reizende Dame hat ihr Traumzuhause nach langem Suchen nun doch noch gefunden. Wir freuen uns riesig und wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-091-linda.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2565,7 +2565,7 @@
   {
    "Name": "Lilith",
    "Text": "Lilith hat ein schönes Zuhause gefunden. Alles Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-092-lilith.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2574,7 +2574,7 @@
   {
    "Name": "Lisa",
    "Text": "Unsere Springmaus Lisa hat ein wunderbares Zuhause gefunden! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-093-lisa.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2583,7 +2583,7 @@
   {
    "Name": "Leonie",
    "Text": "Leonie (jetzt Katy) hat ihr Traumzuhause gefunden. Kleine süße Maus, alles erdenklich Gute euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-094-leonie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2592,7 +2592,7 @@
   {
    "Name": "Leo",
    "Text": "Es gibt doch Menschen, denen man vertrauen kann. Viel Glück, Leo!",
-   "Foto": "",
+   "Foto": "zuhause-095-leo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2601,7 +2601,7 @@
   {
    "Name": "Lennox",
    "Text": "Endlich hat jemand das wahre Wesen dieses großartigen Hundes entdeckt.",
-   "Foto": "",
+   "Foto": "zuhause-096-lennox.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2610,7 +2610,7 @@
   {
    "Name": "Lani",
    "Text": "Endlich ein liebevolles Zuhause für immer!",
-   "Foto": "",
+   "Foto": "zuhause-097-lani.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2619,7 +2619,7 @@
   {
    "Name": "Leni",
    "Text": "Nach anfänglichen Schwierigkeiten, sich in unserer Welt zurechtzufinden, taut Leni in ihrem neuen Zuhause so richtig auf. Endlich im neuen Leben angekommen. Viel Glück, Große!",
-   "Foto": "",
+   "Foto": "zuhause-098-leni.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2628,7 +2628,7 @@
   {
    "Name": "Lizzy",
    "Text": "Auch Lizzy ist endlich angekommen. Viel Glück, kleine Maus!",
-   "Foto": "",
+   "Foto": "zuhause-099-lizzy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2637,7 +2637,7 @@
   {
    "Name": "Kora",
    "Text": "Die süße Kora hat jetzt auch ihre eigene Familie. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-100-kora.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2646,7 +2646,7 @@
   {
    "Name": "Leila",
    "Text": "Diese kleine Zuckerschnute hat zum Glück ganz schnell ein Zuhause gefunden. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-101-leila.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2655,7 +2655,7 @@
   {
    "Name": "Larissa",
    "Text": "Kleiner Wirbelwind. Du hast eine tolle Familie gefunden!",
-   "Foto": "",
+   "Foto": "zuhause-102-larissa.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2664,7 +2664,7 @@
   {
    "Name": "Kiras Welpen",
    "Text": "All diese süßen Welpen sind nun schon so groß und durften in ihre neuen Familien ziehen. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-103-kiras-welpen.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2673,7 +2673,7 @@
   {
    "Name": "Leni",
    "Text": "Die Schönheit hat ihr Zuhause gefunden. Alles Liebe und Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-104-leni.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2682,7 +2682,7 @@
   {
    "Name": "Kiki",
    "Text": "Unser Wirbelwind hat eine super aktive und freundliche Familie für immer gefunden.",
-   "Foto": "",
+   "Foto": "zuhause-105-kiki.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2691,7 +2691,7 @@
   {
    "Name": "Kira",
    "Text": "Unsere tapfere Mama durfte nun endlich in ihrer neuen Familie ankommen. Alles Gute, Kira!",
-   "Foto": "",
+   "Foto": "zuhause-106-kira.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2700,7 +2700,7 @@
   {
    "Name": "Kiana",
    "Text": "Ein Zuhause bei tollen Menschen und einem seelenverwandten Hund.",
-   "Foto": "",
+   "Foto": "zuhause-107-kiana.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2709,7 +2709,7 @@
   {
    "Name": "Karina",
    "Text": "Kaum hier, da war sie auch schon wieder weg. Toll. Wir freuen uns für dich!",
-   "Foto": "",
+   "Foto": "zuhause-108-karina.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2718,7 +2718,7 @@
   {
    "Name": "Kenai",
    "Text": "Unser hübscher Kenai darf endlich in seine eigene Familie ziehen. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-109-kenai.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2727,7 +2727,7 @@
   {
    "Name": "Juma",
    "Text": "Die kleine Juma hat eine tolle Familie gefunden! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-110-juma.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2736,7 +2736,7 @@
   {
    "Name": "Junior",
    "Text": "Ein tolles Zuhause mit ganz viel Liebe.",
-   "Foto": "",
+   "Foto": "zuhause-111-junior.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2745,7 +2745,7 @@
   {
    "Name": "Julia",
    "Text": "Trotz ihrer Schüchternheit ging es schnell und es wird ihr in ihrem neuen Zuhause an nichts fehlen.",
-   "Foto": "",
+   "Foto": "zuhause-112-julia.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2754,7 +2754,7 @@
   {
    "Name": "Kaleo",
    "Text": "Auch er hat sein Traumzuhause gefunden!",
-   "Foto": "",
+   "Foto": "zuhause-113-kaleo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2763,7 +2763,7 @@
   {
    "Name": "Kaja",
    "Text": "Hat ein Zuhause bei den Bremer Stadtmusikanten :)",
-   "Foto": "",
+   "Foto": "zuhause-114-kaja.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2772,7 +2772,7 @@
   {
    "Name": "Jimmy",
    "Text": "Traumhaft, ein Zuhause als Zweithund und die beiden verstehen sich großartig.",
-   "Foto": "",
+   "Foto": "zuhause-115-jimmy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2781,7 +2781,7 @@
   {
    "Name": "Kara",
    "Text": "Ein tolles, aufregendes Leben erwartet dich in deinem neuen Zuhause. Du wirst es gut haben.",
-   "Foto": "",
+   "Foto": "zuhause-116-kara.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2790,7 +2790,7 @@
   {
    "Name": "Jessy",
    "Text": "Großer Hund, großes Herz, große Liebe!",
-   "Foto": "",
+   "Foto": "zuhause-117-jessy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2799,7 +2799,7 @@
   {
    "Name": "Joe",
    "Text": "Joe hat ein wunderbares neues Zuhause gefunden. Wir wünschen ihm und seiner Familie alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-118-joe.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2808,7 +2808,7 @@
   {
    "Name": "Joker",
    "Text": "Joker darf auch endlich ankommen! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-119-joker.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2817,7 +2817,7 @@
   {
    "Name": "Jerry",
    "Text": "Ein fröhliches Rudel aus Hunden, Katzen und Menschen!",
-   "Foto": "",
+   "Foto": "zuhause-120-jerry.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2826,7 +2826,7 @@
   {
    "Name": "Judy",
    "Text": "Ein tolles Zuhause mit einer konsequenten Erziehung und gaaanz viel Liebe.",
-   "Foto": "",
+   "Foto": "zuhause-121-judy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2835,7 +2835,7 @@
   {
    "Name": "Jini",
    "Text": "Auch Jini hat eine tolle Familie gefunden! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-122-jini.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2844,7 +2844,7 @@
   {
    "Name": "Jazz",
    "Text": "Nach kurzer Überlegung will die Familie sie nicht mehr hergeben. Ist noch etwas Arbeit, aber sie ist es wert. Versprochen!",
-   "Foto": "",
+   "Foto": "zuhause-123-jazz.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2853,7 +2853,7 @@
   {
    "Name": "Jessy",
    "Text": "Jessy ist die erste aus unserem J-Clan, die in ihre Familie ziehen darf! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-124-jessy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2862,7 +2862,7 @@
   {
    "Name": "Jax",
    "Text": "Tja, Jax ist ein mega ängstlicher Hund. In seiner Pflegefamilie fasste er langsam Vertrauen. Die Pflegefamilie beschloss, diesen wunderbaren Kerl bei sich zu behalten.",
-   "Foto": "",
+   "Foto": "zuhause-125-jax.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2871,7 +2871,7 @@
   {
    "Name": "Jason",
    "Text": "Der bildhübsche Jason hat auch eine Familie gefunden. Wir wünschen euch alles Gute, kleiner Schatz!",
-   "Foto": "",
+   "Foto": "zuhause-126-jason.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2880,7 +2880,7 @@
   {
    "Name": "Gugi",
    "Text": "Gugi ist nun von seiner WG mit seinem Kumpel Blue zu seiner eigenen Familie gezogen. Alles Gute auch von deinem besten Freund Blue!",
-   "Foto": "",
+   "Foto": "zuhause-127-gugi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2889,7 +2889,7 @@
   {
    "Name": "Jackson",
    "Text": "Der kleine Jackson hat sich in die Herzen seiner Menschen geschlichen.",
-   "Foto": "",
+   "Foto": "zuhause-128-jackson.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2898,7 +2898,7 @@
   {
    "Name": "Günther",
    "Text": "Günther hat ein ganz tolles Zuhause gefunden. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-129-guenther.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2907,7 +2907,7 @@
   {
    "Name": "Henry",
    "Text": "Henry hat eine neue Familie! Alles Gute wünschen wir.",
-   "Foto": "",
+   "Foto": "zuhause-130-henry.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2916,7 +2916,7 @@
   {
    "Name": "Hope",
    "Text": "Hope hat ein tolles Zuhause gefunden! Alles Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-131-hope.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2925,7 +2925,7 @@
   {
    "Name": "Holly",
    "Text": "Holly freut sich schon tierisch auf ihre neue Familie. Alles Gute für die kleine Maus!",
-   "Foto": "",
+   "Foto": "zuhause-132-holly.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2934,7 +2934,7 @@
   {
    "Name": "Linn",
    "Text": "Diese Maus braucht und ist eine echte Herausforderung. Der perfekte Mensch war schnell gefunden. Wir freuen uns so für dich.",
-   "Foto": "",
+   "Foto": "zuhause-133-linn.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2943,7 +2943,7 @@
   {
    "Name": "Zwei Geschwister",
    "Text": "Die beiden Geschwister haben einen tollen Platz in ihren eigenen Familien gefunden, wo jeder die Nummer 1 ist.",
-   "Foto": "",
+   "Foto": "zuhause-134-zwei-geschwister.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2952,7 +2952,7 @@
   {
    "Name": "Ginny",
    "Text": "Die Herzen der Pflegestelle erobert. Gut gemacht!",
-   "Foto": "",
+   "Foto": "zuhause-135-ginny.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2961,7 +2961,7 @@
   {
    "Name": "Ginger",
    "Text": "Unser großer kleiner Mann hat auch ein neues Zuhause gefunden. Alles Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-136-ginger.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2970,7 +2970,7 @@
   {
    "Name": "Grey",
    "Text": "Sein ruhiges Wesen passt super mit seiner neuen Familie zusammen.",
-   "Foto": "",
+   "Foto": "zuhause-137-grey.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2979,7 +2979,7 @@
   {
    "Name": "Gismo",
    "Text": "Gismo hat schnell ein neues Zuhause gefunden. Alles Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-138-gismo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2988,7 +2988,7 @@
   {
    "Name": "Frida",
    "Text": "Nach langer Zeit hat auch Frida ihren Menschen gefunden!",
-   "Foto": "",
+   "Foto": "zuhause-139-frida.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -2997,7 +2997,7 @@
   {
    "Name": "Gonzo",
    "Text": "Dieser hübsche Rüde hat seinen Platz in einer neuen Familie gefunden! Alles Gute wünschen wir!",
-   "Foto": "",
+   "Foto": "zuhause-140-gonzo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3006,7 +3006,7 @@
   {
    "Name": "Frieda",
    "Text": "Die \"kleine\" Frieda hat eine neue Familie gefunden. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-141-frieda.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3015,7 +3015,7 @@
   {
    "Name": "Fritz",
    "Text": "So schnell kann es gehen. Toll, wenn es Liebe auf den ersten Blick ist.",
-   "Foto": "",
+   "Foto": "zuhause-142-fritz.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3024,7 +3024,7 @@
   {
    "Name": "Foxterrier-Welpen",
    "Text": "Alle Welpen konnten in eine neue Familie. Alles Gute euch kleinen Rackern!",
-   "Foto": "",
+   "Foto": "zuhause-143-foxterrier-welpen.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3033,7 +3033,7 @@
   {
    "Name": "Frida",
    "Text": "... hat ihre Traumfamilie gefunden.",
-   "Foto": "",
+   "Foto": "zuhause-144-frida.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3042,7 +3042,7 @@
   {
    "Name": "Freddy",
    "Text": "Der kleine Frechdachs hat eine neue Familie gefunden. Wir wünschen ihm und seiner Familie alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-145-freddy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3051,7 +3051,7 @@
   {
    "Name": "Finja",
    "Text": "Unsere Welpen dürfen in ihrem neuen Zuhause ankommen. Wir freuen uns!",
-   "Foto": "",
+   "Foto": "zuhause-146-finja.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3060,7 +3060,7 @@
   {
    "Name": "Dolly",
    "Text": "Die Kleine ist hin und weg von ihrer Familie, wir freuen uns.",
-   "Foto": "",
+   "Foto": "zuhause-147-dolly.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3069,7 +3069,7 @@
   {
    "Name": "Finnlay",
    "Text": "Finnlay, jetzt Findus, hat wahrscheinlich ein annähernd perfektes Hundeleben. Alles Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-148-finnlay.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3078,7 +3078,7 @@
   {
    "Name": "Flash",
    "Text": "Tolles Zuhause, tolle Familie und Mama gleich nebenbei.",
-   "Foto": "",
+   "Foto": "zuhause-149-flash.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3087,7 +3087,7 @@
   {
    "Name": "Flory",
    "Text": "Flory darf nun endlich gute Erfahrungen mit Menschen machen.",
-   "Foto": "",
+   "Foto": "zuhause-150-flory.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3096,7 +3096,7 @@
   {
    "Name": "Fetita",
    "Text": "Eine bezaubernde Familie für einen bezaubernden Hund!",
-   "Foto": "",
+   "Foto": "zuhause-151-fetita.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3105,7 +3105,7 @@
   {
    "Name": "Flinn",
    "Text": "Eine tolle Familie und eine neue beste Freundin.",
-   "Foto": "",
+   "Foto": "zuhause-152-flinn.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3114,7 +3114,7 @@
   {
    "Name": "Feli",
    "Text": "... ist angekommen!",
-   "Foto": "",
+   "Foto": "zuhause-153-feli.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3123,7 +3123,7 @@
   {
    "Name": "Fee",
    "Text": "Die süße Maus hat die perfekte Familie für sich gefunden! Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-154-fee.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3132,7 +3132,7 @@
   {
    "Name": "Elsa",
    "Text": "Ein Paradies für Hunde erwartet dich. Alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-155-elsa.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3141,7 +3141,7 @@
   {
    "Name": "Fay",
    "Text": "Die hübsche Fay darf endlich in ihrem Zuhause ankommen. Alles Gute für dich!",
-   "Foto": "",
+   "Foto": "zuhause-156-fay.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3150,7 +3150,7 @@
   {
    "Name": "Fanny",
    "Text": "Kleine Draufgängerin. Sie ist gut im neuen Zuhause angekommen.",
-   "Foto": "",
+   "Foto": "zuhause-157-fanny.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3159,7 +3159,7 @@
   {
    "Name": "Deyam",
    "Text": "Deyam (jetzt Max) hat sein Traumzuhause gefunden. Kleiner Schatz, dir und deiner tollen Familie alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-158-deyam.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3168,7 +3168,7 @@
   {
    "Name": "Duana",
    "Text": "Unsere Welpen dürfen in ihrem neuen Zuhause ankommen. Wir freuen uns!",
-   "Foto": "",
+   "Foto": "zuhause-159-duana.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3177,7 +3177,7 @@
   {
    "Name": "Dojan",
    "Text": "Ein Zuhause bei liebevollen Menschen, die ihm eine echte Chance geben.",
-   "Foto": "",
+   "Foto": "zuhause-160-dojan.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3186,7 +3186,7 @@
   {
    "Name": "Ebby",
    "Text": "",
-   "Foto": "",
+   "Foto": "zuhause-161-ebby.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3195,7 +3195,7 @@
   {
    "Name": "Eloise",
    "Text": "Auch unsere schüchterne Zuckermaus hat nun endlich das perfekte Zuhause gefunden, in dem sie sich von Anfang an sichtlich wohlfühlt.",
-   "Foto": "",
+   "Foto": "zuhause-162-eloise.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3204,7 +3204,7 @@
   {
    "Name": "Dina",
    "Text": "Dina darf endlich ankommen! Alles Gute für dich, Süße!",
-   "Foto": "",
+   "Foto": "zuhause-163-dina.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3213,7 +3213,7 @@
   {
    "Name": "Elsa",
    "Text": "Ein tolles Zuhause, bei dem sie die Zeit hat, Vertrauen aufzubauen.",
-   "Foto": "",
+   "Foto": "zuhause-164-elsa.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3222,7 +3222,7 @@
   {
    "Name": "Dexter",
    "Text": "Der hübsche Dexter hat ein neues Zuhause gefunden! Alles Gute wünschen wir euch!",
-   "Foto": "",
+   "Foto": "zuhause-165-dexter.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3231,7 +3231,7 @@
   {
    "Name": "Cookie",
    "Text": "In der Pflegestelle aufgetaut, hat er seine Traumfamilie auch noch gefunden. Manchmal braucht ein Hund eben etwas Zeit.",
-   "Foto": "",
+   "Foto": "zuhause-166-cookie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3240,7 +3240,7 @@
   {
    "Name": "Chico",
    "Text": "Blickfang Chico lebt nun auch in seiner neuen Familie. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-167-chico.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3249,7 +3249,7 @@
   {
    "Name": "Cleo",
    "Text": "Auch die hübsche Cleo darf in ihrem Zuhause ankommen! Alles Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-168-cleo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3258,7 +3258,7 @@
   {
    "Name": "Cara",
    "Text": "Für jeden Hund findet sich die richtige Familie. So viel Glück wie Cara sollte jeder Hund haben.",
-   "Foto": "",
+   "Foto": "zuhause-169-cara.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3267,7 +3267,7 @@
   {
    "Name": "Candy",
    "Text": "Auch Candy hat ein passendes Zuhause gefunden! Alles Gute, kleine Maus!",
-   "Foto": "",
+   "Foto": "zuhause-170-candy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3276,7 +3276,7 @@
   {
    "Name": "Candy",
    "Text": "",
-   "Foto": "",
+   "Foto": "zuhause-171-candy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3285,7 +3285,7 @@
   {
    "Name": "Boris",
    "Text": "Einen Platz zum Schmusen für den Kuschelbären.",
-   "Foto": "",
+   "Foto": "zuhause-172-boris.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3294,7 +3294,7 @@
   {
    "Name": "Brandy",
    "Text": "Die süße Maus hat auch ein super Zuhause gefunden.",
-   "Foto": "",
+   "Foto": "zuhause-173-brandy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3303,7 +3303,7 @@
   {
    "Name": "Bibi",
    "Text": "Sie hat auch ihr Zuhause gefunden, wir wünschen euch alles erdenklich Gute!",
-   "Foto": "",
+   "Foto": "zuhause-174-bibi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3312,7 +3312,7 @@
   {
    "Name": "Brain",
    "Text": "Der hübsche Brain darf nun einen neuen Lebensabschnitt in einer neuen Familie erleben. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-175-brain.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3321,7 +3321,7 @@
   {
    "Name": "Blacky",
    "Text": "Auch diese Zaubermaus hat ihr Für-immer-Zuhause gefunden!",
-   "Foto": "",
+   "Foto": "zuhause-176-blacky.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3330,7 +3330,7 @@
   {
    "Name": "Blacky",
    "Text": "Vom Dauerpflegeplatz in ein glückliches Zuhause, was für ein toller Hund und eine tolle Familie!",
-   "Foto": "",
+   "Foto": "zuhause-177-blacky.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3339,7 +3339,7 @@
   {
    "Name": "Bobby",
    "Text": "Nach anfänglichen Schwierigkeiten hat auch unser Powerpaket seine Menschen gefunden.",
-   "Foto": "",
+   "Foto": "zuhause-178-bobby.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3348,7 +3348,7 @@
   {
    "Name": "Bobbi",
    "Text": "Nach 8 Jahren draußen endlich ein schönes kuscheliges Plätzchen bei ganz lieben Menschen!",
-   "Foto": "",
+   "Foto": "zuhause-179-bobbi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3357,7 +3357,7 @@
   {
    "Name": "Boomer",
    "Text": "Kleiner Wirbelwind. Wir werden dich vermissen. Alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-180-boomer.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3366,7 +3366,7 @@
   {
    "Name": "Betty",
    "Text": "Betty hat ein wunderbares neues Zuhause gefunden. Wir wünschen ihr und ihrer Familie alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-181-betty.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3375,7 +3375,7 @@
   {
    "Name": "Bert",
    "Text": "Unser Senior Bert darf auch endlich in seine neue Familie ziehen. Wir wünschen euch nur das Allerbeste!",
-   "Foto": "",
+   "Foto": "zuhause-182-bert.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3384,7 +3384,7 @@
   {
    "Name": "Benji",
    "Text": "Der kleine Benji durfte auch ganz schnell in seine neue Familie ziehen. Alles Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-183-benji.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3393,7 +3393,7 @@
   {
    "Name": "Becks",
    "Text": "Becks hat neben neuen Kumpels auch gleich eine wunderbare Familie gefunden! Alles Gute, kleiner Racker!",
-   "Foto": "",
+   "Foto": "zuhause-184-becks.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3402,7 +3402,7 @@
   {
    "Name": "Bella",
    "Text": "Tolles Zuhause, tolle Menschen und der Sohn gleich nebenan. Gratulation!",
-   "Foto": "",
+   "Foto": "zuhause-185-bella.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3411,7 +3411,7 @@
   {
    "Name": "Anna",
    "Text": "Die quirlige Maus hat ein Für-immer-Zuhause!",
-   "Foto": "",
+   "Foto": "zuhause-186-anna.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3420,7 +3420,7 @@
   {
    "Name": "Bea",
    "Text": "Wir wünschen Bea in ihrem neuen Zuhause nur das Allerbeste. Nun darf sie auch in ihrem neuen Leben ankommen.",
-   "Foto": "",
+   "Foto": "zuhause-187-bea.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3429,7 +3429,7 @@
   {
    "Name": "Alois",
    "Text": "Super Familie und neue Hundefreunde gleich dazu. Perfekte Wahl!",
-   "Foto": "",
+   "Foto": "zuhause-188-alois.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3438,7 +3438,7 @@
   {
    "Name": "Anton",
    "Text": "Eine tolle Familie mit einem bezaubernden kleinen Mädchen. Besser geht doch gar nicht!",
-   "Foto": "",
+   "Foto": "zuhause-189-anton.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3447,7 +3447,7 @@
   {
    "Name": "Brandy",
    "Text": "Nach 6 Jahren draußen endlich eine Familie zum Kuscheln!",
-   "Foto": "",
+   "Foto": "zuhause-190-brandy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3456,7 +3456,7 @@
   {
    "Name": "Aron",
    "Text": "Ein Zuhause bei Menschen mit einem Herz für Tiere. Weiterhin gute Besserung!",
-   "Foto": "",
+   "Foto": "zuhause-191-aron.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3465,7 +3465,7 @@
   {
    "Name": "Aurora",
    "Text": "Aurora kann ihr Leben in einer wunderbaren Familie beginnen. Wir freuen uns so sehr!",
-   "Foto": "",
+   "Foto": "zuhause-192-aurora.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3474,7 +3474,7 @@
   {
    "Name": "Anni",
    "Text": "Ein stürmischer Hund auf dem Weg in ein abenteuerliches Leben!",
-   "Foto": "",
+   "Foto": "zuhause-193-anni.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3483,7 +3483,7 @@
   {
    "Name": "Akira",
    "Text": "Diese Schönheit hat auch ihr Zuhause gefunden. Alles Gute für dich!",
-   "Foto": "",
+   "Foto": "zuhause-194-akira.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3492,7 +3492,7 @@
   {
    "Name": "Anabell",
    "Text": "Ein Traumzuhause mit einer richtigen kleinen Hundefreundin!",
-   "Foto": "",
+   "Foto": "zuhause-195-anabell.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3501,7 +3501,7 @@
   {
    "Name": "Nero",
    "Text": "Nero, der große sanfte Riese, hat auch seine Familie gefunden. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-196-nero.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3510,7 +3510,7 @@
   {
    "Name": "Alba",
    "Text": "Nach einer langen Wartezeit auf eine eigene Familie hat es endlich geklappt. Werde glücklich, Süße!",
-   "Foto": "",
+   "Foto": "zuhause-197-alba.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3519,7 +3519,7 @@
   {
    "Name": "Maja",
    "Text": "",
-   "Foto": "",
+   "Foto": "zuhause-198-maja.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3528,7 +3528,7 @@
   {
    "Name": "Aline",
    "Text": "Unsere wunderschöne Hundeomi hat eine Familie gefunden, die sich um sie kümmert. Alles Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-199-aline.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3537,7 +3537,7 @@
   {
    "Name": "Daisy",
    "Text": "Diese kleine Maus konnte direkt in die neue Familie ziehen. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-200-daisy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3546,7 +3546,7 @@
   {
    "Name": "Damby",
    "Text": "Kaum angekommen, durfte dieser kleine Schatz direkt in sein Zuhause ziehen. Alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-201-damby.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3555,7 +3555,7 @@
   {
    "Name": "Indra",
    "Text": "Diese kleine Zuckermaus hat so manches Herz erobert. Letztendlich hat SIE sich dann entschieden. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-202-indra.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3564,7 +3564,7 @@
   {
    "Name": "Kanani",
    "Text": "Dieser kleine Goldschatz hatte auch das große Glück, in seine Familie zu ziehen. Wir wünschen von Herzen euch allen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-203-kanani.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3573,7 +3573,7 @@
   {
    "Name": "Lupo",
    "Text": "Nach längerer Wartezeit durfte auch dieser mega tolle Hund in SEIN Zuhause ziehen. Lupo, du großer Schatz, wir wünschen dir alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-204-lupo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3582,7 +3582,7 @@
   {
    "Name": "Tinker",
    "Text": "Tinker kam an und durfte direkt ohne Umwege in IHR Zuhause ziehen. Kleine Maus, wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-205-tinker.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3591,7 +3591,7 @@
   {
    "Name": "Lonni",
    "Text": "Auch dieser Welpe konnte direkt in seine Familie ziehen. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-206-lonni.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3600,7 +3600,7 @@
   {
    "Name": "Nakoa",
    "Text": "Auch dieser kleine Sonnenschein durfte bereits in das neue Zuhause ziehen. Alles erdenklich Gute!",
-   "Foto": "",
+   "Foto": "zuhause-207-nakoa.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3609,7 +3609,7 @@
   {
    "Name": "Baily",
    "Text": "Dieser kleine süße Fratz hatte das Glück, direkt adoptiert zu werden. Wir wünschen euch alles Liebe. Auf viele tolle Jahre zusammen.",
-   "Foto": "",
+   "Foto": "zuhause-208-baily.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3618,7 +3618,7 @@
   {
    "Name": "Picola",
    "Text": "Picola hatte mega Glück und wurde direkt adoptiert. Alles Gute wünschen wir euch!",
-   "Foto": "",
+   "Foto": "zuhause-209-picola.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3627,7 +3627,7 @@
   {
    "Name": "Dini",
    "Text": "Dini hat das ganz große Glück gefunden. Eine Familie mit 4 Kindern. Wir wünschen von Herzen alles Gute euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-210-dini.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3636,7 +3636,7 @@
   {
    "Name": "Jamie",
    "Text": "Dieses kleine Bündel durfte auch direkt ins Glück ziehen. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-211-jamie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3645,7 +3645,7 @@
   {
    "Name": "Rufus",
    "Text": "Auch unser Rufus hat endlich sein Zuhause gefunden. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-212-rufus.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3654,7 +3654,7 @@
   {
    "Name": "Simon und Valentine",
    "Text": "Die beiden hatten mega Glück, dass sie zusammen in ihr Für-immer-Zuhause ziehen durften. Alles Glück der Welt euch!",
-   "Foto": "",
+   "Foto": "zuhause-213-simon-und-valentine.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3663,7 +3663,7 @@
   {
    "Name": "Marta",
    "Text": "Da hat die kleine Wuschelmaus auch ihr Zuhause gefunden. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-214-marta.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3672,7 +3672,7 @@
   {
    "Name": "Wolly",
    "Text": "Unser kleiner Wuschelboy konnte direkt in seine Familie ziehen. Alles Gute euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-215-wolly.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3681,7 +3681,7 @@
   {
    "Name": "July",
    "Text": "Diese Maus konnte auch in ihr Für-immer-Zuhause ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-216-july.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3690,7 +3690,7 @@
   {
    "Name": "Carla",
    "Text": "Diese süße Maus hat auch eine tolle Familie gefunden. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-217-carla.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3699,7 +3699,7 @@
   {
    "Name": "Rex",
    "Text": "Dieser bildschöne Kerl hat sein Traumzuhause gefunden. Kleiner Schatz, alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-218-rex.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3708,7 +3708,7 @@
   {
    "Name": "Rona",
    "Text": "Dieses wunderschöne Mädchen hat ihr Zuhause gefunden. Alles Gute euch zweien!",
-   "Foto": "",
+   "Foto": "zuhause-219-rona.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3717,7 +3717,7 @@
   {
    "Name": "Ronnie",
    "Text": "Dieser bildschöne Junge hat seine Familie gefunden. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-220-ronnie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3726,7 +3726,7 @@
   {
    "Name": "Lora",
    "Text": "Auch Lora durfte in ihr Für-immer-Zuhause ziehen. Alles erdenklich Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-221-lora.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3735,7 +3735,7 @@
   {
    "Name": "Merry",
    "Text": "Die kleine Diva durfte nun auch in ihre eigene Familie ziehen. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-222-merry.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3744,7 +3744,7 @@
   {
    "Name": "Zurli",
    "Text": "Diese zuckersüße Maus durfte auch in ihr neues Zuhause ziehen. Alles Liebe für euch!",
-   "Foto": "",
+   "Foto": "zuhause-223-zurli.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3753,7 +3753,7 @@
   {
    "Name": "Wanda",
    "Text": "Diese bezaubernde Maus hat nun auch ihre Familie gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-224-wanda.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3762,7 +3762,7 @@
   {
    "Name": "Coco",
    "Text": "Coco durfte nun auch in seine Familie ziehen. Wir wünschen von Herzen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-225-coco.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3771,7 +3771,7 @@
   {
    "Name": "Fely",
    "Text": "Diese kleine süße Maus hat auch ihre Familie gefunden. Alles Liebe euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-226-fely.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3780,7 +3780,7 @@
   {
    "Name": "Freya",
    "Text": "Diese Zuckermaus durfte in ihr Zuhause für immer ziehen. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-227-freya.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3789,7 +3789,7 @@
   {
    "Name": "Mellow",
    "Text": "Mellow hat seine Familie gefunden. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-228-mellow.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3798,7 +3798,7 @@
   {
    "Name": "Filou",
    "Text": "Auch dieser kleine Kerl hat seine Traumfamilie gefunden. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-229-filou.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3807,7 +3807,7 @@
   {
    "Name": "Loui",
    "Text": "Diese kleine Maus hat den Jackpot überhaupt gezogen. Wir wünschen euch alles erdenklich Gute!",
-   "Foto": "",
+   "Foto": "zuhause-230-loui.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3816,7 +3816,7 @@
   {
    "Name": "Evie",
    "Text": "Evie durfte nach langer Wartezeit auch in IHRE neue Familie ziehen. Wir wünschen von Herzen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-231-evie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3825,7 +3825,7 @@
   {
    "Name": "Arthos",
    "Text": "Auch dieser sanfte Riese konnte in sein neues Zuhause ziehen. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-232-arthos.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3834,7 +3834,7 @@
   {
    "Name": "Elias",
    "Text": "Elias hat seine Familie gefunden. Es war Liebe auf den ersten Blick. Wir wünschen von Herzen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-233-elias.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3843,7 +3843,7 @@
   {
    "Name": "Melly",
    "Text": "Melly hat ihre Familie gefunden. Wir wünschen alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-234-melly.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3852,7 +3852,7 @@
   {
    "Name": "Ella",
    "Text": "Die hübsche Maus durfte nun auch in ihre Familie ziehen. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-235-ella.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3861,7 +3861,7 @@
   {
    "Name": "Millo",
    "Text": "Dieser wunderschöne Kerl durfte in sein neues Für-immer-Zuhause ziehen. Alles erdenklich Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-236-millo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3870,7 +3870,7 @@
   {
    "Name": "Eva",
    "Text": "Diese süße weiße Maus durfte nun auch in ihr Zuhause ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-237-eva.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3879,7 +3879,7 @@
   {
    "Name": "Sienna",
    "Text": "Diese Schönheit durfte direkt zu ihrer Familie ziehen. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-238-sienna.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3888,7 +3888,7 @@
   {
    "Name": "Rudi",
    "Text": "Dieser kleine Schatz konnte direkt in seine Familie ziehen. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-239-rudi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3897,7 +3897,7 @@
   {
    "Name": "Anka",
    "Text": "Diese Zuckermaus durfte direkt in ihr neues Heim ziehen. Alles Liebe euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-240-anka.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3906,7 +3906,7 @@
   {
    "Name": "Angie",
    "Text": "Auch diese kleine Schönheit durfte zu ihrer Familie ziehen. Alles Gute wünschen wir euch!",
-   "Foto": "",
+   "Foto": "zuhause-241-angie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3915,7 +3915,7 @@
   {
    "Name": "Bea",
    "Text": "Diese kleine Maus konnte direkt in ihre Familie ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-242-bea.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3924,7 +3924,7 @@
   {
    "Name": "Sonia",
    "Text": "Diese süße kleine Maus hat ihre Familie gefunden. Wir wünschen alles erdenklich Gute!",
-   "Foto": "",
+   "Foto": "zuhause-243-sonia.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3933,7 +3933,7 @@
   {
    "Name": "Aika",
    "Text": "Diese bezaubernde Maus durfte auch direkt in ihr Zuhause ziehen. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-244-aika.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3942,7 +3942,7 @@
   {
    "Name": "Sally",
    "Text": "Auch sie hat das große Los gezogen, direkt in ihre Familie ziehen zu dürfen. Alles Liebe euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-245-sally.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3951,7 +3951,7 @@
   {
    "Name": "Twix",
    "Text": "Dieser kleine taffe Kerl hat seine Familie gefunden. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-246-twix.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3960,7 +3960,7 @@
   {
    "Name": "Maira",
    "Text": "Diese kleine süße Maus hat ihr Glück gefunden. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-247-maira.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3969,7 +3969,7 @@
   {
    "Name": "Simba",
    "Text": "Simba hat seine Familie gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-248-simba.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3978,7 +3978,7 @@
   {
    "Name": "Bine",
    "Text": "Bine hat das große Los gezogen. Eine Familie mit 4 Kindern. Alles erdenklich Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-249-bine.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3987,7 +3987,7 @@
   {
    "Name": "Wollfie",
    "Text": "Dieser Schatz hat nun auch sein eigenes warmes Zuhause gefunden. Alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-250-wollfie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -3996,7 +3996,7 @@
   {
    "Name": "Millie",
    "Text": "Millie hat nun auch ihre Familie gefunden. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-251-millie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4005,7 +4005,7 @@
   {
    "Name": "Lola",
    "Text": "Endlich hat sie ihr Für-immer-Zuhause gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-252-lola.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4014,7 +4014,7 @@
   {
    "Name": "Katya",
    "Text": "Katya ist auch in ihrer Familie angekommen. Alles erdenklich Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-253-katya.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4023,7 +4023,7 @@
   {
    "Name": "Dina",
    "Text": "Dieser süße Wuschel hat nun auch ihr Zuhause gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-254-dina.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4032,7 +4032,7 @@
   {
    "Name": "Lexi",
    "Text": "Unsere Lexi hat auch ihr Zuhause gefunden. Alles erdenklich Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-255-lexi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4041,7 +4041,7 @@
   {
    "Name": "Zula",
    "Text": "Diese bildhübsche Maus hat ihr Traumzuhause gefunden. Wir wünschen euch alles erdenklich Gute!",
-   "Foto": "",
+   "Foto": "zuhause-256-zula.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4050,7 +4050,7 @@
   {
    "Name": "Blacky",
    "Text": "Dieser süße Kerl hat nun auch SEINE Familie gefunden. Wir wünschen alles erdenklich Gute!",
-   "Foto": "",
+   "Foto": "zuhause-257-blacky.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4059,7 +4059,7 @@
   {
    "Name": "Claire",
    "Text": "Claire konnte direkt nach Ankunft in ihr Zuhause ziehen. Wir wünschen euch alles erdenklich Gute!",
-   "Foto": "",
+   "Foto": "zuhause-258-claire.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4068,7 +4068,7 @@
   {
    "Name": "Pico",
    "Text": "Pico wurde nach Ankunft in Deutschland direkt in sein Für-immer-Zuhause vermittelt. Euch alles Liebe und Gute!",
-   "Foto": "",
+   "Foto": "zuhause-259-pico.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4077,7 +4077,7 @@
   {
    "Name": "Karlos",
    "Text": "Die Pflegefamilie konnte und wollte sich nicht mehr von ihm trennen. Wir freuen uns darüber und wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-260-karlos.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4086,7 +4086,7 @@
   {
    "Name": "Barni",
    "Text": "Unser Barni hat ein liebevolles Zuhause gefunden. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-261-barni.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4095,7 +4095,7 @@
   {
    "Name": "Carlo",
    "Text": "Ja, unser Carlo, er musste so lange warten, aber nun endlich hat er sein Traumzuhause gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-262-carlo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4104,7 +4104,7 @@
   {
    "Name": "Keyli",
    "Text": "Auch diese süße Dame hat IHR Zuhause gefunden. Wir wünschen alles erdenklich Gute!",
-   "Foto": "",
+   "Foto": "zuhause-263-keyli.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4113,7 +4113,7 @@
   {
    "Name": "Erika",
    "Text": "Ja, endlich, es werden Wunder wahr. Unsere Erika durfte nun endlich nach langer Wartezeit in ihr Zuhause ziehen. Wir freuen uns mega. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-264-erika.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4122,7 +4122,7 @@
   {
    "Name": "Fala",
    "Text": "Fala konnte direkt nach Ankunft in ihre Familie ziehen. Alles Liebe und Gute!",
-   "Foto": "",
+   "Foto": "zuhause-265-fala.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4131,7 +4131,7 @@
   {
    "Name": "Milli",
    "Text": "Auch Milli hat sein Zuhause gleich beziehen können. Alles Liebe und Gute euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-266-milli.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4140,7 +4140,7 @@
   {
    "Name": "Mini",
    "Text": "Auch diese Maus konnte direkt nach Ankunft in Deutschland in ihr Zuhause ziehen. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-267-mini.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4149,7 +4149,7 @@
   {
    "Name": "Pikina",
    "Text": "Diese süße Maus durfte auch in ihr Zuhause für immer ziehen. Wir wünschen alles Liebe!",
-   "Foto": "",
+   "Foto": "zuhause-268-pikina.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4158,7 +4158,7 @@
   {
    "Name": "Dingo",
    "Text": "Dingo hat seine Familie gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-269-dingo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4167,7 +4167,7 @@
   {
    "Name": "Freya",
    "Text": "Freya hat ihr Zuhause gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-270-freya.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4176,7 +4176,7 @@
   {
    "Name": "Gustav",
    "Text": "Dieser hübsche Kerl durfte nun auch zu seiner Familie ziehen. Alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-271-gustav.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4185,7 +4185,7 @@
   {
    "Name": "Carra",
    "Text": "Carra hat ihre erste eigene Familie gefunden. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-272-carra.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4194,7 +4194,7 @@
   {
    "Name": "Flora",
    "Text": "Flora durfte bei ihrer Pflegefamilie bleiben. Sie konnten sich einfach nicht von ihr trennen.",
-   "Foto": "",
+   "Foto": "zuhause-273-flora.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4203,7 +4203,7 @@
   {
    "Name": "Blacky",
    "Text": "Blacky wurde direkt nach Ankunft in Deutschland adoptiert. Wir wünschen euch alles Liebe!",
-   "Foto": "",
+   "Foto": "zuhause-274-blacky.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4212,7 +4212,7 @@
   {
    "Name": "Senta",
    "Text": "Auch diese hübsche Hündin hat ihr Zuhause für immer gefunden. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-275-senta.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4221,7 +4221,7 @@
   {
    "Name": "Hope",
    "Text": "Auch Hope wurde direkt von einer tollen Familie adoptiert. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-276-hope.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4230,7 +4230,7 @@
   {
    "Name": "Flocke",
    "Text": "Auch diese mega tolle Hündin hat ihre Familie gefunden. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-277-flocke.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4239,7 +4239,7 @@
   {
    "Name": "Afina",
    "Text": "Diese kleine bezaubernde Maus durfte in ihre Großfamilie ziehen. Wir wünschen euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-278-afina.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4248,7 +4248,7 @@
   {
    "Name": "Benni",
    "Text": "Nach sehr langer Zeit konnte Benni endlich in sein Zuhause ziehen. Alles erdenklich Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-279-benni.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4257,7 +4257,7 @@
   {
    "Name": "Lora",
    "Text": "Auch diese Schönheit hat ihre Familie gefunden. Alles Gute euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-280-lora.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4266,7 +4266,7 @@
   {
    "Name": "Jamosh",
    "Text": "Eines unserer Schäfchen (wie wir sie liebevoll genannt haben) durfte auch in seine erste Familie ziehen. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-281-jamosh.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4275,7 +4275,7 @@
   {
    "Name": "Balu",
    "Text": "Nach langer Zeit hat auch unser Balu sein Traumzuhause gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-282-balu.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4284,7 +4284,7 @@
   {
    "Name": "Kiri",
    "Text": "Auch Kiri durfte direkt in ihre Familie ziehen. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-283-kiri.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4293,7 +4293,7 @@
   {
    "Name": "Flocke",
    "Text": "Flocke hatte auch das Glück, nach Ankunft direkt in ihre Familie ziehen zu dürfen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-284-flocke.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4302,7 +4302,7 @@
   {
    "Name": "Fifi",
    "Text": "Nach langer Wartezeit durfte Fifi nun endlich zu ihrer ersten eigenen Familie ziehen. Wir wünschen alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-285-fifi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4311,7 +4311,7 @@
   {
    "Name": "Coco",
    "Text": "Diese Maus durfte direkt nach Ankunft in Deutschland in ihre Familie ziehen. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-286-coco.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4320,7 +4320,7 @@
   {
    "Name": "Mindy",
    "Text": "Auch unsere schüchterne Mindy hat ihre Familie gefunden. Alles erdenklich Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-287-mindy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4329,7 +4329,7 @@
   {
    "Name": "Lord",
    "Text": "Unser süßer kleiner Lord darf nun auch in seine erste eigene Familie ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-288-lord.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4338,7 +4338,7 @@
   {
    "Name": "Cora",
    "Text": "Diese Zuckerschnute hat auch ihre eigene Familie gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-289-cora.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4347,7 +4347,7 @@
   {
    "Name": "Afina",
    "Text": "Afina hat eine sehr lebendige Familie gefunden und gleichzeitig noch einen Spielkameraden. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-290-afina.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4356,7 +4356,7 @@
   {
    "Name": "Samiro",
    "Text": "Auch Samiro hat seine Familie gefunden. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-291-samiro.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4365,7 +4365,7 @@
   {
    "Name": "Lola",
    "Text": "Lola hat ihre Familie gefunden. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-292-lola.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4374,7 +4374,7 @@
   {
    "Name": "Daria",
    "Text": "Diese Schönheit darf nun endlich zu ihrer Familie ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-293-daria.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4383,7 +4383,7 @@
   {
    "Name": "Rudi",
    "Text": "Auch dieser kleine Mann durfte seine Für-immer-Familie bereichern. Wir wünschen alles Liebe und Gute!",
-   "Foto": "",
+   "Foto": "zuhause-294-rudi.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4392,7 +4392,7 @@
   {
    "Name": "Emmy",
    "Text": "Auch diese kleine Zuckermaus hat ihre Familie gefunden. Alles Gute euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-295-emmy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4401,7 +4401,7 @@
   {
    "Name": "Honey",
    "Text": "Die kleine Maus hat auch IHRE Familie gefunden. Alles Liebe euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-296-honey.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4410,7 +4410,7 @@
   {
    "Name": "Arlo",
    "Text": "Dieser kleine Mann durfte nun auch in seine erste eigene Familie ziehen. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-297-arlo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4419,7 +4419,7 @@
   {
    "Name": "Hugo",
    "Text": "Dieser kleine hübsche Kerl durfte auch in sein erstes Zuhause ziehen. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-298-hugo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4428,7 +4428,7 @@
   {
    "Name": "Norbert",
    "Text": "Auch dieser kleine süße Kerl durfte nun in seine Für-immer-Familie ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-299-norbert.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4437,7 +4437,7 @@
   {
    "Name": "Lizzy",
    "Text": "Unser Sonnenscheinchen Lizzy konnte zu ihrer Familie ziehen. Wir wünschen euch von Herzen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-300-lizzy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4446,7 +4446,7 @@
   {
    "Name": "Lucy",
    "Text": "Wir wünschen dir alles Liebe und Gute, liebe Lucy, mit deiner neuen Familie!",
-   "Foto": "",
+   "Foto": "zuhause-301-lucy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4455,7 +4455,7 @@
   {
    "Name": "Annie",
    "Text": "Diese süße Maus durfte nun auch in ihr Für-immer-Zuhause ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-302-annie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4464,7 +4464,7 @@
   {
    "Name": "Beule",
    "Text": "Beule durfte nun auch zu seiner Familie ziehen. Alles Gute euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-303-beule.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4473,7 +4473,7 @@
   {
    "Name": "Caty",
    "Text": "Caty hat auch ihr Glück gefunden mit ihrer Familie. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-304-caty.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4482,7 +4482,7 @@
   {
    "Name": "Bobby",
    "Text": "Er durfte in seine Familie ziehen. Wir wünschen euch allen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-305-bobby.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4491,7 +4491,7 @@
   {
    "Name": "Kate",
    "Text": "Auch diese kleine Zuckermaus war kaum in Deutschland und konnte direkt in ihr neues Zuhause ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-306-kate.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4500,7 +4500,7 @@
   {
    "Name": "Benny",
    "Text": "Dieser freche Knirps durfte auch zu seiner Familie ziehen. Alles Liebe euch dreien!",
-   "Foto": "",
+   "Foto": "zuhause-307-benny.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4509,7 +4509,7 @@
   {
    "Name": "Kascha",
    "Text": "Auch diese süße Fellnase konnte in ihre Für-immer-Familie ziehen. Alles erdenklich Gute wünschen wir euch!",
-   "Foto": "",
+   "Foto": "zuhause-308-kascha.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4518,7 +4518,7 @@
   {
    "Name": "Sara",
    "Text": "Sara hat auch das große Los gezogen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-309-sara.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4527,7 +4527,7 @@
   {
    "Name": "Mary",
    "Text": "Auch sie hatte das große Glück, hier in Deutschland ihre Familie zu finden. Alles Gute euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-310-mary.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4536,7 +4536,7 @@
   {
    "Name": "Flecki",
    "Text": "Flecki hat ihre Familie gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-311-flecki.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4545,7 +4545,7 @@
   {
    "Name": "Mario",
    "Text": "Er hat auch seine Familie gefunden. Euch allen eine schöne lange gemeinsame Zeit!",
-   "Foto": "",
+   "Foto": "zuhause-312-mario.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4554,7 +4554,7 @@
   {
    "Name": "Chip",
    "Text": "Auch dieser sanfte Riese durfte nun endlich in sein Für-immer-Zuhause ziehen. Alles erdenklich Gute für euch alle!",
-   "Foto": "",
+   "Foto": "zuhause-313-chip.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4563,7 +4563,7 @@
   {
    "Name": "Ella",
    "Text": "Diese kleine Zuckerschnute durfte zu ihrer ersten eigenen Familie ziehen. Alles Liebe euch allen!",
-   "Foto": "",
+   "Foto": "zuhause-314-ella.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4572,7 +4572,7 @@
   {
    "Name": "Tina",
    "Text": "Diese bezaubernde kleine Maus hat nun auch IHRE Familie gefunden. Alles erdenklich Gute für euch!",
-   "Foto": "",
+   "Foto": "zuhause-315-tina.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4581,7 +4581,7 @@
   {
    "Name": "Charly",
    "Text": "Charly, wir wünschen euch alles Liebe und Gute!",
-   "Foto": "",
+   "Foto": "zuhause-316-charly.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4590,7 +4590,7 @@
   {
    "Name": "Rex",
    "Text": "Diese mega süße Fellnase durfte nun auch zu seiner Familie ziehen. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-317-rex.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4599,7 +4599,7 @@
   {
    "Name": "Suzan",
    "Text": "Suzan hat ihre Familie gefunden. Wir wünschen euch allen alles erdenklich Gute!",
-   "Foto": "",
+   "Foto": "zuhause-318-suzan.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4608,7 +4608,7 @@
   {
    "Name": "Paula",
    "Text": "Auch diese süße Hündin hat nun endlich ihre Familie gefunden. Von Herzen wünschen wir euch alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-319-paula.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4617,7 +4617,7 @@
   {
    "Name": "Furny",
    "Text": "Auch diese süße Fellnase hat seinen Platz gefunden. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-320-furny.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4626,7 +4626,7 @@
   {
    "Name": "Keks",
    "Text": "Dieser kleine Mann hat den Jackpot gezogen. Wir wünschen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-321-keks.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4635,7 +4635,7 @@
   {
    "Name": "Cookie",
    "Text": "Dieser tolle Kerl durfte nun auch in seine Familie ziehen. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-322-cookie.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4644,7 +4644,7 @@
   {
    "Name": "Louisa",
    "Text": "Louisa durfte gestern in ihr Für-immer-Körbchen ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-323-louisa.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4653,7 +4653,7 @@
   {
    "Name": "Kia",
    "Text": "Diese tolle Maus durfte nun auch in ihr Für-immer-Zuhause ziehen. Alles Liebe euch!",
-   "Foto": "",
+   "Foto": "zuhause-324-kia.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4662,7 +4662,7 @@
   {
    "Name": "Pedro",
    "Text": "Dieser kleine Schatz hatte auch direkt Glück, in seine Familie zu ziehen. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-325-pedro.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4671,7 +4671,7 @@
   {
    "Name": "Printz",
    "Text": "Kaum in Deutschland angekommen, schwups, zack, eigene Familie. Alles Gute euch!",
-   "Foto": "",
+   "Foto": "zuhause-326-printz.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4680,7 +4680,7 @@
   {
    "Name": "Snow",
    "Text": "Auch dir, kleiner Schatz, alles Gute in deiner Familie!",
-   "Foto": "",
+   "Foto": "zuhause-327-snow.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4689,7 +4689,7 @@
   {
    "Name": "Percy",
    "Text": "Wir wünschen euch von Herzen alles Gute!",
-   "Foto": "",
+   "Foto": "zuhause-328-percy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4698,7 +4698,7 @@
   {
    "Name": "Leo",
    "Text": "Wir wünschen euch alles Liebe!",
-   "Foto": "",
+   "Foto": "zuhause-329-leo.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
@@ -4707,7 +4707,7 @@
   {
    "Name": "Tedy",
    "Text": "Dieser wunderschöne Kerl hat seine Familie gefunden. Wir wünschen euch vieren alles erdenklich Gute.",
-   "Foto": "",
+   "Foto": "zuhause-330-tedy.webp",
    "Jahr": "",
    "Alter damals": "",
    "Text damals": "",
