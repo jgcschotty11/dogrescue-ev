@@ -59,6 +59,21 @@
    "Feld": "Belindas Website Link",
    "Wert": "https://www.hundetraining-und-tierheilpraxis.de/",
    "Erklärung": "Adresse, die sich beim Antippen öffnet."
+  },
+  {
+   "Feld": "Laufender Hund zeigen",
+   "Wert": "ja",
+   "Erklärung": "ja oder nein. Der Hund läuft mit dem Banner über den Bildschirm."
+  },
+  {
+   "Feld": "Laufender Hund nach Sekunden",
+   "Wert": "20",
+   "Erklärung": "So viele Sekunden nach dem Laden der Website läuft der Hund zum ersten Mal."
+  },
+  {
+   "Feld": "Laufender Hund alle Minuten",
+   "Wert": "3",
+   "Erklärung": "Danach läuft er immer wieder in diesem Abstand, in Minuten."
   }
  ],
  "Texte": [
@@ -775,6 +790,18 @@
    "Text": "Der vollständige Text wird vor dem Start übernommen.",
    "Seite": "Impressum",
    "Wo": "Letzter Absatz"
+  },
+  {
+   "Stelle": "Banner 1",
+   "Text": "Ich lebe, weil du geholfen hast",
+   "Seite": "Alle Seiten",
+   "Wo": "Laufender Hund, Banner, große Zeile. Leer lassen blendet ihn aus"
+  },
+  {
+   "Stelle": "Banner 2",
+   "Text": "Mit einer Spende oder einem Zuhause",
+   "Seite": "Alle Seiten",
+   "Wo": "Laufender Hund, Banner, kleine Zeile"
   }
  ],
  "Hunde": [
