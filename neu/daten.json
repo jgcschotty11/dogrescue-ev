@@ -1,0 +1,985 @@
+{
+ "Einstellungen": [
+  {
+   "Feld": "Hinweis oben",
+   "Wert": "",
+   "Erklärung": "Wichtige Nachricht ganz oben auf jeder Seite. Leer lassen, wenn es nichts gibt."
+  },
+  {
+   "Feld": "Telefon",
+   "Wert": "0176 84954078",
+   "Erklärung": "Steht bei Kontakt und beim Notfall."
+  },
+  {
+   "Feld": "E-Mail",
+   "Wert": "info@dogrescue.de",
+   "Erklärung": "Empfängt alle Anfragen."
+  },
+  {
+   "Feld": "Empfänger",
+   "Wert": "Tierschutzverein Dog Rescue e.V.",
+   "Erklärung": "Kontoinhaber, genau wie bei der Bank."
+  },
+  {
+   "Feld": "IBAN",
+   "Wert": "",
+   "Erklärung": "Hier eintragen. Danach erscheint der QR-Code für Banking-Apps."
+  },
+  {
+   "Feld": "PayPal-Link",
+   "Wert": "",
+   "Erklärung": "Link zum PayPal-Spendenkonto des Vereins. Leer = kein PayPal-Knopf."
+  },
+  {
+   "Feld": "Steuerhinweis",
+   "Wert": "",
+   "Erklärung": "Text zu Spendenquittungen. Erst eintragen, wenn der Vorstand ihn geprüft hat."
+  },
+  {
+   "Feld": "Wunschlisten-Link",
+   "Wert": "",
+   "Erklärung": "Link zu einer Online-Wunschliste. Leer = kein Knopf."
+  },
+  {
+   "Feld": "Börse zeigen",
+   "Wert": "ja",
+   "Erklärung": "ja oder nein. Schaltet die Hilfe-Börse ein oder aus."
+  },
+  {
+   "Feld": "Geschichten zeigen",
+   "Wert": "ja",
+   "Erklärung": "ja oder nein. Schaltet die Seite mit Fotos, Videos und Interviews ein oder aus."
+  },
+  {
+   "Feld": "Belindas Website zeigen",
+   "Wert": "ja",
+   "Erklärung": "ja oder nein. Schaltet den Hinweis auf Belindas Hundetraining ein oder aus."
+  },
+  {
+   "Feld": "Belindas Website Link",
+   "Wert": "https://www.hundetraining-und-tierheilpraxis.de/",
+   "Erklärung": "Adresse, die sich beim Antippen öffnet."
+  }
+ ],
+ "Texte": [
+  {
+   "Stelle": "Start Überschrift",
+   "Text": "Wir handeln. Und zwar jetzt."
+  },
+  {
+   "Stelle": "Start Text",
+   "Text": "Wir holen Hunde aus der Not und finden Menschen, die bleiben."
+  },
+  {
+   "Stelle": "Spenden Überschrift",
+   "Text": "Deine Spende bringt den nächsten Hund in Sicherheit"
+  },
+  {
+   "Stelle": "Spenden Text",
+   "Text": "Wir arbeiten ehrenamtlich. Futter, Tierarzt, Kastration und Transport müssen trotzdem bezahlt werden."
+  },
+  {
+   "Stelle": "Pflegestelle Text",
+   "Text": "Bei dir lernt ein Hund, Menschen zu vertrauen. Du gibst ihm ein Zuhause auf Zeit, bis seine Familie gefunden ist."
+  },
+  {
+   "Stelle": "Patenschaft Text",
+   "Text": "Du kannst keinen Hund aufnehmen? Übernimm einen Teil der Kosten für einen bestimmten Hund, bis er vermittelt ist."
+  },
+  {
+   "Stelle": "Freilauf Text",
+   "Text": "Toben, schnuppern oder erst einmal zuschauen: rund 2.000 m², sicher eingezäunt. Du bist mit und ohne Hund willkommen."
+  },
+  {
+   "Stelle": "Credo Überschrift",
+   "Text": "Sie haben gesehen, was passiert, wenn niemand handelt."
+  },
+  {
+   "Stelle": "Credo Text",
+   "Text": "Petra und Belinda konnten nicht länger zusehen. Aus dieser Entscheidung ist ein Satz geworden, nach dem sie bis heute leben: Wir handeln. Und zwar jetzt."
+  },
+  {
+   "Stelle": "Verein Text",
+   "Text": "Wir sind Tierschützer, Tierpfleger und Tierliebhaber aus der Region. Wir vermitteln nicht nur Hunde, wir wollen, dass aus Hund und Mensch ein gutes Team wird."
+  },
+  {
+   "Stelle": "Rumänien Text",
+   "Text": "Unsere Tierschützerin Cristina versorgt Hunde vor Ort. Gemeinsam mit Tierärzten organisieren wir Kastrationen, auch kostenlos für die Tiere von Anwohnern. So werden weniger Welpen geboren, die später auf der Straße landen. Seit 2021 unterstützen wir außerdem die Smeura, ein Tierheim mit rund 6.000 Hunden."
+  },
+  {
+   "Stelle": "Börse Text",
+   "Text": "Krankenhaus, Urlaub, Spätschicht oder einfach mal Hilfe beim Gassigehen: Hier finden Hundehalter Menschen in ihrer Nähe."
+  },
+  {
+   "Stelle": "Börse Hinweis",
+   "Text": "Die Börse ist Nachbarschaftshilfe unter Hundehaltern. Sie ist keine Vermittlung unserer Tierschutzhunde, und der Verein prüft die Angebote nicht. Lernt euch vorher in Ruhe kennen und klärt, wer im Schadensfall haftet."
+  },
+  {
+   "Stelle": "Geschichten Text",
+   "Text": "Was unsere Hunde erlebt haben, wer ihnen hilft und wie es nach dem Einzug weitergeht."
+  },
+  {
+   "Stelle": "Belinda Text",
+   "Text": "Belinda ist auch Hundetrainerin mit eigener Praxis. Das ist ihr eigenes Angebot und unabhängig vom Verein."
+  },
+  {
+   "Stelle": "Erfolg Überschrift",
+   "Text": "Ihr habt Moshu nach Deutschland gebracht"
+  },
+  {
+   "Stelle": "Erfolg Text",
+   "Text": "Viele übersehen alte Hunde. Ihr habt hingeschaut. Eure Spenden haben die Kosten für Moshus Ausreise gedeckt. Heute lebt er auf einer Pflegestelle in Braunschweig und sucht das Letzte, was ihm noch fehlt: sein eigenes Zuhause."
+  },
+  {
+   "Stelle": "Erfolg Hund",
+   "Text": "Moshu"
+  },
+  {
+   "Stelle": "Reise 1 Überschrift",
+   "Text": "Allein auf der Straße"
+  },
+  {
+   "Stelle": "Reise 1 Text",
+   "Text": "Moshu lebt als alter Hund auf der Straße in Rumänien. Als Cristina ihn entdeckt, traut er ihr nicht."
+  },
+  {
+   "Stelle": "Reise 2 Überschrift",
+   "Text": "Cristina bleibt dran"
+  },
+  {
+   "Stelle": "Reise 2 Text",
+   "Text": "Mit viel Geduld gewinnt sie sein Vertrauen. Dann nimmt sie ihn mit zu sich nach Hause. Zum ersten Mal ist er in Sicherheit."
+  },
+  {
+   "Stelle": "Reise 3 Überschrift",
+   "Text": "Ihr bezahlt die Fahrt"
+  },
+  {
+   "Stelle": "Reise 3 Text",
+   "Text": "Der Verein ruft zu Spenden auf. Das Geld für den Transport kommt schnell zusammen, und Moshu darf losfahren."
+  },
+  {
+   "Stelle": "Reise 4 Überschrift",
+   "Text": "Ankunft in Braunschweig"
+  },
+  {
+   "Stelle": "Reise 4 Text",
+   "Text": "Auf seiner Pflegestelle zeigt er sich umgänglich und ruhig, fast tiefenentspannt."
+  },
+  {
+   "Stelle": "Reise 5 Überschrift",
+   "Text": "Ein Stück fehlt noch"
+  },
+  {
+   "Stelle": "Reise 5 Text",
+   "Text": "Moshu ist in Sicherheit, aber noch nicht zu Hause. Er sucht Menschen für seine letzten Jahre."
+  },
+  {
+   "Stelle": "Reise Hund",
+   "Text": "Moshu"
+  }
+ ],
+ "Hunde": [
+  {
+   "Name": "Chiara",
+   "Status": "sucht Zuhause",
+   "Geboren": "10.2025",
+   "Geschlecht": "Hündin",
+   "Größe": "48 cm",
+   "PLZ": "31319",
+   "Ort": "Sehnde",
+   "Lebt bei": "Pflegestelle",
+   "Ankunft": "",
+   "Kurztext": "Erst schüchtern, dann ganz nah",
+   "Beschreibung": "Cristina, unsere Tierschützerin in Rumänien, entdeckte Chiara und ihre Schwester Cosma allein auf der Straße. Alle Plätze waren belegt. Also fuhr sie jeden Tag hin und brachte Futter, bis andere Hunde ausreisen durften und Platz frei wurde.\n\nHeute ist Chiara eine lebhafte, fröhliche junge Hündin. Bei neuen Menschen zögert sie erst. Sobald sie merkt, dass man es gut mit ihr meint, ist das vorbei.",
+   "Tempo": "lebhaft",
+   "Andere Hunde": "ja",
+   "Kinder": "",
+   "Braucht Geduld": "",
+   "Freisteller": "frei-Chiara.webp",
+   "Fotos": "Chiara2.jpg, Chiara.jpg",
+   "Video": "",
+   "Paten gesucht": "ja",
+   "Rasse": "Mischling",
+   "Herkunft": "Rumänien",
+   "Familie": "Schwester von Cosma",
+   "Fremde Menschen": "erst zurückhaltend, taut schnell auf",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "du gern aktiv bist; du ihr beim Kennenlernen ein paar Minuten Zeit lässt; schon ein verträglicher Hund bei dir lebt",
+   "Überlege es dir": "du einen Hund suchst, der schon alles kann. Chiara ist jung und lernt noch.",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Sparky",
+   "Status": "sucht Zuhause",
+   "Geboren": "03.2026",
+   "Geschlecht": "Rüde",
+   "Größe": "45 cm",
+   "PLZ": "31319",
+   "Ort": "Sehnde",
+   "Lebt bei": "Pflegestelle",
+   "Ankunft": "",
+   "Kurztext": "Mit der Flasche großgezogen",
+   "Beschreibung": "Sparky und seine Geschwister wurden als Welpen einfach entsorgt. Tierschützer fanden sie, und Cristina zog Sparky mit der Flasche groß.\n\nAus dem Flaschenkind ist ein liebevoller, verträglicher Junghund geworden. Er muss noch viel lernen und möchte das auch.",
+   "Tempo": "lebhaft",
+   "Andere Hunde": "ja",
+   "Kinder": "",
+   "Braucht Geduld": "ja",
+   "Freisteller": "frei-Sparky.webp",
+   "Fotos": "Sparky.jpg, Sparky2.jpg, Sparky3.jpg",
+   "Video": "",
+   "Paten gesucht": "ja",
+   "Rasse": "Mischling",
+   "Herkunft": "Rumänien",
+   "Familie": "mit mehreren Geschwistern gefunden",
+   "Fremde Menschen": "",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "du Zeit für Erziehung und Hundeschule hast; du gern in Bewegung bist; du über erste Fehler lachen kannst",
+   "Überlege es dir": "du wenig Zeit hast. Sparky ist noch sehr jung und muss das Hunde-Einmaleins erst lernen.",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Cosma",
+   "Status": "sucht Zuhause",
+   "Geboren": "10.2025",
+   "Geschlecht": "Hündin",
+   "Größe": "48 cm",
+   "PLZ": "31319",
+   "Ort": "Sehnde",
+   "Lebt bei": "Pflegestelle",
+   "Ankunft": "",
+   "Kurztext": "Vertraut jedem, der sie streichelt",
+   "Beschreibung": "Cosma lebte mit ihrer Schwester Chiara auf der Straße. Cristina versorgte beide täglich mit Futter, bis sie endlich in Sicherheit gebracht werden konnten.\n\nCosma vertraut Menschen von Grund auf. Sie geht offen auf Neues zu, genießt jede Streicheleinheit und tobt ausgelassen durch den Garten.",
+   "Tempo": "lebhaft",
+   "Andere Hunde": "ja",
+   "Kinder": "",
+   "Braucht Geduld": "",
+   "Freisteller": "frei-Cosma.webp",
+   "Fotos": "Cosma.jpg",
+   "Video": "",
+   "Paten gesucht": "ja",
+   "Rasse": "Mischling",
+   "Herkunft": "Rumänien",
+   "Familie": "Schwester von Chiara",
+   "Fremde Menschen": "offen und voller Vertrauen",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "du viel Nähe geben möchtest; du einen Garten oder viel Zeit draußen hast; schon ein verträglicher Hund bei dir lebt",
+   "Überlege es dir": "du einen ruhigen Hund suchst. Cosma ist jung und tobt gern.",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Snoopy",
+   "Status": "sucht Zuhause",
+   "Geboren": "10.2025",
+   "Geschlecht": "Rüde",
+   "Größe": "30 cm",
+   "PLZ": "31079",
+   "Ort": "Sibbesse",
+   "Lebt bei": "Pflegestelle",
+   "Ankunft": "",
+   "Kurztext": "Kleiner Familienhund mit großem Herz",
+   "Beschreibung": "Snoopy wurde mit zwei Geschwistern auf der Straße gefunden, verwahrlost und mit stark verfilztem Fell.\n\nAuf seiner Pflegestelle merkt man davon nichts mehr. Er freut sich über jeden Besuch und hat die Tochter seiner Pflegefamilie besonders ins Herz geschlossen. Er kann als Einzelhund leben oder zu einem Ersthund ziehen.",
+   "Tempo": "",
+   "Andere Hunde": "ja",
+   "Kinder": "ja",
+   "Braucht Geduld": "",
+   "Freisteller": "frei-Snoopy.webp",
+   "Fotos": "Snoopy.jpg",
+   "Video": "",
+   "Paten gesucht": "ja",
+   "Rasse": "Mischling",
+   "Herkunft": "Rumänien",
+   "Familie": "mit zwei Geschwistern gefunden",
+   "Fremde Menschen": "begrüßt jeden Besuch begeistert",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "du verständnisvolle Kinder hast; du einen kleinen Hund suchst; oft Besuch zu dir kommt",
+   "Überlege es dir": "niemand Zeit für Fellpflege hat. Sein Fell war stark verfilzt, als er gefunden wurde.",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Neo",
+   "Status": "sucht Zuhause",
+   "Geboren": "06.2025",
+   "Geschlecht": "Rüde",
+   "Größe": "30 cm",
+   "PLZ": "31079",
+   "Ort": "Sibbesse",
+   "Lebt bei": "Pflegestelle",
+   "Ankunft": "",
+   "Kurztext": "Sucht Menschen mit Zeit",
+   "Beschreibung": "Neo saß mit seiner Mutter und seinem Bruder in einer Tötungsstation in Rumänien. Unsere Tierschützerin nahm alle drei mit und bereitete sie auf ein neues Leben in Deutschland vor.\n\nSeine Mutter tut sich noch schwer, Menschen zu vertrauen. Auch Neo ist deshalb vorsichtig. Er sucht eine Familie, bei der er ankommen darf und sicher wird.",
+   "Tempo": "",
+   "Andere Hunde": "",
+   "Kinder": "",
+   "Braucht Geduld": "ja",
+   "Freisteller": "frei-Neo.webp",
+   "Fotos": "Neo.jpg",
+   "Video": "",
+   "Paten gesucht": "ja",
+   "Rasse": "Mischling",
+   "Herkunft": "Rumänien",
+   "Familie": "mit Mutter und Bruder gerettet",
+   "Fremde Menschen": "noch vorsichtig",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "du geduldig bist; du dich über kleine Fortschritte freust; er bei dir in Ruhe ankommen darf",
+   "Überlege es dir": "du einen Hund suchst, der sofort auf jeden zugeht. Neo braucht Zeit für Vertrauen.",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Moshu",
+   "Status": "sucht Zuhause",
+   "Geboren": "10.2016",
+   "Geschlecht": "Rüde",
+   "Größe": "35 cm",
+   "PLZ": "38110",
+   "Ort": "Braunschweig",
+   "Lebt bei": "Pflegestelle",
+   "Ankunft": "",
+   "Kurztext": "Entspannter Opa sucht warmes Körbchen",
+   "Beschreibung": "Moshu lebte auf der Straße und traute zuerst niemandem. Cristina gewann mit viel Geduld sein Vertrauen und nahm ihn mit nach Hause. Eine Spendenaktion brachte schnell das Geld für die Reise zusammen.\n\nAuf seiner Pflegestelle ist er umgänglich und ruhig, fast tiefenentspannt. Was ihm noch fehlt, ist ein eigenes Zuhause für seine letzten Jahre.",
+   "Tempo": "ruhig",
+   "Andere Hunde": "",
+   "Kinder": "",
+   "Braucht Geduld": "",
+   "Freisteller": "frei-Moshu.webp",
+   "Fotos": "Moshu.jpg",
+   "Video": "",
+   "Paten gesucht": "ja",
+   "Rasse": "Mischling",
+   "Herkunft": "Rumänien",
+   "Familie": "",
+   "Fremde Menschen": "umgänglich, nachdem er Vertrauen gefasst hat",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "du es gern ruhig hast; du einem alten Hund seine letzten Jahre schenken möchtest; ein warmes Körbchen bei dir frei ist",
+   "Überlege es dir": "du einen Begleiter für Sport und lange Touren suchst. Moshu ist ein Senior.",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Beispielhund",
+   "Status": "unterwegs",
+   "Geboren": "",
+   "Geschlecht": "Hündin",
+   "Größe": "",
+   "PLZ": "",
+   "Ort": "",
+   "Lebt bei": "",
+   "Ankunft": "voraussichtlich Februar 2027",
+   "Kurztext": "So sieht ein Hund aus, der noch in Rumänien auf die Reise wartet.",
+   "Beschreibung": "Dieser Eintrag ist ein Beispiel. Sobald der Hund angekommen ist, trägt der Verein Postleitzahl und Ort ein. Dann erscheint er automatisch auf der Karte.",
+   "Tempo": "",
+   "Andere Hunde": "",
+   "Kinder": "",
+   "Braucht Geduld": "",
+   "Freisteller": "",
+   "Fotos": "",
+   "Video": "",
+   "Paten gesucht": "ja",
+   "Rasse": "",
+   "Herkunft": "Rumänien",
+   "Familie": "",
+   "Fremde Menschen": "",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "",
+   "Überlege es dir": "",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Whity",
+   "Status": "vermittelt",
+   "Geboren": "",
+   "Geschlecht": "",
+   "Größe": "",
+   "PLZ": "",
+   "Ort": "",
+   "Lebt bei": "",
+   "Ankunft": "",
+   "Kurztext": "Der Schönling hat die perfekte Familie gefunden.",
+   "Beschreibung": "Whity lebt heute bei seiner neuen Familie. Der Verein wünscht den dreien alles Gute.",
+   "Tempo": "",
+   "Andere Hunde": "",
+   "Kinder": "",
+   "Braucht Geduld": "",
+   "Freisteller": "frei-Whity.webp",
+   "Fotos": "Whity.jpg",
+   "Video": "",
+   "Paten gesucht": "",
+   "Rasse": "",
+   "Herkunft": "",
+   "Familie": "",
+   "Fremde Menschen": "",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "",
+   "Überlege es dir": "",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Flocke",
+   "Status": "vermittelt",
+   "Geboren": "",
+   "Geschlecht": "Hündin",
+   "Größe": "",
+   "PLZ": "",
+   "Ort": "",
+   "Lebt bei": "",
+   "Ankunft": "",
+   "Kurztext": "Endlich bei Menschen, die sie so lieben, wie sie ist.",
+   "Beschreibung": "Flocke hat ihre Menschen gefunden. Sie darf genau so sein, wie sie ist.",
+   "Tempo": "",
+   "Andere Hunde": "",
+   "Kinder": "",
+   "Braucht Geduld": "",
+   "Freisteller": "frei-Flocke.webp",
+   "Fotos": "Flocke.jpg",
+   "Video": "",
+   "Paten gesucht": "",
+   "Rasse": "",
+   "Herkunft": "",
+   "Familie": "",
+   "Fremde Menschen": "",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "",
+   "Überlege es dir": "",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Toby",
+   "Status": "vermittelt",
+   "Geboren": "",
+   "Geschlecht": "Rüde",
+   "Größe": "",
+   "PLZ": "",
+   "Ort": "",
+   "Lebt bei": "",
+   "Ankunft": "",
+   "Kurztext": "Ein kuscheliges Zuhause für diesen Riesenteddy.",
+   "Beschreibung": "Der große Teddy ist angekommen und hat jetzt ein kuscheliges Zuhause.",
+   "Tempo": "",
+   "Andere Hunde": "",
+   "Kinder": "",
+   "Braucht Geduld": "",
+   "Freisteller": "",
+   "Fotos": "Toby.jpg",
+   "Video": "",
+   "Paten gesucht": "",
+   "Rasse": "",
+   "Herkunft": "",
+   "Familie": "",
+   "Fremde Menschen": "",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "",
+   "Überlege es dir": "",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Tusik",
+   "Status": "vermittelt",
+   "Geboren": "",
+   "Geschlecht": "Rüde",
+   "Größe": "",
+   "PLZ": "",
+   "Ort": "",
+   "Lebt bei": "",
+   "Ankunft": "",
+   "Kurztext": "Auch der kleine Mann hat ein sehr schönes Zuhause gefunden.",
+   "Beschreibung": "Tusik lebt heute bei seiner eigenen Familie.",
+   "Tempo": "",
+   "Andere Hunde": "",
+   "Kinder": "",
+   "Braucht Geduld": "",
+   "Freisteller": "",
+   "Fotos": "Tusik.jpg",
+   "Video": "",
+   "Paten gesucht": "",
+   "Rasse": "",
+   "Herkunft": "",
+   "Familie": "",
+   "Fremde Menschen": "",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "",
+   "Überlege es dir": "",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Xena",
+   "Status": "vermittelt",
+   "Geboren": "",
+   "Geschlecht": "Hündin",
+   "Größe": "",
+   "PLZ": "",
+   "Ort": "",
+   "Lebt bei": "",
+   "Ankunft": "",
+   "Kurztext": "Eine tolle Familie mit Kindern und ganz viel Geduld.",
+   "Beschreibung": "",
+   "Tempo": "",
+   "Andere Hunde": "",
+   "Kinder": "",
+   "Braucht Geduld": "",
+   "Freisteller": "",
+   "Fotos": "",
+   "Video": "",
+   "Paten gesucht": "",
+   "Rasse": "",
+   "Herkunft": "",
+   "Familie": "",
+   "Fremde Menschen": "",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "",
+   "Überlege es dir": "",
+   "Vermittelt seit": ""
+  },
+  {
+   "Name": "Sheepy",
+   "Status": "vermittelt",
+   "Geboren": "",
+   "Geschlecht": "Rüde",
+   "Größe": "",
+   "PLZ": "",
+   "Ort": "",
+   "Lebt bei": "",
+   "Ankunft": "",
+   "Kurztext": "Auch unser Senior hat endlich ein neues Zuhause gefunden.",
+   "Beschreibung": "",
+   "Tempo": "",
+   "Andere Hunde": "",
+   "Kinder": "",
+   "Braucht Geduld": "",
+   "Freisteller": "",
+   "Fotos": "",
+   "Video": "",
+   "Paten gesucht": "",
+   "Rasse": "",
+   "Herkunft": "",
+   "Familie": "",
+   "Fremde Menschen": "",
+   "Katzen": "",
+   "Alleine bleiben": "",
+   "Autofahren": "",
+   "Leine": "",
+   "Stubenrein": "",
+   "Gesundheit": "",
+   "Passt zu dir": "",
+   "Überlege es dir": "",
+   "Vermittelt seit": ""
+  }
+ ],
+ "Fotos": [
+  {
+   "Datei": "Chiara2.jpg",
+   "Hund": "Chiara",
+   "Bildtext": "Erst schaut sie genau hin, dann kommt sie näher.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Chiara.jpg",
+   "Hund": "Chiara",
+   "Bildtext": "Schwarz-weiß mit heller Schwanzspitze: So erkennst du Chiara neben ihrer Schwester Cosma.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Sparky.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Im Laufschritt über die Wiese.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Sparky2.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Schwarze Maske, weiße Blesse, bernsteinfarbene Augen.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Sparky3.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Vollgas im Garten. Sparky braucht Menschen, die sich gern bewegen.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Cosma.jpg",
+   "Hund": "Cosma",
+   "Bildtext": "Rotbraun mit weißer Brust: Cosma ist die Schwester von Chiara.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Snoopy.jpg",
+   "Hund": "Snoopy",
+   "Bildtext": "Klein, hell und freundlich zu jedem, der zu Besuch kommt.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Neo.jpg",
+   "Hund": "Neo",
+   "Bildtext": "Noch vorsichtig, aber schon mittendrin auf seiner Pflegestelle.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Moshu.jpg",
+   "Hund": "Moshu",
+   "Bildtext": "Moshu kommt auf dich zu, ganz in seinem Tempo.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Whity.jpg",
+   "Hund": "Whity",
+   "Bildtext": "Whity in vollem Lauf.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Flocke.jpg",
+   "Hund": "Flocke",
+   "Bildtext": "Flocke mit dem aufmerksamen Blick.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Toby.jpg",
+   "Hund": "Toby",
+   "Bildtext": "Toby, bevor er zu seiner Familie zog.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Tusik.jpg",
+   "Hund": "Tusik",
+   "Bildtext": "Tusik macht Pause auf der Wiese.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Freilauf1.jpg",
+   "Hund": "",
+   "Bildtext": "Beim Freilauf in Haimar.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Freilauf2.jpg",
+   "Hund": "",
+   "Bildtext": "Drei Hunde spielen beim Freilauf in Haimar.",
+   "Sichtbar": "ja"
+  }
+ ],
+ "Spendenziele": [
+  {
+   "Titel": "Kastrationen in Rumänien",
+   "Text": "Jede Kastration verhindert Welpen, die auf der Straße landen.",
+   "Ziel in Euro": "3000",
+   "Stand in Euro": "1260",
+   "Beispielwert": "ja",
+   "Sichtbar": "ja"
+  },
+  {
+   "Titel": "Transport und Tierarzt",
+   "Text": "Reise nach Deutschland, Impfung, Chip und Behandlung.",
+   "Ziel in Euro": "2000",
+   "Stand in Euro": "1450",
+   "Beispielwert": "ja",
+   "Sichtbar": "ja"
+  },
+  {
+   "Titel": "Futter für Cristinas Hunde",
+   "Text": "Damit in Rumänien kein Napf leer bleibt.",
+   "Ziel in Euro": "800",
+   "Stand in Euro": "310",
+   "Beispielwert": "ja",
+   "Sichtbar": "ja"
+  }
+ ],
+ "Spendenbeträge": [
+  {
+   "Betrag in Euro": "10",
+   "Wirkung": "hilft beim Futter für Cristinas Hunde"
+  },
+  {
+   "Betrag in Euro": "25",
+   "Wirkung": "hilft bei Impfung und Chip"
+  },
+  {
+   "Betrag in Euro": "50",
+   "Wirkung": "hilft bei einer Kastration in Rumänien"
+  },
+  {
+   "Betrag in Euro": "100",
+   "Wirkung": "hilft bei Transport und Tierarzt"
+  }
+ ],
+ "Wunschliste": [
+  {
+   "Gegenstand": "Hundefutter, ungeöffnet",
+   "Dringend": "ja",
+   "Sichtbar": "ja"
+  },
+  {
+   "Gegenstand": "Decken und Handtücher",
+   "Dringend": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Gegenstand": "Sicherheitsgeschirre und Leinen",
+   "Dringend": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Gegenstand": "Transportboxen",
+   "Dringend": "",
+   "Sichtbar": "ja"
+  }
+ ],
+ "Freilauf": [
+  {
+   "Tag": "Samstag",
+   "Von": "12:00",
+   "Bis": "13:00",
+   "Für wen": "alle Hunde",
+   "Findet statt": "ja"
+  },
+  {
+   "Tag": "Sonntag",
+   "Von": "13:00",
+   "Bis": "14:00",
+   "Für wen": "Hunde bis 45 cm",
+   "Findet statt": "ja"
+  },
+  {
+   "Tag": "Sonntag",
+   "Von": "14:00",
+   "Bis": "15:00",
+   "Für wen": "große Hunde",
+   "Findet statt": "ja"
+  }
+ ],
+ "Termine": [
+  {
+   "Datum": "15.02.2027",
+   "Uhrzeit": "",
+   "Titel": "Info-Nachmittag für Pflegestellen",
+   "Ort": "Haimar und online",
+   "Text": "Fragen und Antworten für alle, die einen Hund zur Pflege aufnehmen möchten."
+  }
+ ],
+ "Fragen": [
+  {
+   "Frage": "Wie läuft eine Adoption ab?",
+   "Antwort": "Du schreibst uns, wir telefonieren, du lernst den Hund kennen. Danach besuchen wir dein Zuhause. Passt alles, unterschreibst du den Tierschutzvertrag und der Hund zieht ein.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Sind die Hunde gesund und kastriert?",
+   "Antwort": "Alle unsere Hunde sind geimpft, gechippt, gegen Parasiten behandelt und kastriert.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Welche Rasse ist mein Hund?",
+   "Antwort": "Das wissen wir meist nicht, weil wir die Elterntiere nicht kennen. Wir beschreiben dafür genau, wie sich der Hund auf seiner Pflegestelle verhält.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Ich muss meinen Hund abgeben. Helft ihr?",
+   "Antwort": "Ja. Ruf uns an, wir suchen gemeinsam nach einer Lösung. Dir entstehen dadurch keine Kosten.",
+   "Sichtbar": "ja"
+  }
+ ],
+ "Team": [
+  {
+   "Name": "Petra Sakar",
+   "Aufgabe": "Gründerin und stellvertretende Vorsitzende",
+   "Geschichte": "Petra hat Dog Rescue 2018 mit einem kleinen Team gegründet. Ein Jahr später waren schon 25 Menschen dabei. Sie ist selbst Pflegestelle und am Telefon, wenn ein Hund schnell Hilfe braucht.",
+   "Foto": "",
+   "E-Mail": "petra.sakar@dogrescue.de",
+   "Sichtbar": "ja"
+  },
+  {
+   "Name": "Belinda Grassi",
+   "Aufgabe": "1. Vorsitzende",
+   "Geschichte": "Hunde gehören seit ihrer Kindheit zu Belindas Familie. Im Verein engagiert sie sich seit 2018 und nimmt selbst Pflegehunde auf. 2025 hat sie ihren Hundetrainerschein bei der Tierärztekammer Niedersachsen gemacht.",
+   "Foto": "Belinda.jpg",
+   "E-Mail": "belinda.grassi@dogrescue.de",
+   "Sichtbar": "ja"
+  }
+ ],
+ "Börse": [
+  {
+   "Art": "Suche",
+   "PLZ": "31319",
+   "Ort": "Sehnde",
+   "Zeitraum": "12. bis 18. Januar",
+   "Hund": "Mischling, 18 kg, verträglich",
+   "Text": "Liebevolle Betreuung für eine Woche gesucht. Futter und Leinen bringe ich mit.",
+   "Freigegeben": "ja",
+   "KontaktTyp": "",
+   "KontaktWert": ""
+  },
+  {
+   "Art": "Biete",
+   "PLZ": "30159",
+   "Ort": "Hannover",
+   "Zeitraum": "tageweise, Wochenende",
+   "Hund": "bis mittelgroß",
+   "Text": "Ich arbeite zu Hause und gehe täglich lange spazieren. Gern erst eine Kennenlernrunde.",
+   "Freigegeben": "ja",
+   "KontaktTyp": "",
+   "KontaktWert": ""
+  },
+  {
+   "Art": "Suche",
+   "PLZ": "20095",
+   "Ort": "Hamburg",
+   "Zeitraum": "5. bis 14. Februar",
+   "Hund": "Labrador-Mix, 6 Jahre, ruhig",
+   "Text": "Braucht zwei schöne Runden am Tag und viel Ruhe.",
+   "Freigegeben": "ja",
+   "KontaktTyp": "",
+   "KontaktWert": ""
+  },
+  {
+   "Art": "Biete",
+   "PLZ": "31134",
+   "Ort": "Hildesheim",
+   "Zeitraum": "flexibel",
+   "Hund": "erfahren mit Tierschutzhunden",
+   "Text": "Eingezäunter Garten und eine ruhige Hündin sind vorhanden.",
+   "Freigegeben": "ja",
+   "KontaktTyp": "",
+   "KontaktWert": ""
+  }
+ ],
+ "Chronik": [
+  {
+   "Jahr": "2018",
+   "Ereignis": "Dog Rescue wird gegründet",
+   "Text": "Ein kleines Team um Petra Sakar fängt an.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Jahr": "2019",
+   "Ereignis": "Ein eigenes Gelände in Haimar",
+   "Text": "Der Freilauf beginnt. Im August lädt der Verein zum ersten großen Sommerfest ein.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Jahr": "2021",
+   "Ereignis": "Hilfe für die Smeura",
+   "Text": "Rund 700 Welpen brauchen Platz. Der Verein schickt Spenden und nimmt Hunde auf.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Jahr": "2026",
+   "Ereignis": "Chiara, Cosma, Sparky und die anderen",
+   "Text": "Sie warten gerade auf Menschen wie dich.",
+   "Sichtbar": "ja"
+  }
+ ],
+ "Geschichten": [
+  {
+   "Datum": "28.12.2026",
+   "Art": "Geschichte",
+   "Titel": "Zwei Schwestern und eine Frau, die jeden Tag wiederkam",
+   "Einleitung": "Wie Cristina Chiara und Cosma durchgebracht hat, bis endlich ein Platz frei war.",
+   "Text": "Cristina fand die beiden Schwestern allein auf der Straße. Bei ihr zu Hause war kein Platz mehr, sie konnte keinen weiteren Hund aufnehmen.\n\nIm Stich lassen wollte sie die beiden trotzdem nicht. Also fuhr sie Tag für Tag zu ihnen und brachte Futter. So lange, bis einige ihrer Schützlinge nach Deutschland reisen durften und Plätze frei wurden.\n\nHeute leben Chiara und Cosma auf einer Pflegestelle in Sehnde, toben durch den Garten und suchen ihr Zuhause.",
+   "Fotos": "Cosma.jpg, Chiara2.jpg, Chiara.jpg",
+   "Video": "",
+   "Hund": "Chiara",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datum": "28.12.2026",
+   "Art": "Fotos",
+   "Titel": "Sparky in Bewegung",
+   "Einleitung": "Neun Monate alt und kaum zu bremsen.",
+   "Text": "",
+   "Fotos": "Sparky3.jpg, Sparky.jpg, Sparky2.jpg",
+   "Video": "",
+   "Hund": "Sparky",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datum": "",
+   "Art": "Video",
+   "Titel": "Ein Besuch auf unserem Vereinsgelände",
+   "Einleitung": "Pflegehunde und Hunde, die schon ein Zuhause haben, treffen sich in Haimar.",
+   "Text": "",
+   "Fotos": "Freilauf2.jpg",
+   "Video": "https://www.youtube.com/watch?v=54Q7BmUNP4s",
+   "Hund": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datum": "",
+   "Art": "Interview",
+   "Titel": "Petra, wie hat das alles angefangen?",
+   "Einleitung": "Beispiel: So würde ein Interview aussehen. Die Antworten kommen von Petra.",
+   "Text": "Was war 2018 der Auslöser, einen Verein zu gründen?\n\nAn welchen Hund denkst du heute noch?\n\nWas passiert, wenn nachts jemand anruft?\n\nWas brauchst du gerade am dringendsten?",
+   "Fotos": "Freilauf1.jpg",
+   "Video": "",
+   "Hund": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datum": "28.12.2026",
+   "Art": "Geschichte",
+   "Titel": "Moshu, der Opa mit dem Blick",
+   "Einleitung": "Er hat auf der Straße gelebt und niemandem getraut. Dann kam die Geduld.",
+   "Text": "Als Cristina den Senior entdeckte, war er unsicher und hielt Abstand. Mit viel Geduld gewann sie sein Vertrauen und brachte ihn zu sich in Sicherheit.\n\nFür die Reise nach Deutschland haben viele Menschen gespendet, und das Geld kam schnell zusammen. Auf seiner Pflegestelle ist Moshu heute ruhig und umgänglich.\n\nIn Sicherheit ist er. Zu Hause noch nicht.",
+   "Fotos": "Moshu.jpg",
+   "Video": "",
+   "Hund": "Moshu",
+   "Sichtbar": "ja"
+  }
+ ]
+}
