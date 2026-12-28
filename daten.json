@@ -802,6 +802,18 @@
    "Text": "Mit einer Spende oder einem Zuhause",
    "Seite": "Alle Seiten",
    "Wo": "Laufender Hund, Banner, kleine Zeile"
+  },
+  {
+   "Stelle": "Hund sagt",
+   "Text": "Wuff!",
+   "Seite": "Alle Seiten",
+   "Wo": "Hund mit Hut, Sprechblasen"
+  },
+  {
+   "Stelle": "Hund Übersetzung",
+   "Text": "Danke für deine Hilfe!",
+   "Seite": "Alle Seiten",
+   "Wo": "Hund mit Hut, Ergebnis im Übersetzer"
   }
  ],
  "Hunde": [
