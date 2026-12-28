@@ -359,6 +359,18 @@
    "Wo": "Ganz oben, Text"
   },
   {
+   "Stelle": "Herzkarte Überschrift",
+   "Text": "Hier sind sie zu Hause",
+   "Seite": "Hunde: Zuhause gefunden",
+   "Wo": "Karte mit Herzen, Überschrift"
+  },
+  {
+   "Stelle": "Herzkarte Text",
+   "Text": "Jedes Herz steht für einen Ort, in dem Hunde von uns leben. Tippe eines an.",
+   "Seite": "Hunde: Zuhause gefunden",
+   "Wo": "Karte mit Herzen, Text"
+  },
+  {
    "Stelle": "Hund Gesundheit",
    "Text": "geimpft, gechippt, kastriert, gegen Parasiten behandelt",
    "Seite": "Seite eines Hundes",
