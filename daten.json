@@ -197,7 +197,7 @@
    "Kinder": "",
    "Braucht Geduld": "",
    "Freisteller": "frei-Chiara.webp",
-   "Fotos": "Chiara2.jpg, Chiara.jpg",
+   "Fotos": "Chiara2.jpg, Chiara.jpg, Chiara3.jpg, Chiara4.jpg, Chiara5.jpg, Chiara6.jpg, Chiara7.jpg",
    "Video": "",
    "Paten gesucht": "ja",
    "Rasse": "Mischling",
@@ -231,7 +231,7 @@
    "Kinder": "",
    "Braucht Geduld": "ja",
    "Freisteller": "frei-Sparky.webp",
-   "Fotos": "Sparky.jpg, Sparky2.jpg, Sparky3.jpg",
+   "Fotos": "Sparky.jpg, Sparky2.jpg, Sparky3.jpg, Sparky4.jpg, Sparky5.jpg, Sparky6.jpg, Sparky7.jpg, Sparky8.jpg, Sparky9.jpg",
    "Video": "",
    "Paten gesucht": "ja",
    "Rasse": "Mischling",
@@ -265,7 +265,7 @@
    "Kinder": "",
    "Braucht Geduld": "",
    "Freisteller": "frei-Cosma.webp",
-   "Fotos": "Cosma.jpg",
+   "Fotos": "Cosma.jpg, Cosma2.jpg, Cosma3.jpg, Cosma4.jpg, Cosma5.jpg, Cosma6.jpg",
    "Video": "",
    "Paten gesucht": "ja",
    "Rasse": "Mischling",
@@ -299,7 +299,7 @@
    "Kinder": "ja",
    "Braucht Geduld": "",
    "Freisteller": "frei-Snoopy.webp",
-   "Fotos": "Snoopy.jpg",
+   "Fotos": "Snoopy.jpg, Snoopy2.jpg, Snoopy3.jpg, Snoopy4.jpg",
    "Video": "",
    "Paten gesucht": "ja",
    "Rasse": "Mischling",
@@ -333,7 +333,7 @@
    "Kinder": "",
    "Braucht Geduld": "ja",
    "Freisteller": "frei-Neo.webp",
-   "Fotos": "Neo.jpg",
+   "Fotos": "Neo.jpg, Neo2.jpg, Neo3.jpg, Neo4.jpg, Neo5.jpg, Neo6.jpg",
    "Video": "",
    "Paten gesucht": "ja",
    "Rasse": "Mischling",
@@ -367,7 +367,7 @@
    "Kinder": "",
    "Braucht Geduld": "",
    "Freisteller": "frei-Moshu.webp",
-   "Fotos": "Moshu.jpg",
+   "Fotos": "Moshu.jpg, Moshu2.jpg, Moshu3.jpg, Moshu4.jpg",
    "Video": "",
    "Paten gesucht": "ja",
    "Rasse": "Mischling",
@@ -637,6 +637,36 @@
    "Sichtbar": "ja"
   },
   {
+   "Datei": "Chiara3.jpg",
+   "Hund": "Chiara",
+   "Bildtext": "Offener Blick, wedelnder Schwanz: So kommt Chiara dir entgegen.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Chiara4.jpg",
+   "Hund": "Chiara",
+   "Bildtext": "Chiara auf der Wiese, neugierig und ganz bei der Sache.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Chiara5.jpg",
+   "Hund": "Chiara",
+   "Bildtext": "Kopf runter, Augen hoch: Chiara prüft noch, wer da steht.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Chiara6.jpg",
+   "Hund": "Chiara",
+   "Bildtext": "An der Treppe schaut Chiara sich in Ruhe um.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Chiara7.jpg",
+   "Hund": "Chiara",
+   "Bildtext": "Chiara hört genau hin.",
+   "Sichtbar": "ja"
+  },
+  {
    "Datei": "Sparky.jpg",
    "Hund": "Sparky",
    "Bildtext": "Im Laufschritt über die Wiese.",
@@ -655,9 +685,75 @@
    "Sichtbar": "ja"
   },
   {
+   "Datei": "Sparky4.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Sparky mit seinem orangefarbenen Geschirr im Garten.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Sparky5.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Sparky in der Sonne, direkt hinter ihm ein Hundefreund.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Sparky6.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Mitten unter anderen Hunden fühlt Sparky sich wohl.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Sparky7.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Immer unterwegs: Sparky auf Erkundungstour.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Sparky8.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Sparky kommt angelaufen.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Sparky9.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Schwarze Ohren, weiße Blesse: Sparky von vorn.",
+   "Sichtbar": "ja"
+  },
+  {
    "Datei": "Cosma.jpg",
    "Hund": "Cosma",
    "Bildtext": "Rotbraun mit weißer Brust: Cosma ist die Schwester von Chiara.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Cosma2.jpg",
+   "Hund": "Cosma",
+   "Bildtext": "Die Ohren fliegen: Cosma kommt im Trab auf dich zu.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Cosma3.jpg",
+   "Hund": "Cosma",
+   "Bildtext": "Weiße Brust, weiße Beine und ein kleiner weißer Fleck auf der Stirn.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Cosma4.jpg",
+   "Hund": "Cosma",
+   "Bildtext": "Cosma schaut dich direkt an.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Cosma5.jpg",
+   "Hund": "Cosma",
+   "Bildtext": "Cosma und ihre Schwester Chiara schnuppern im Herbstlaub.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Cosma6.jpg",
+   "Hund": "Cosma",
+   "Bildtext": "Cosma im Garten.",
    "Sichtbar": "ja"
   },
   {
@@ -667,15 +763,81 @@
    "Sichtbar": "ja"
   },
   {
+   "Datei": "Snoopy2.jpg",
+   "Hund": "Snoopy",
+   "Bildtext": "Ein Haarbüschel steht immer ab: Snoopy auf seiner Pflegestelle.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Snoopy3.jpg",
+   "Hund": "Snoopy",
+   "Bildtext": "Snoopy ganz nah.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Snoopy4.jpg",
+   "Hund": "Snoopy",
+   "Bildtext": "Pfote hoch: Snoopy möchte spielen.",
+   "Sichtbar": "ja"
+  },
+  {
    "Datei": "Neo.jpg",
    "Hund": "Neo",
    "Bildtext": "Noch vorsichtig, aber schon mittendrin auf seiner Pflegestelle.",
    "Sichtbar": "ja"
   },
   {
+   "Datei": "Neo2.jpg",
+   "Hund": "Neo",
+   "Bildtext": "Neo sitzt schon ganz brav. Hinter ihm schaut ein anderer Hund zu.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Neo3.jpg",
+   "Hund": "Neo",
+   "Bildtext": "Neo steht auf langen, schlanken Beinen.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Neo4.jpg",
+   "Hund": "Neo",
+   "Bildtext": "Ein anderer Hund gibt Neo Sicherheit.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Neo5.jpg",
+   "Hund": "Neo",
+   "Bildtext": "Neo, bevor er auf seine Pflegestelle zog.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Neo6.jpg",
+   "Hund": "Neo",
+   "Bildtext": "Neo mit einem anderen jungen Hund, vor dem Umzug auf die Pflegestelle.",
+   "Sichtbar": "ja"
+  },
+  {
    "Datei": "Moshu.jpg",
    "Hund": "Moshu",
    "Bildtext": "Moshu kommt auf dich zu, ganz in seinem Tempo.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Moshu2.jpg",
+   "Hund": "Moshu",
+   "Bildtext": "Moshu steht gelassen im Hof.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Moshu3.jpg",
+   "Hund": "Moshu",
+   "Bildtext": "Moshu schaut, was nebenan passiert.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Moshu4.jpg",
+   "Hund": "Moshu",
+   "Bildtext": "Moshu döst auf einer weichen Decke am Fenster.",
    "Sichtbar": "ja"
   },
   {
