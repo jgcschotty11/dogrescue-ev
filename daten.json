@@ -391,7 +391,7 @@
   },
   {
    "Stelle": "Helfen Text",
-   "Text": "Fünf Wege. Such dir aus, was zu deinem Leben passt.",
+   "Text": "Sechs Wege. Such dir aus, was zu deinem Leben passt.",
    "Seite": "Helfen: Überblick",
    "Wo": "Ganz oben, Text"
   },
@@ -433,7 +433,7 @@
   },
   {
    "Stelle": "Hilfe 4 Titel",
-   "Text": "Mitglied oder Firma",
+   "Text": "Mitglied werden",
    "Seite": "Helfen: Überblick",
    "Wo": "Blaue Kachel Mitglied, Titel"
   },
@@ -454,6 +454,18 @@
    "Text": "Futter, Decken, Leinen, Transportboxen.",
    "Seite": "Helfen: Überblick",
    "Wo": "Orange Kachel Sachspenden, Text"
+  },
+  {
+   "Stelle": "Hilfe 6 Titel",
+   "Text": "Als Firma helfen",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Türkise Kachel Firmen, Titel"
+  },
+  {
+   "Stelle": "Hilfe 6 Text",
+   "Text": "Ihr übernehmt Kosten oder sammelt im Laden und im Büro.",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Türkise Kachel Firmen, Text"
   },
   {
    "Stelle": "Erfolg Hund",
@@ -554,38 +566,128 @@
   {
    "Stelle": "Mitglied Überschrift",
    "Text": "Den Verein mittragen",
-   "Seite": "Helfen: Mitglied und Firmen",
+   "Seite": "Helfen: Mitglied werden",
    "Wo": "Ganz oben, Überschrift"
   },
   {
    "Stelle": "Mitglied Text",
    "Text": "Regelmäßige Hilfe macht planbar, wie viele Hunde wir aufnehmen können.",
-   "Seite": "Helfen: Mitglied und Firmen",
+   "Seite": "Helfen: Mitglied werden",
    "Wo": "Ganz oben, Text"
   },
   {
    "Stelle": "Mitglied werden Überschrift",
    "Text": "Mitglied werden",
-   "Seite": "Helfen: Mitglied und Firmen",
+   "Seite": "Helfen: Mitglied werden",
    "Wo": "Links, Überschrift"
   },
   {
    "Stelle": "Mitglied werden Text",
    "Text": "Als Mitglied trägst du den Verein dauerhaft mit.",
-   "Seite": "Helfen: Mitglied und Firmen",
+   "Seite": "Helfen: Mitglied werden",
    "Wo": "Links, Text (zum Beispiel Jahresbeitrag ergänzen)"
   },
   {
    "Stelle": "Firma Überschrift",
-   "Text": "Als Firma helfen",
-   "Seite": "Helfen: Mitglied und Firmen",
-   "Wo": "Rechts, Überschrift"
+   "Text": "Eure Firma gibt Hunden eine zweite Chance",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Ganz oben, Überschrift"
   },
   {
    "Stelle": "Firma Text",
-   "Text": "Spendendose im Laden, Futter, Tierarztkosten oder eine Aktion im Team: Wir finden etwas, das passt.",
-   "Seite": "Helfen: Mitglied und Firmen",
-   "Wo": "Rechts, Text"
+   "Text": "Jeder Hund, der bei uns ankommt, braucht Sicherheit, einen Tierarzt und Zeit, bis sein Zuhause gefunden ist. Mit Firmen aus der Region an unserer Seite schaffen wir das für mehr Hunde.",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Firma Wege Überschrift",
+   "Text": "So kann eure Firma helfen",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Über den zwei Kacheln, Überschrift"
+  },
+  {
+   "Stelle": "Firma Weg 1 Titel",
+   "Text": "Kosten übernehmen",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Pinke Kachel, Titel"
+  },
+  {
+   "Stelle": "Firma Weg 1 Text",
+   "Text": "Geld hilft am schnellsten, weil wir es dort einsetzen, wo es gerade fehlt. Einmalig oder jeden Monat: Ihr tragt Tierarzt, Impfungen, Futter und Pflegestellen mit.",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Pinke Kachel, Text"
+  },
+  {
+   "Stelle": "Firma Weg 2 Titel",
+   "Text": "Eine Sammelbox aufstellen",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Orange Kachel, Titel"
+  },
+  {
+   "Stelle": "Firma Weg 2 Text",
+   "Text": "Im Laden, im Büro oder am Eingang. Besonders gebraucht werden gutes Futter, stabiles Spielzeug, Decken und Leinen.",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Orange Kachel, Text"
+  },
+  {
+   "Stelle": "Firma Gründe Überschrift",
+   "Text": "Was eure Firma davon hat",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Schwarzer Bereich, Überschrift"
+  },
+  {
+   "Stelle": "Firma Grund 1 Titel",
+   "Text": "Ein Team, das zusammenhält",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Schwarzer Bereich, Grund 1, Titel"
+  },
+  {
+   "Stelle": "Firma Grund 1 Text",
+   "Text": "Gemeinsam etwas Gutes zu tun verbindet und macht stolz.",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Schwarzer Bereich, Grund 1, Text"
+  },
+  {
+   "Stelle": "Firma Grund 2 Titel",
+   "Text": "Kunden, die euch vertrauen",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Schwarzer Bereich, Grund 2, Titel"
+  },
+  {
+   "Stelle": "Firma Grund 2 Text",
+   "Text": "Viele Menschen lieben Tiere. Sie sehen, dass eure Firma Verantwortung übernimmt.",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Schwarzer Bereich, Grund 2, Text"
+  },
+  {
+   "Stelle": "Firma Grund 3 Titel",
+   "Text": "Ein öffentliches Dankeschön",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Schwarzer Bereich, Grund 3, Titel"
+  },
+  {
+   "Stelle": "Firma Grund 3 Text",
+   "Text": "Wenn ihr möchtet, nennen wir euch auf unserer Website, in den sozialen Medien und bei unseren Veranstaltungen.",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Schwarzer Bereich, Grund 3, Text"
+  },
+  {
+   "Stelle": "Firma Schluss Überschrift",
+   "Text": "Lasst uns reden",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Ganz unten, Überschrift"
+  },
+  {
+   "Stelle": "Firma Schluss Text",
+   "Text": "Schreibt uns oder ruft an. Wir überlegen gemeinsam, was zu eurer Firma passt.",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Ganz unten, Text"
+  },
+  {
+   "Stelle": "Firma Spendenquittung",
+   "Text": "",
+   "Seite": "Helfen: Für Firmen",
+   "Wo": "Spendenquittung, ganz unten. LEER LASSEN, bis der Vorstand die Gemeinnützigkeit bestätigt hat. Vorschlag: Dog Rescue e.V. ist als gemeinnützig anerkannt. Für Geld- und Sachspenden stellen wir eine Spendenquittung für eure Buchhaltung aus."
   },
   {
    "Stelle": "Sachspenden Überschrift",
