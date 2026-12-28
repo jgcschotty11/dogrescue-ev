@@ -64,119 +64,717 @@
  "Texte": [
   {
    "Stelle": "Start Überschrift",
-   "Text": "Wir handeln. Und zwar jetzt."
+   "Text": "Wir handeln. Und zwar jetzt.",
+   "Seite": "Startseite",
+   "Wo": "Ganz oben, große Überschrift neben dem Hund"
   },
   {
    "Stelle": "Start Text",
-   "Text": "Wir holen Hunde aus der Not und finden Menschen, die bleiben."
+   "Text": "Wir holen Hunde aus der Not und finden Menschen, die bleiben.",
+   "Seite": "Startseite",
+   "Wo": "Ganz oben, Satz unter der Überschrift"
   },
   {
-   "Stelle": "Spenden Überschrift",
-   "Text": "Deine Spende bringt den nächsten Hund in Sicherheit"
+   "Stelle": "Start Knopf",
+   "Text": "Hund in deiner Nähe",
+   "Seite": "Startseite",
+   "Wo": "Ganz oben, weißer Knopf (nur am Computer)"
   },
   {
-   "Stelle": "Spenden Text",
-   "Text": "Wir arbeiten ehrenamtlich. Futter, Tierarzt, Kastration und Transport müssen trotzdem bezahlt werden."
+   "Stelle": "Weg Hund Titel",
+   "Text": "Ich suche einen Hund",
+   "Seite": "Startseite",
+   "Wo": "Blaue Kachel, Titel"
   },
   {
-   "Stelle": "Pflegestelle Text",
-   "Text": "Bei dir lernt ein Hund, Menschen zu vertrauen. Du gibst ihm ein Zuhause auf Zeit, bis seine Familie gefunden ist."
+   "Stelle": "Weg Hund Text",
+   "Text": "{Zahl} Hunde warten. Such nach Ort, Größe und Charakter.",
+   "Seite": "Startseite",
+   "Wo": "Blaue Kachel, Text. {Zahl} wird durch die Anzahl der Hunde ersetzt"
   },
   {
-   "Stelle": "Patenschaft Text",
-   "Text": "Du kannst keinen Hund aufnehmen? Übernimm einen Teil der Kosten für einen bestimmten Hund, bis er vermittelt ist."
+   "Stelle": "Weg Helfen Titel",
+   "Text": "Ich möchte helfen",
+   "Seite": "Startseite",
+   "Wo": "Pinke Kachel, Titel"
   },
   {
-   "Stelle": "Freilauf Text",
-   "Text": "Toben, schnuppern oder erst einmal zuschauen: rund 2.000 m², sicher eingezäunt. Du bist mit und ohne Hund willkommen."
+   "Stelle": "Weg Helfen Text",
+   "Text": "Mit Geld, Zeit oder einem Platz zu Hause.",
+   "Seite": "Startseite",
+   "Wo": "Pinke Kachel, Text"
   },
   {
-   "Stelle": "Credo Überschrift",
-   "Text": "Sie haben gesehen, was passiert, wenn niemand handelt."
+   "Stelle": "Weg Halter Titel",
+   "Text": "Ich habe einen Hund",
+   "Seite": "Startseite",
+   "Wo": "Orange Kachel, Titel"
   },
   {
-   "Stelle": "Credo Text",
-   "Text": "Petra und Belinda konnten nicht länger zusehen. Aus dieser Entscheidung ist ein Satz geworden, nach dem sie bis heute leben: Wir handeln. Und zwar jetzt."
+   "Stelle": "Weg Halter Text",
+   "Text": "Betreuung in der Nähe, Freilauf und Termine.",
+   "Seite": "Startseite",
+   "Wo": "Orange Kachel, Text"
   },
   {
-   "Stelle": "Verein Text",
-   "Text": "Wir sind Tierschützer, Tierpfleger und Tierliebhaber aus der Region. Wir vermitteln nicht nur Hunde, wir wollen, dass aus Hund und Mensch ein gutes Team wird."
+   "Stelle": "Start Suche Überschrift",
+   "Text": "Welcher Hund wartet in deiner Nähe?",
+   "Seite": "Startseite",
+   "Wo": "Karte mit Suche, Überschrift"
   },
   {
-   "Stelle": "Rumänien Text",
-   "Text": "Unsere Tierschützerin Cristina versorgt Hunde vor Ort. Gemeinsam mit Tierärzten organisieren wir Kastrationen, auch kostenlos für die Tiere von Anwohnern. So werden weniger Welpen geboren, die später auf der Straße landen. Seit 2021 unterstützen wir außerdem die Smeura, ein Tierheim mit rund 6.000 Hunden."
+   "Stelle": "Start Suche Text",
+   "Text": "Die meisten unserer Hunde leben schon auf Pflegestellen in Deutschland. Such dort, wo du wohnst.",
+   "Seite": "Startseite",
+   "Wo": "Karte mit Suche, Text"
   },
   {
-   "Stelle": "Börse Text",
-   "Text": "Krankenhaus, Urlaub, Spätschicht oder einfach mal Hilfe beim Gassigehen: Hier finden Hundehalter Menschen in ihrer Nähe."
+   "Stelle": "Wischen Überschrift",
+   "Text": "Wisch dich zu deinem Hund",
+   "Seite": "Startseite",
+   "Wo": "Hunde zum Wischen, Überschrift"
   },
   {
-   "Stelle": "Börse Hinweis",
-   "Text": "Die Börse ist Nachbarschaftshilfe unter Hundehaltern. Sie ist keine Vermittlung unserer Tierschutzhunde, und der Verein prüft die Angebote nicht. Lernt euch vorher in Ruhe kennen und klärt, wer im Schadensfall haftet."
-  },
-  {
-   "Stelle": "Geschichten Text",
-   "Text": "Was unsere Hunde erlebt haben, wer ihnen hilft und wie es nach dem Einzug weitergeht."
-  },
-  {
-   "Stelle": "Belinda Text",
-   "Text": "Belinda ist auch Hundetrainerin mit eigener Praxis. Das ist ihr eigenes Angebot und unabhängig vom Verein."
-  },
-  {
-   "Stelle": "Erfolg Überschrift",
-   "Text": "Ihr habt Moshu nach Deutschland gebracht"
-  },
-  {
-   "Stelle": "Erfolg Text",
-   "Text": "Viele übersehen alte Hunde. Ihr habt hingeschaut. Eure Spenden haben die Kosten für Moshus Ausreise gedeckt. Heute lebt er auf einer Pflegestelle in Braunschweig und sucht das Letzte, was ihm noch fehlt: sein eigenes Zuhause."
-  },
-  {
-   "Stelle": "Erfolg Hund",
-   "Text": "Moshu"
-  },
-  {
-   "Stelle": "Reise 1 Überschrift",
-   "Text": "Allein auf der Straße"
-  },
-  {
-   "Stelle": "Reise 1 Text",
-   "Text": "Moshu lebt als alter Hund auf der Straße in Rumänien. Als Cristina ihn entdeckt, traut er ihr nicht."
-  },
-  {
-   "Stelle": "Reise 2 Überschrift",
-   "Text": "Cristina bleibt dran"
-  },
-  {
-   "Stelle": "Reise 2 Text",
-   "Text": "Mit viel Geduld gewinnt sie sein Vertrauen. Dann nimmt sie ihn mit zu sich nach Hause. Zum ersten Mal ist er in Sicherheit."
-  },
-  {
-   "Stelle": "Reise 3 Überschrift",
-   "Text": "Ihr bezahlt die Fahrt"
-  },
-  {
-   "Stelle": "Reise 3 Text",
-   "Text": "Der Verein ruft zu Spenden auf. Das Geld für den Transport kommt schnell zusammen, und Moshu darf losfahren."
-  },
-  {
-   "Stelle": "Reise 4 Überschrift",
-   "Text": "Ankunft in Braunschweig"
-  },
-  {
-   "Stelle": "Reise 4 Text",
-   "Text": "Auf seiner Pflegestelle zeigt er sich umgänglich und ruhig, fast tiefenentspannt."
-  },
-  {
-   "Stelle": "Reise 5 Überschrift",
-   "Text": "Ein Stück fehlt noch"
-  },
-  {
-   "Stelle": "Reise 5 Text",
-   "Text": "Moshu ist in Sicherheit, aber noch nicht zu Hause. Er sucht Menschen für seine letzten Jahre."
+   "Stelle": "Wischen Text",
+   "Text": "Nach rechts heißt merken, nach links heißt weiter. Tippe auf einen Hund, um alles über ihn zu lesen.",
+   "Seite": "Startseite",
+   "Wo": "Hunde zum Wischen, Text"
   },
   {
    "Stelle": "Reise Hund",
-   "Text": "Moshu"
+   "Text": "Moshu",
+   "Seite": "Startseite",
+   "Wo": "Reise nach Deutschland: Name des Hundes, genau wie im Tab Hunde"
+  },
+  {
+   "Stelle": "Reise 1 Überschrift",
+   "Text": "Allein auf der Straße",
+   "Seite": "Startseite",
+   "Wo": "Reise, 1. Station, Überschrift"
+  },
+  {
+   "Stelle": "Reise 1 Text",
+   "Text": "Moshu lebt als alter Hund auf der Straße in Rumänien. Als Cristina ihn entdeckt, traut er ihr nicht.",
+   "Seite": "Startseite",
+   "Wo": "Reise, 1. Station, Text"
+  },
+  {
+   "Stelle": "Reise 2 Überschrift",
+   "Text": "Cristina bleibt dran",
+   "Seite": "Startseite",
+   "Wo": "Reise, 2. Station, Überschrift"
+  },
+  {
+   "Stelle": "Reise 2 Text",
+   "Text": "Mit viel Geduld gewinnt sie sein Vertrauen. Dann nimmt sie ihn mit zu sich nach Hause. Zum ersten Mal ist er in Sicherheit.",
+   "Seite": "Startseite",
+   "Wo": "Reise, 2. Station, Text"
+  },
+  {
+   "Stelle": "Reise 3 Überschrift",
+   "Text": "Ihr bezahlt die Fahrt",
+   "Seite": "Startseite",
+   "Wo": "Reise, 3. Station, Überschrift"
+  },
+  {
+   "Stelle": "Reise 3 Text",
+   "Text": "Der Verein ruft zu Spenden auf. Das Geld für den Transport kommt schnell zusammen, und Moshu darf losfahren.",
+   "Seite": "Startseite",
+   "Wo": "Reise, 3. Station, Text"
+  },
+  {
+   "Stelle": "Reise 4 Überschrift",
+   "Text": "Ankunft in Braunschweig",
+   "Seite": "Startseite",
+   "Wo": "Reise, 4. Station, Überschrift"
+  },
+  {
+   "Stelle": "Reise 4 Text",
+   "Text": "Auf seiner Pflegestelle zeigt er sich umgänglich und ruhig, fast tiefenentspannt.",
+   "Seite": "Startseite",
+   "Wo": "Reise, 4. Station, Text"
+  },
+  {
+   "Stelle": "Reise 5 Überschrift",
+   "Text": "Ein Stück fehlt noch",
+   "Seite": "Startseite",
+   "Wo": "Reise, 5. Station, Überschrift"
+  },
+  {
+   "Stelle": "Reise 5 Text",
+   "Text": "Moshu ist in Sicherheit, aber noch nicht zu Hause. Er sucht Menschen für seine letzten Jahre.",
+   "Seite": "Startseite",
+   "Wo": "Reise, 5. Station, Text"
+  },
+  {
+   "Stelle": "Vermittelt Überschrift",
+   "Text": "Sie haben es geschafft",
+   "Seite": "Startseite",
+   "Wo": "Vermittelte Hunde, Überschrift"
+  },
+  {
+   "Stelle": "Vermittelt Text",
+   "Text": "Diese Hunde haben über den Verein ihr Zuhause gefunden.",
+   "Seite": "Startseite",
+   "Wo": "Vermittelte Hunde, Text"
+  },
+  {
+   "Stelle": "Start Geschichten Überschrift",
+   "Text": "Geschichten dahinter",
+   "Seite": "Startseite",
+   "Wo": "Drei Geschichten, Überschrift"
+  },
+  {
+   "Stelle": "Start Termine Überschrift",
+   "Text": "Komm vorbei",
+   "Seite": "Startseite",
+   "Wo": "Freilauf und nächster Termin, Überschrift"
+  },
+  {
+   "Stelle": "Notfall Überschrift",
+   "Text": "Dein Hund braucht dringend Hilfe?",
+   "Seite": "Startseite",
+   "Wo": "Ganz unten, schwarzer Bereich, Überschrift"
+  },
+  {
+   "Stelle": "Notfall Text",
+   "Text": "Du weißt nicht mehr weiter oder hast einen Hund in Not gesehen? Ruf an, Tag und Nacht.",
+   "Seite": "Startseite",
+   "Wo": "Ganz unten, schwarzer Bereich, Text"
+  },
+  {
+   "Stelle": "Hunde Überschrift",
+   "Text": "Finde deinen Hund",
+   "Seite": "Hunde: Alle Hunde",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Hunde Text",
+   "Text": "Gib deine Postleitzahl oder deinen Ort ein. Wir zeigen dir, wer in der Nähe wohnt. Du siehst nur den Ort, nie die Adresse.",
+   "Seite": "Hunde: Alle Hunde",
+   "Wo": "Ganz oben, Text über der Suche"
+  },
+  {
+   "Stelle": "Wunsch Überschrift",
+   "Text": "Beschreib deinen Wunschhund",
+   "Seite": "Hunde: Alle Hunde",
+   "Wo": "Wunschsuche, Überschrift"
+  },
+  {
+   "Stelle": "Ablauf Überschrift",
+   "Text": "So kommt ein Hund zu dir",
+   "Seite": "Hunde: Alle Hunde und Fragen",
+   "Wo": "So kommt ein Hund zu dir, Überschrift"
+  },
+  {
+   "Stelle": "Ablauf 1 Titel",
+   "Text": "Melden",
+   "Seite": "Hunde: Alle Hunde und Fragen",
+   "Wo": "Schritt 1, Titel"
+  },
+  {
+   "Stelle": "Ablauf 1 Text",
+   "Text": "Schreib uns, welcher Hund dir gefällt, und lass eine Telefonnummer da.",
+   "Seite": "Hunde: Alle Hunde und Fragen",
+   "Wo": "Schritt 1, Text"
+  },
+  {
+   "Stelle": "Ablauf 2 Titel",
+   "Text": "Kennenlernen",
+   "Seite": "Hunde: Alle Hunde und Fragen",
+   "Wo": "Schritt 2, Titel"
+  },
+  {
+   "Stelle": "Ablauf 2 Text",
+   "Text": "Du triffst den Hund, allein oder beim Freilauf in Haimar.",
+   "Seite": "Hunde: Alle Hunde und Fragen",
+   "Wo": "Schritt 2, Text"
+  },
+  {
+   "Stelle": "Ablauf 3 Titel",
+   "Text": "Vorkontrolle",
+   "Seite": "Hunde: Alle Hunde und Fragen",
+   "Wo": "Schritt 3, Titel"
+  },
+  {
+   "Stelle": "Ablauf 3 Text",
+   "Text": "Wir besuchen dich zu Hause und klären offene Fragen.",
+   "Seite": "Hunde: Alle Hunde und Fragen",
+   "Wo": "Schritt 3, Text"
+  },
+  {
+   "Stelle": "Ablauf 4 Titel",
+   "Text": "Einziehen",
+   "Seite": "Hunde: Alle Hunde und Fragen",
+   "Wo": "Schritt 4, Titel"
+  },
+  {
+   "Stelle": "Ablauf 4 Text",
+   "Text": "Du unterschreibst den Tierschutzvertrag. Dein Hund ist geimpft, gechippt und kastriert.",
+   "Seite": "Hunde: Alle Hunde und Fragen",
+   "Wo": "Schritt 4, Text"
+  },
+  {
+   "Stelle": "Kommt bald Überschrift",
+   "Text": "Neu, kommt bald",
+   "Seite": "Hunde: Neu, kommt bald",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Kommt bald Text",
+   "Text": "Noch in Rumänien oder gerade auf der Reise. Der Ort steht fest, sobald der Hund bei Petra, Belinda oder einer Pflegestelle ist.",
+   "Seite": "Hunde: Neu, kommt bald",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Zuhause gefunden Überschrift",
+   "Text": "Zuhause gefunden",
+   "Seite": "Hunde: Zuhause gefunden",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Zuhause gefunden Text",
+   "Text": "Für diese Hunde ist die Suche vorbei. Sie leben heute bei ihren Familien.",
+   "Seite": "Hunde: Zuhause gefunden",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Hund Gesundheit",
+   "Text": "geimpft, gechippt, kastriert, gegen Parasiten behandelt",
+   "Seite": "Seite eines Hundes",
+   "Wo": "Unter der Geschichte, Zeile Gesundheit (gilt für alle Hunde)"
+  },
+  {
+   "Stelle": "Hund Fragen Überschrift",
+   "Text": "Was du uns fragen kannst",
+   "Seite": "Seite eines Hundes",
+   "Wo": "Fragen zum Antippen, Überschrift"
+  },
+  {
+   "Stelle": "Hund Fragen Text",
+   "Text": "Dazu steht noch nichts fest oder es hängt von deinem Zuhause ab. Tippe an, was dich interessiert.",
+   "Seite": "Seite eines Hundes",
+   "Wo": "Fragen zum Antippen, Text"
+  },
+  {
+   "Stelle": "Hund Schritt Überschrift",
+   "Text": "Dein nächster Schritt",
+   "Seite": "Seite eines Hundes",
+   "Wo": "Schwarzer Bereich, Überschrift"
+  },
+  {
+   "Stelle": "Hund Schritt Text",
+   "Text": "Schreib uns kurz, wie du wohnst und welche Erfahrung du hast. Wir rufen dich zurück und machen ein Treffen mit {Name} aus.",
+   "Seite": "Seite eines Hundes",
+   "Wo": "Schwarzer Bereich, Text. {Name} wird durch den Namen des Hundes ersetzt"
+  },
+  {
+   "Stelle": "Helfen Überschrift",
+   "Text": "So kannst du helfen",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Helfen Text",
+   "Text": "Fünf Wege. Such dir aus, was zu deinem Leben passt.",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Hilfe 1 Titel",
+   "Text": "Geld spenden",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Pinke Kachel Spenden, Titel"
+  },
+  {
+   "Stelle": "Hilfe 1 Text",
+   "Text": "Einmalig oder monatlich, ab einem kleinen Betrag.",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Pinke Kachel Spenden, Text"
+  },
+  {
+   "Stelle": "Hilfe 2 Titel",
+   "Text": "Pate werden",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Lila Kachel Patenschaft, Titel"
+  },
+  {
+   "Stelle": "Hilfe 2 Text",
+   "Text": "Du trägst die Kosten für einen bestimmten Hund mit.",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Lila Kachel Patenschaft, Text"
+  },
+  {
+   "Stelle": "Hilfe 3 Titel",
+   "Text": "Pflegestelle werden",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Grüne Kachel Pflegestelle, Titel"
+  },
+  {
+   "Stelle": "Hilfe 3 Text",
+   "Text": "Du gibst einem Hund ein Zuhause auf Zeit.",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Grüne Kachel Pflegestelle, Text"
+  },
+  {
+   "Stelle": "Hilfe 4 Titel",
+   "Text": "Mitglied oder Firma",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Blaue Kachel Mitglied, Titel"
+  },
+  {
+   "Stelle": "Hilfe 4 Text",
+   "Text": "Du trägst den Verein dauerhaft mit.",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Blaue Kachel Mitglied, Text"
+  },
+  {
+   "Stelle": "Hilfe 5 Titel",
+   "Text": "Sachen bringen",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Orange Kachel Sachspenden, Titel"
+  },
+  {
+   "Stelle": "Hilfe 5 Text",
+   "Text": "Futter, Decken, Leinen, Transportboxen.",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Orange Kachel Sachspenden, Text"
+  },
+  {
+   "Stelle": "Erfolg Hund",
+   "Text": "Moshu",
+   "Seite": "Helfen: Überblick und Spenden",
+   "Wo": "Erfolg im türkisen Bereich: Name des Hundes, genau wie im Tab Hunde"
+  },
+  {
+   "Stelle": "Erfolg Überschrift",
+   "Text": "Ihr habt Moshu nach Deutschland gebracht",
+   "Seite": "Helfen: Überblick und Spenden",
+   "Wo": "Erfolg im türkisen Bereich, Überschrift"
+  },
+  {
+   "Stelle": "Erfolg Text",
+   "Text": "Viele übersehen alte Hunde. Ihr habt hingeschaut. Eure Spenden haben die Kosten für Moshus Ausreise gedeckt. Heute lebt er auf einer Pflegestelle in Braunschweig und sucht das Letzte, was ihm noch fehlt: sein eigenes Zuhause.",
+   "Seite": "Helfen: Überblick und Spenden",
+   "Wo": "Erfolg im türkisen Bereich, Text. Leer lassen blendet den Bereich aus"
+  },
+  {
+   "Stelle": "Spenden Überschrift",
+   "Text": "Deine Spende bringt den nächsten Hund in Sicherheit",
+   "Seite": "Helfen: Spenden (auch Startseite)",
+   "Wo": "Ganz oben neben den Beträgen, Überschrift"
+  },
+  {
+   "Stelle": "Spenden Text",
+   "Text": "Wir arbeiten ehrenamtlich. Futter, Tierarzt, Kastration und Transport müssen trotzdem bezahlt werden.",
+   "Seite": "Helfen: Spenden (auch Startseite)",
+   "Wo": "Ganz oben neben den Beträgen, Text"
+  },
+  {
+   "Stelle": "Spenden Ziele Überschrift",
+   "Text": "Dafür sammeln wir gerade",
+   "Seite": "Helfen: Spenden",
+   "Wo": "Über den Spendenzielen"
+  },
+  {
+   "Stelle": "Patenschaft Überschrift",
+   "Text": "Pate werden",
+   "Seite": "Helfen: Pate werden",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Patenschaft Text",
+   "Text": "Du kannst keinen Hund aufnehmen? Übernimm einen Teil der Kosten für einen bestimmten Hund, bis er vermittelt ist.",
+   "Seite": "Helfen: Pate werden",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Patenschaft Hunde Überschrift",
+   "Text": "Für wen möchtest du da sein?",
+   "Seite": "Helfen: Pate werden",
+   "Wo": "Über den Hunden"
+  },
+  {
+   "Stelle": "Pflegestelle Überschrift",
+   "Text": "Pflegestelle werden",
+   "Seite": "Helfen: Pflegestelle",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Pflegestelle Text",
+   "Text": "Bei dir lernt ein Hund, Menschen zu vertrauen. Du gibst ihm ein Zuhause auf Zeit, bis seine Familie gefunden ist.",
+   "Seite": "Helfen: Pflegestelle",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Pflegestelle Ablauf Überschrift",
+   "Text": "So läuft es ab",
+   "Seite": "Helfen: Pflegestelle",
+   "Wo": "Neben dem Foto, Überschrift"
+  },
+  {
+   "Stelle": "Pflegestelle Schritt 1",
+   "Text": "Du schreibst uns oder rufst an.",
+   "Seite": "Helfen: Pflegestelle",
+   "Wo": "Neben dem Foto, Punkt 1"
+  },
+  {
+   "Stelle": "Pflegestelle Schritt 2",
+   "Text": "Wir sprechen über dein Zuhause, deine Zeit und deine Erfahrung.",
+   "Seite": "Helfen: Pflegestelle",
+   "Wo": "Neben dem Foto, Punkt 2"
+  },
+  {
+   "Stelle": "Pflegestelle Schritt 3",
+   "Text": "Wir suchen gemeinsam einen Hund, der zu dir passt.",
+   "Seite": "Helfen: Pflegestelle",
+   "Wo": "Neben dem Foto, Punkt 3"
+  },
+  {
+   "Stelle": "Pflegestelle Schritt 4",
+   "Text": "Der Hund zieht ein. Wir bleiben an deiner Seite, bis er vermittelt ist.",
+   "Seite": "Helfen: Pflegestelle",
+   "Wo": "Neben dem Foto, Punkt 4"
+  },
+  {
+   "Stelle": "Mitglied Überschrift",
+   "Text": "Den Verein mittragen",
+   "Seite": "Helfen: Mitglied und Firmen",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Mitglied Text",
+   "Text": "Regelmäßige Hilfe macht planbar, wie viele Hunde wir aufnehmen können.",
+   "Seite": "Helfen: Mitglied und Firmen",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Mitglied werden Überschrift",
+   "Text": "Mitglied werden",
+   "Seite": "Helfen: Mitglied und Firmen",
+   "Wo": "Links, Überschrift"
+  },
+  {
+   "Stelle": "Mitglied werden Text",
+   "Text": "Als Mitglied trägst du den Verein dauerhaft mit.",
+   "Seite": "Helfen: Mitglied und Firmen",
+   "Wo": "Links, Text (zum Beispiel Jahresbeitrag ergänzen)"
+  },
+  {
+   "Stelle": "Firma Überschrift",
+   "Text": "Als Firma helfen",
+   "Seite": "Helfen: Mitglied und Firmen",
+   "Wo": "Rechts, Überschrift"
+  },
+  {
+   "Stelle": "Firma Text",
+   "Text": "Spendendose im Laden, Futter, Tierarztkosten oder eine Aktion im Team: Wir finden etwas, das passt.",
+   "Seite": "Helfen: Mitglied und Firmen",
+   "Wo": "Rechts, Text"
+  },
+  {
+   "Stelle": "Sachspenden Überschrift",
+   "Text": "Das brauchen die Hunde",
+   "Seite": "Helfen: Sachspenden",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Sachspenden Text",
+   "Text": "Sachspenden nehmen wir beim Freilauf in Haimar an. Ruf bitte kurz vorher an.",
+   "Seite": "Helfen: Sachspenden",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Börse Überschrift",
+   "Text": "Hilfe-Börse",
+   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Börse Text",
+   "Text": "Krankenhaus, Urlaub, Spätschicht oder einfach mal Hilfe beim Gassigehen: Hier finden Hundehalter Menschen in ihrer Nähe.",
+   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Wo": "Ganz oben, Text über der Suche"
+  },
+  {
+   "Stelle": "Börse Hinweis",
+   "Text": "Die Börse ist Nachbarschaftshilfe unter Hundehaltern. Sie ist keine Vermittlung unserer Tierschutzhunde, und der Verein prüft die Angebote nicht. Lernt euch vorher in Ruhe kennen und klärt, wer im Schadensfall haftet.",
+   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Wo": "Unter der Karte, nach „Wofür ist das?“"
+  },
+  {
+   "Stelle": "Börse Fußnote",
+   "Text": "Das sind Beispieleinträge. Der Verein leitet deine Nachricht weiter. Direkt erreichst du nur, wer damit einverstanden ist.",
+   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Wo": "Ganz unten, kleine Schrift unter den Einträgen"
+  },
+  {
+   "Stelle": "Freilauf Überschrift",
+   "Text": "Freilauf in Haimar",
+   "Seite": "Für Hundehalter: Freilauf (auch Startseite)",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Freilauf Text",
+   "Text": "Toben, schnuppern oder erst einmal zuschauen: rund 2.000 m², sicher eingezäunt. Du bist mit und ohne Hund willkommen.",
+   "Seite": "Für Hundehalter: Freilauf",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Freilauf Adresse",
+   "Text": "Harberstraße, Ecke Mehrumer Straße, 31319 Sehnde OT Haimar",
+   "Seite": "Für Hundehalter: Freilauf (auch Kontakt)",
+   "Wo": "Ganz oben, Adresse unter dem Knopf. Der Knopf Route öffnen nutzt sie auch"
+  },
+  {
+   "Stelle": "Freilauf Zeiten Überschrift",
+   "Text": "Jede Woche",
+   "Seite": "Für Hundehalter: Freilauf",
+   "Wo": "Über den wöchentlichen Zeiten"
+  },
+  {
+   "Stelle": "Termine Überschrift",
+   "Text": "Nächste Veranstaltungen",
+   "Seite": "Für Hundehalter: Freilauf",
+   "Wo": "Über den Veranstaltungen"
+  },
+  {
+   "Stelle": "Verein Überschrift",
+   "Text": "Seit 2018 für Hunde da",
+   "Seite": "Über uns: Petra und Belinda",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Verein Text",
+   "Text": "Wir sind Tierschützer, Tierpfleger und Tierliebhaber aus der Region. Wir vermitteln nicht nur Hunde, wir wollen, dass aus Hund und Mensch ein gutes Team wird.",
+   "Seite": "Über uns: Petra und Belinda",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Credo Überschrift",
+   "Text": "Sie haben gesehen, was passiert, wenn niemand handelt.",
+   "Seite": "Über uns: Petra und Belinda (auch Startseite)",
+   "Wo": "Schwarzer Bereich, Überschrift"
+  },
+  {
+   "Stelle": "Credo Text",
+   "Text": "Petra und Belinda konnten nicht länger zusehen. Aus dieser Entscheidung ist ein Satz geworden, nach dem sie bis heute leben: Wir handeln. Und zwar jetzt.",
+   "Seite": "Über uns: Petra und Belinda (auch Startseite)",
+   "Wo": "Schwarzer Bereich, Text"
+  },
+  {
+   "Stelle": "Belinda Überschrift",
+   "Text": "Hundetraining mit Belinda",
+   "Seite": "Über uns: Petra und Belinda",
+   "Wo": "Kasten unter Belinda, Überschrift"
+  },
+  {
+   "Stelle": "Belinda Text",
+   "Text": "Belinda ist auch Hundetrainerin mit eigener Praxis. Das ist ihr eigenes Angebot und unabhängig vom Verein.",
+   "Seite": "Über uns: Petra und Belinda",
+   "Wo": "Kasten unter Belinda, Text"
+  },
+  {
+   "Stelle": "Chronik Überschrift",
+   "Text": "Wie es weiterging",
+   "Seite": "Über uns: Petra und Belinda",
+   "Wo": "Über den Jahreszahlen"
+  },
+  {
+   "Stelle": "Geschichten Überschrift",
+   "Text": "Geschichten",
+   "Seite": "Über uns: Geschichten",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Geschichten Text",
+   "Text": "Was unsere Hunde erlebt haben, wer ihnen hilft und wie es nach dem Einzug weitergeht.",
+   "Seite": "Über uns: Geschichten",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Geschichten Aufruf Überschrift",
+   "Text": "Du hast einen Hund von uns?",
+   "Seite": "Über uns: Geschichten",
+   "Wo": "Ganz unten, Überschrift"
+  },
+  {
+   "Stelle": "Geschichten Aufruf Text",
+   "Text": "Schick uns Fotos, ein kurzes Video oder ein paar Zeilen. Wir zeigen hier gern, wie es euch geht.",
+   "Seite": "Über uns: Geschichten",
+   "Wo": "Ganz unten, Text"
+  },
+  {
+   "Stelle": "Rumänien Überschrift",
+   "Text": "Unsere Arbeit in Rumänien",
+   "Seite": "Über uns: Rumänien",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Rumänien Text",
+   "Text": "Unsere Tierschützerin Cristina versorgt Hunde vor Ort. Gemeinsam mit Tierärzten organisieren wir Kastrationen, auch kostenlos für die Tiere von Anwohnern. So werden weniger Welpen geboren, die später auf der Straße landen. Seit 2021 unterstützen wir außerdem die Smeura, ein Tierheim mit rund 6.000 Hunden.",
+   "Seite": "Über uns: Rumänien",
+   "Wo": "Text links neben den Spendenzielen"
+  },
+  {
+   "Stelle": "Fragen Überschrift",
+   "Text": "Häufige Fragen",
+   "Seite": "Über uns: Fragen",
+   "Wo": "Ganz oben und neben den Fragen, Überschrift"
+  },
+  {
+   "Stelle": "Fragen Text",
+   "Text": "Deine Frage fehlt? Schreib uns oder ruf an.",
+   "Seite": "Über uns: Fragen",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Kontakt Überschrift",
+   "Text": "Schreib uns",
+   "Seite": "Über uns: Kontakt",
+   "Wo": "Ganz oben, Überschrift"
+  },
+  {
+   "Stelle": "Kontakt Text",
+   "Text": "Wir arbeiten ehrenamtlich und melden uns, so schnell wir können.",
+   "Seite": "Über uns: Kontakt",
+   "Wo": "Ganz oben, Text"
+  },
+  {
+   "Stelle": "Kontakt Adresse",
+   "Text": "Gretenberger Str. 65, 31319 Sehnde",
+   "Seite": "Über uns: Kontakt",
+   "Wo": "Adresse des Vereins neben dem Formular"
+  },
+  {
+   "Stelle": "Impressum Name",
+   "Text": "Tierschutzverein Dog Rescue e.V.",
+   "Seite": "Impressum",
+   "Wo": "Zeile 1, Name des Vereins"
+  },
+  {
+   "Stelle": "Impressum Adresse",
+   "Text": "Gretenberger Str. 65, 31319 Sehnde OT Gretenberg",
+   "Seite": "Impressum",
+   "Wo": "Zeile 2, Adresse"
+  },
+  {
+   "Stelle": "Impressum Vorstand",
+   "Text": "Vorstand: Belinda Grassi (1. Vorsitzende), Petra Sakar (stellvertretende Vorsitzende)",
+   "Seite": "Impressum",
+   "Wo": "Vorstand"
+  },
+  {
+   "Stelle": "Impressum Register",
+   "Text": "Vereinsregister 201272, Amtsgericht Hildesheim",
+   "Seite": "Impressum",
+   "Wo": "Vereinsregister"
+  },
+  {
+   "Stelle": "Impressum Hinweis",
+   "Text": "Der vollständige Text wird vor dem Start übernommen.",
+   "Seite": "Impressum",
+   "Wo": "Letzter Absatz"
   }
  ],
  "Hunde": [

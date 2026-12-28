@@ -26,3 +26,7 @@ Den Eintrag `noindex` und den Hinweis "Entwurf mit Beispielinhalten" in `index.h
 ## Sprachen
 
 Deutsch ist die Ausgangssprache. `sprachen.json` enthält Englisch, Türkisch, Arabisch, Polnisch und Russisch. Texte, die neu ins Google Sheet kommen, übersetzt der Tab „Übersetzung“ automatisch. Direktlink zu einer Sprache: `?lang=tr` (en, tr, ar, pl, ru, de).
+
+## Texte ändern
+
+Alle Texte stehen im Google Sheet, Tab „Texte“: Seite, genaue Stelle, Text. Mit `?texte` an der Adresse zeigt die Website beim Antippen, in welchem Tab und in welcher Zeile ein Text steht.
