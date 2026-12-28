@@ -200,8 +200,8 @@ const term=()=>D.Termine.filter(x=>{const m=/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/.ex
 const ablauf=()=>`<section class="s tint"><div class="w"><h2 class="rv">${T('Ablauf Überschrift')}</h2><ol class="ab">${[[T('Ablauf 1 Titel'),T('Ablauf 1 Text')],[T('Ablauf 2 Titel'),T('Ablauf 2 Text')],[T('Ablauf 3 Titel'),T('Ablauf 3 Text')],[T('Ablauf 4 Titel'),T('Ablauf 4 Text')]].map((x,n)=>`<li class="rv"><b>${n+1}</b><h3>${x[0]}</h3><p>${x[1]}</p></li>`).join('')}</ol></div></section>`;
 /* Tab Zuhause gefunden: Hunde aus früheren Jahren, ohne eigene Seite, weil Namen mehrfach vorkommen */
 let gq='',gn=24,gy='';
-/* Jahr als Überschrift: aus Spalte Jahr, bei Hunden im Tab Hunde aus Vermittelt seit. Ältestes Jahr zuerst, ohne Jahr ganz unten. */
-const jv=(a,b)=>!a-!b||a.localeCompare(b),jz=s=>/(?:19|20)\d\d/.exec(s||'')?.[0]||'';
+/* Jahr als Überschrift: aus Spalte Jahr, bei Hunden im Tab Hunde aus Vermittelt seit. Neuestes Jahr zuerst, ohne Jahr ganz unten. */
+const jv=(a,b)=>b.localeCompare(a),jz=s=>/(?:19|20)\d\d/.exec(s||'')?.[0]||'';
 const frueher=()=>(D['Zuhause gefunden']||[]).map((d,i)=>({d,i})).filter(({d})=>d.Name.trim()&&ja(d.Sichtbar)),
 fcard=({d,i})=>{const f=li(d.Foto)[0],j=[d['Alter damals']&&'Alter damals: '+d['Alter damals']].filter(Boolean);return`<article class="cell"><div class="dog alt" data-alt="${i}" style="--c:${CO[i%CO.length]}">${f?`<span class="im"><img class="ph" src="${src(f)}" alt="${e(d.Name)}" loading="lazy"></span>`:''}<span class="nf"><b class="nm">${e(d.Name)}</b>${j.map(x=>`<span class="fa">${e(x)}</span>`).join('')}${d.Text?`<span class="kt">${e(d.Text)}</span>`:''}${d['Text damals']?`<details><summary>Text von damals</summary><p>${e(d['Text damals'])}</p></details>`:''}</span></div></article>`},
 gRes=()=>{const q=norm(gq),t=n=>!q||norm(n).includes(q),A=[...home().map(d=>({y:jz(d['Vermittelt seit']),n:d.Name,c:()=>card(d)})),...frueher().map(x=>({y:jz(x.d.Jahr),p:/foto/i.test(x.d.Jahr||''),n:x.d.Name,c:()=>fcard(x)}))].filter(x=>t(x.n)),Y=[...new Set(A.map(x=>x.y))].sort(jv);if(gy&&!Y.includes(gy==='-'?'':gy))gy='';
