@@ -2,7 +2,7 @@
  "Einstellungen": [
   {
    "Feld": "Hinweis oben",
-   "Wert": "",
+   "Wert": "Test vom Sheet",
    "Erklärung": "Wichtige Nachricht ganz oben auf jeder Seite. Leer lassen, wenn es nichts gibt."
   },
   {
