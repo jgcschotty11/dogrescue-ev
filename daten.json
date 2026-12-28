@@ -22,13 +22,18 @@
   },
   {
    "Feld": "IBAN",
-   "Wert": "",
+   "Wert": "DE20 8306 5408 0004 0701 94",
    "Erklärung": "Hier eintragen. Danach erscheint der QR-Code für Banking-Apps."
   },
   {
    "Feld": "PayPal-Link",
-   "Wert": "",
-   "Erklärung": "Link zum PayPal-Spendenkonto des Vereins. Leer = kein PayPal-Knopf."
+   "Wert": "petra.sakar@dogrescue.de",
+   "Erklärung": "PayPal-Adresse (E-Mail) oder Spendenlink des Vereins. Leer = kein PayPal."
+  },
+  {
+   "Feld": "PayPal-Hinweis",
+   "Wert": "PayPal über Freundeoption an:",
+   "Erklärung": "Satz über der PayPal-Adresse. Erscheint nur, wenn darüber eine E-Mail-Adresse steht."
   },
   {
    "Feld": "Steuerhinweis",
