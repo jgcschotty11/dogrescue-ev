@@ -1382,6 +1382,84 @@
    "Sichtbar": "ja"
   },
   {
+   "Datei": "Sparky.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Im Laufschritt über die Wiese.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Sparky2.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Schwarze Maske, weiße Blesse, bernsteinfarbene Augen.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Sparky3.jpg",
+   "Hund": "Sparky",
+   "Bildtext": "Vollgas im Garten. Sparky braucht Menschen, die sich gern bewegen.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Cosma.jpg",
+   "Hund": "Cosma",
+   "Bildtext": "Rotbraun mit weißer Brust: Cosma ist die Schwester von Chiara.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Snoopy.jpg",
+   "Hund": "Snoopy",
+   "Bildtext": "Klein, hell und freundlich zu jedem, der zu Besuch kommt.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Neo.jpg",
+   "Hund": "Neo",
+   "Bildtext": "Noch vorsichtig, aber schon mittendrin auf seiner Pflegestelle.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Moshu.jpg",
+   "Hund": "Moshu",
+   "Bildtext": "Moshu kommt auf dich zu, ganz in seinem Tempo.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Whity.jpg",
+   "Hund": "Whity",
+   "Bildtext": "Whity in vollem Lauf.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Flocke.jpg",
+   "Hund": "Flocke",
+   "Bildtext": "Flocke mit dem aufmerksamen Blick.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Toby.jpg",
+   "Hund": "Toby",
+   "Bildtext": "Toby, bevor er zu seiner Familie zog.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Tusik.jpg",
+   "Hund": "Tusik",
+   "Bildtext": "Tusik macht Pause auf der Wiese.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Freilauf1.jpg",
+   "Hund": "",
+   "Bildtext": "Beim Freilauf in Haimar.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Freilauf2.jpg",
+   "Hund": "",
+   "Bildtext": "Drei Hunde spielen beim Freilauf in Haimar.",
+   "Sichtbar": "ja"
+  },
+  {
    "Datei": "Chiara3.jpg",
    "Hund": "Chiara",
    "Bildtext": "Offener Blick, wedelnder Schwanz: So kommt Chiara dir entgegen.",
@@ -1409,24 +1487,6 @@
    "Datei": "Chiara7.jpg",
    "Hund": "Chiara",
    "Bildtext": "Chiara hört genau hin.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Sparky.jpg",
-   "Hund": "Sparky",
-   "Bildtext": "Im Laufschritt über die Wiese.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Sparky2.jpg",
-   "Hund": "Sparky",
-   "Bildtext": "Schwarze Maske, weiße Blesse, bernsteinfarbene Augen.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Sparky3.jpg",
-   "Hund": "Sparky",
-   "Bildtext": "Vollgas im Garten. Sparky braucht Menschen, die sich gern bewegen.",
    "Sichtbar": "ja"
   },
   {
@@ -1466,12 +1526,6 @@
    "Sichtbar": "ja"
   },
   {
-   "Datei": "Cosma.jpg",
-   "Hund": "Cosma",
-   "Bildtext": "Rotbraun mit weißer Brust: Cosma ist die Schwester von Chiara.",
-   "Sichtbar": "ja"
-  },
-  {
    "Datei": "Cosma2.jpg",
    "Hund": "Cosma",
    "Bildtext": "Die Ohren fliegen: Cosma kommt im Trab auf dich zu.",
@@ -1499,36 +1553,6 @@
    "Datei": "Cosma6.jpg",
    "Hund": "Cosma",
    "Bildtext": "Cosma im Garten.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Snoopy.jpg",
-   "Hund": "Snoopy",
-   "Bildtext": "Klein, hell und freundlich zu jedem, der zu Besuch kommt.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Snoopy2.jpg",
-   "Hund": "Snoopy",
-   "Bildtext": "Ein Haarbüschel steht immer ab: Snoopy auf seiner Pflegestelle.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Snoopy3.jpg",
-   "Hund": "Snoopy",
-   "Bildtext": "Snoopy ganz nah.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Snoopy4.jpg",
-   "Hund": "Snoopy",
-   "Bildtext": "Pfote hoch: Snoopy möchte spielen.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Neo.jpg",
-   "Hund": "Neo",
-   "Bildtext": "Noch vorsichtig, aber schon mittendrin auf seiner Pflegestelle.",
    "Sichtbar": "ja"
   },
   {
@@ -1562,9 +1586,21 @@
    "Sichtbar": "ja"
   },
   {
-   "Datei": "Moshu.jpg",
-   "Hund": "Moshu",
-   "Bildtext": "Moshu kommt auf dich zu, ganz in seinem Tempo.",
+   "Datei": "Snoopy2.jpg",
+   "Hund": "Snoopy",
+   "Bildtext": "Ein Haarbüschel steht immer ab: Snoopy auf seiner Pflegestelle.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Snoopy3.jpg",
+   "Hund": "Snoopy",
+   "Bildtext": "Snoopy ganz nah.",
+   "Sichtbar": "ja"
+  },
+  {
+   "Datei": "Snoopy4.jpg",
+   "Hund": "Snoopy",
+   "Bildtext": "Pfote hoch: Snoopy möchte spielen.",
    "Sichtbar": "ja"
   },
   {
@@ -1584,85 +1620,49 @@
    "Hund": "Moshu",
    "Bildtext": "Moshu döst auf einer weichen Decke am Fenster.",
    "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Whity.jpg",
-   "Hund": "Whity",
-   "Bildtext": "Whity in vollem Lauf.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Flocke.jpg",
-   "Hund": "Flocke",
-   "Bildtext": "Flocke mit dem aufmerksamen Blick.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Toby.jpg",
-   "Hund": "Toby",
-   "Bildtext": "Toby, bevor er zu seiner Familie zog.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Tusik.jpg",
-   "Hund": "Tusik",
-   "Bildtext": "Tusik macht Pause auf der Wiese.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Freilauf1.jpg",
-   "Hund": "",
-   "Bildtext": "Beim Freilauf in Haimar.",
-   "Sichtbar": "ja"
-  },
-  {
-   "Datei": "Freilauf2.jpg",
-   "Hund": "",
-   "Bildtext": "Drei Hunde spielen beim Freilauf in Haimar.",
-   "Sichtbar": "ja"
   }
  ],
  "Spendenziele": [
   {
    "Titel": "Kastrationen in Rumänien",
    "Text": "Jede Kastration verhindert Welpen, die auf der Straße landen.",
-   "Ziel in Euro": "3000",
-   "Stand in Euro": "1260",
+   "Ziel in Euro": "3,000 €",
+   "Stand in Euro": "1,260 €",
    "Beispielwert": "ja",
    "Sichtbar": "ja"
   },
   {
    "Titel": "Transport und Tierarzt",
    "Text": "Reise nach Deutschland, Impfung, Chip und Behandlung.",
-   "Ziel in Euro": "2000",
-   "Stand in Euro": "1450",
+   "Ziel in Euro": "2,000 €",
+   "Stand in Euro": "1,450 €",
    "Beispielwert": "ja",
    "Sichtbar": "ja"
   },
   {
    "Titel": "Futter für Cristinas Hunde",
    "Text": "Damit in Rumänien kein Napf leer bleibt.",
-   "Ziel in Euro": "800",
-   "Stand in Euro": "310",
+   "Ziel in Euro": "800 €",
+   "Stand in Euro": "310 €",
    "Beispielwert": "ja",
    "Sichtbar": "ja"
   }
  ],
  "Spendenbeträge": [
   {
-   "Betrag in Euro": "10",
+   "Betrag in Euro": "10 €",
    "Wirkung": "hilft beim Futter für Cristinas Hunde"
   },
   {
-   "Betrag in Euro": "25",
+   "Betrag in Euro": "25 €",
    "Wirkung": "hilft bei Impfung und Chip"
   },
   {
-   "Betrag in Euro": "50",
+   "Betrag in Euro": "50 €",
    "Wirkung": "hilft bei einer Kastration in Rumänien"
   },
   {
-   "Betrag in Euro": "100",
+   "Betrag in Euro": "100 €",
    "Wirkung": "hilft bei Transport und Tierarzt"
   }
  ],

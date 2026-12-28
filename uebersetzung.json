@@ -1,1 +1,142 @@
-{}
+{
+ "Sechs Wege. Such dir aus, was zu deinem Leben passt.": [
+  "Six paths. Choose the one that suits your life.",
+  "Altı yol. Hayatınıza uygun olanı seçin.",
+  "ستة مسارات. اختر المسار الذي يناسب حياتك.",
+  "Sześć ścieżek. Wybierz tę, która pasuje do Twojego życia.",
+  "Шесть путей. Выберите тот, который подходит именно вам."
+ ],
+ "Ihr übernehmt Kosten oder sammelt im Laden und im Büro.": [
+  "You cover the costs or collect donations in the store and office.",
+  "Mağaza ve ofiste masrafları siz karşılıyorsunuz veya bağış topluyorsunuz.",
+  "تتكفل أنت بتغطية التكاليف أو جمع التبرعات في المتجر والمكتب.",
+  "Koszty pokrywasz sam lub zbierasz datki w sklepie i biurze.",
+  "Вы покрываете расходы или собираете пожертвования в магазине и офисе."
+ ],
+ "Eure Firma gibt Hunden eine zweite Chance": [
+  "Your company gives dogs a second chance",
+  "Şirketiniz köpeklere ikinci bir şans veriyor.",
+  "شركتكم تمنح الكلاب فرصة ثانية",
+  "Twoja firma daje psom drugą szansę",
+  "Ваша компания дает собакам второй шанс."
+ ],
+ "Jeder Hund, der bei uns ankommt, braucht Sicherheit, einen Tierarzt und Zeit, bis sein Zuhause gefunden ist. Mit Firmen aus der Region an unserer Seite schaffen wir das für mehr Hunde.": [
+  "Every dog ​​that arrives at our shelter needs safety, a veterinarian, and time until its forever home is found. With local businesses by our side, we can provide this for more dogs.",
+  "Barınağımıza gelen her köpeğin güvenliğe, veteriner hekime ve kalıcı yuvasını bulana kadar zamana ihtiyacı var. Yerel işletmelerin desteğiyle, daha fazla köpeğe bunu sağlayabiliriz.",
+  "يحتاج كل كلب يصل إلى ملجأنا إلى الأمان والرعاية البيطرية والوقت الكافي حتى يجد منزله الدائم. وبدعم من الشركات المحلية، نستطيع توفير ذلك لعدد أكبر من الكلاب.",
+  "Każdy pies, który trafia do naszego schroniska, potrzebuje bezpieczeństwa, weterynarza i czasu, zanim znajdzie swój stały dom. Dzięki wsparciu lokalnych firm możemy zapewnić to większej liczbie psów.",
+  "Каждой собаке, поступающей в наш приют, необходимы безопасность, ветеринар и время, пока не будет найден её постоянный дом. Благодаря поддержке местных предприятий мы можем обеспечить это большему количеству собак."
+ ],
+ "So kann eure Firma helfen": [
+  "Here's how your company can help",
+  "Şirketiniz işte böyle yardımcı olabilir.",
+  "إليك كيف يمكن لشركتك أن تساعدك",
+  "Oto, jak Twoja firma może pomóc",
+  "Вот как ваша компания может помочь."
+ ],
+ "Kosten übernehmen": [
+  "to absorb cost",
+  "maliyeti karşılamak",
+  "لتحمل التكاليف",
+  "absorbować koszty",
+  "поглотить затраты"
+ ],
+ "Geld hilft am schnellsten, weil wir es dort einsetzen, wo es gerade fehlt. Einmalig oder jeden Monat: Ihr tragt Tierarzt, Impfungen, Futter und Pflegestellen mit.": [
+  "Money helps the fastest because we use it where it's most needed. Whether a one-time donation or a monthly contribution: you'll be helping to cover veterinary costs, vaccinations, food, and foster care.",
+  "Para, en çok ihtiyaç duyulan yerlerde kullanıldığı için en hızlı şekilde yardımcı olur. İster tek seferlik bir bağış olsun ister aylık katkı: veteriner masraflarını, aşıları, mama ve geçici bakım masraflarını karşılamaya yardımcı olacaksınız.",
+  "يُعدّ المال أسرع وسيلة للمساهمة لأننا نستخدمه حيث تشتد الحاجة إليه. سواءً أكان تبرعًا لمرة واحدة أو مساهمة شهرية، فإنك ستساعد في تغطية تكاليف العلاج البيطري والتطعيمات والطعام ورعاية الحيوانات.",
+  "Pieniądze pomagają najszybciej, ponieważ wykorzystujemy je tam, gdzie są najbardziej potrzebne. Niezależnie od tego, czy jest to jednorazowa darowizna, czy comiesięczna składka: pomożesz pokryć koszty leczenia weterynaryjnego, szczepień, karmy i opieki zastępczej.",
+  "Деньги помогают быстрее всего, потому что мы используем их там, где они больше всего нужны. Будь то разовое пожертвование или ежемесячный взнос, вы поможете покрыть расходы на ветеринарное обслуживание, вакцинацию, корм и содержание животных в приемных семьях."
+ ],
+ "Eine Sammelbox aufstellen": [
+  "Set up a collection box",
+  "Bir bağış kutusu kurun.",
+  "قم بوضع صندوق تجميع",
+  "Przygotuj puszkę na datki",
+  "Установите ящик для сбора пожертвований."
+ ],
+ "Im Laden, im Büro oder am Eingang. Besonders gebraucht werden gutes Futter, stabiles Spielzeug, Decken und Leinen.": [
+  "In the shop, in the office, or at the entrance. Good quality food, sturdy toys, blankets, and leashes are especially needed.",
+  "Dükkânda, ofiste veya girişte. Özellikle kaliteli mama, sağlam oyuncaklar, battaniyeler ve tasmalar gereklidir.",
+  "في المتجر، أو في المكتب، أو عند المدخل. هناك حاجة ماسة إلى طعام عالي الجودة، وألعاب متينة، وبطانيات، وأحزمة.",
+  "W sklepie, w biurze lub przy wejściu. Szczególnie potrzebne są dobrej jakości karma, solidne zabawki, koce i smycze.",
+  "В магазине, в офисе или у входа. Особенно необходимы качественный корм, прочные игрушки, одеяла и поводки."
+ ],
+ "Was eure Firma davon hat": [
+  "What your company gains from this",
+  "Şirketinizin bundan kazanacağı faydalar",
+  "ما الذي ستجنيه شركتك من هذا؟",
+  "Co Twoja firma dzięki temu zyskuje?",
+  "Что ваша компания получит от этого?"
+ ],
+ "Ein Team, das zusammenhält": [
+  "A team that sticks together",
+  "Birbirine kenetlenmiş bir takım",
+  "فريق متماسك",
+  "Zespół, który trzyma się razem",
+  "Команда, которая держится вместе"
+ ],
+ "Gemeinsam etwas Gutes zu tun verbindet und macht stolz.": [
+  "Doing something good together creates a bond and makes us proud.",
+  "Birlikte iyi bir şey yapmak aramızda bir bağ oluşturur ve bizi gururlandırır.",
+  "إن القيام بشيء جيد معاً يخلق رابطة ويجعلنا فخورين.",
+  "Robienie czegoś dobrego razem tworzy więź i sprawia, że ​​jesteśmy dumni.",
+  "Совместные добрые дела укрепляют связь и вызывают чувство гордости."
+ ],
+ "Kunden, die euch vertrauen": [
+  "Customers who trust you",
+  "Size güvenen müşteriler",
+  "عملاء يثقون بك",
+  "Klienci, którzy Ci ufają",
+  "Клиенты, которые вам доверяют"
+ ],
+ "Viele Menschen lieben Tiere. Sie sehen, dass eure Firma Verantwortung übernimmt.": [
+  "Many people love animals. They see that your company takes responsibility.",
+  "Birçok insan hayvanları sever. Şirketinizin sorumluluk aldığını görüyorlar.",
+  "كثير من الناس يحبون الحيوانات. إنهم يرون أن شركتكم تتحمل المسؤولية.",
+  "Wiele osób kocha zwierzęta. Widzą, że Twoja firma bierze na siebie odpowiedzialność.",
+  "Многие люди любят животных. Они видят, что ваша компания берет на себя ответственность."
+ ],
+ "Ein öffentliches Dankeschön": [
+  "A public thank you",
+  "Herkese açık bir teşekkür",
+  "شكر علني",
+  "Publiczne podziękowanie",
+  "Публичная благодарность"
+ ],
+ "Wenn ihr möchtet, nennen wir euch auf unserer Website, in den sozialen Medien und bei unseren Veranstaltungen.": [
+  "If you wish, we will mention you on our website, in social media and at our events.",
+  "Dilerseniz, sizi web sitemizde, sosyal medyada ve etkinliklerimizde belirtebiliriz.",
+  "إذا رغبتم، فسوف نذكركم على موقعنا الإلكتروني، وفي وسائل التواصل الاجتماعي، وفي فعالياتنا.",
+  "Jeśli sobie tego życzysz, wspomnimy o Tobie na naszej stronie internetowej, w mediach społecznościowych i podczas naszych wydarzeń.",
+  "При желании мы упомянем вас на нашем сайте, в социальных сетях и на наших мероприятиях."
+ ],
+ "Lasst uns reden": [
+  "Let's talk",
+  "Konuşalım",
+  "لنتحدث",
+  "Porozmawiajmy",
+  "Давайте поговорим"
+ ],
+ "Schreibt uns oder ruft an. Wir überlegen gemeinsam, was zu eurer Firma passt.": [
+  "Write to us or give us a call. We'll work together to figure out what suits your company.",
+  "Bize yazın veya bizi arayın. Şirketinize en uygun çözümü birlikte bulalım.",
+  "راسلنا أو اتصل بنا. سنعمل معًا لتحديد ما يناسب شركتك.",
+  "Napisz do nas lub zadzwoń. Wspólnie ustalimy, co będzie najlepsze dla Twojej firmy.",
+  "Напишите нам или позвоните. Мы вместе определим, что подходит именно вашей компании."
+ ],
+ "Spendenquittung auf Anfrage": [
+  "Donation receipt available upon request.",
+  "Bağış makbuzu talep üzerine verilebilir.",
+  "إيصال التبرع متاح عند الطلب.",
+  "Potwierdzenie darowizny dostępne na życzenie.",
+  "Квитанция о пожертвовании предоставляется по запросу."
+ ],
+ "Woofi Translator": [
+  "Woofi Translator",
+  "Woofi Çevirmen",
+  "مترجم ووفي",
+  "Tłumacz Woofi",
+  "Woofi Translator"
+ ]
+}
