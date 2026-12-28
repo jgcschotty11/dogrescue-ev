@@ -17,9 +17,15 @@ In den Ordner `fotos` hochladen: Hochformat, etwa 1200 x 1600 Pixel, unter 500 K
 Danach den Dateinamen im Sheet beim Hund in der Spalte Fotos eintragen.
 
 ## Google Sheet
-Die Seite liest das Sheet direkt, sobald es für alle mit dem Link lesbar ist
-(Freigeben > Jeder mit dem Link > Betrachter). Sonst zeigt sie `daten.json`.
-Private Nachrichten und Telefonnummern gehören dann nicht in das Sheet.
+Ein Skript auf GitHub (`scripts/sheet_holen.py`, Zeitplan in `.github/workflows/sheet.yml`) liest das Sheet
+tagsüber etwa alle 30 Minuten und speichert den Stand als `daten.json` und `uebersetzung.json`. Besucher bekommen nur
+diese Dateien, ihr Gerät fragt nicht bei Google an. Ist das Sheet nicht erreichbar oder ein Tab beschädigt,
+bleibt der letzte gute Stand stehen.
+
+- Sofort übernehmen: auf GitHub „Actions“ > „Google Sheet auf die Website holen“ > „Run workflow“.
+- Änderungen vorab ansehen: `?sheet` an die Adresse hängen. Nur dann liest die Seite direkt aus dem Sheet.
+- Das Sheet muss freigegeben bleiben (Freigeben > Jeder mit dem Link > Betrachter).
+  Private Nachrichten und Telefonnummern gehören deshalb nicht hinein.
 
 ## Vor dem Start
 Den Eintrag `noindex` und den Hinweis "Entwurf mit Beispielinhalten" in `index.html` entfernen.
