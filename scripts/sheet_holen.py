@@ -38,6 +38,15 @@ def tabelle(tab, pflicht):
     raise ValueError("Überschriften fehlen: " + ", ".join(pflicht))
 
 
+def zahl(t):
+    """Beträge kommen als „3,000 €“ oder „3.000 €“ aus dem Sheet. Die Seite braucht 3000."""
+    z = re.sub(r"[^\d.,]", "", t)
+    if re.fullmatch(r"\d{1,3}([.,]\d{3})+", z):
+        return re.sub(r"[.,]", "", z)
+    z = re.sub(r"[.,]0+$", "", z)
+    return z.replace(",", ".") if re.fullmatch(r"\d+([.,]\d+)?", z) else t
+
+
 def schreiben(datei, inhalt):
     neu = json.dumps(inhalt, ensure_ascii=False, indent=1) + "\n"
     if datei.exists() and json.loads(datei.read_text(encoding="utf-8")) == inhalt:
@@ -57,6 +66,7 @@ def main():
                 raise ValueError("keine Zeilen")
             neu[tab] = [{s: x.get(s, "") for s in spalten} for x in roh]
             for x in neu[tab]:
+                x.update({k: zahl(v) for k, v in x.items() if k.endswith("in Euro")})
                 if re.fullmatch(r"\d{4}", x.get("PLZ", "")):
                     x["PLZ"] = "0" + x["PLZ"]
             if tab in FEST:

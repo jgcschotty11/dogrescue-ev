@@ -1626,43 +1626,43 @@
   {
    "Titel": "Kastrationen in Rumänien",
    "Text": "Jede Kastration verhindert Welpen, die auf der Straße landen.",
-   "Ziel in Euro": "3,000 €",
-   "Stand in Euro": "1,260 €",
+   "Ziel in Euro": "3000",
+   "Stand in Euro": "1260",
    "Beispielwert": "ja",
    "Sichtbar": "ja"
   },
   {
    "Titel": "Transport und Tierarzt",
    "Text": "Reise nach Deutschland, Impfung, Chip und Behandlung.",
-   "Ziel in Euro": "2,000 €",
-   "Stand in Euro": "1,450 €",
+   "Ziel in Euro": "2000",
+   "Stand in Euro": "1450",
    "Beispielwert": "ja",
    "Sichtbar": "ja"
   },
   {
    "Titel": "Futter für Cristinas Hunde",
    "Text": "Damit in Rumänien kein Napf leer bleibt.",
-   "Ziel in Euro": "800 €",
-   "Stand in Euro": "310 €",
+   "Ziel in Euro": "800",
+   "Stand in Euro": "310",
    "Beispielwert": "ja",
    "Sichtbar": "ja"
   }
  ],
  "Spendenbeträge": [
   {
-   "Betrag in Euro": "10 €",
+   "Betrag in Euro": "10",
    "Wirkung": "hilft beim Futter für Cristinas Hunde"
   },
   {
-   "Betrag in Euro": "25 €",
+   "Betrag in Euro": "25",
    "Wirkung": "hilft bei Impfung und Chip"
   },
   {
-   "Betrag in Euro": "50 €",
+   "Betrag in Euro": "50",
    "Wirkung": "hilft bei einer Kastration in Rumänien"
   },
   {
-   "Betrag in Euro": "100 €",
+   "Betrag in Euro": "100",
    "Wirkung": "hilft bei Transport und Tierarzt"
   }
  ],
