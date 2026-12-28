@@ -79,6 +79,11 @@
    "Feld": "Laufender Hund alle Minuten",
    "Wert": "3",
    "Erklärung": "Danach läuft er immer wieder in diesem Abstand, in Minuten."
+  },
+  {
+   "Feld": "Karte nur Herzen",
+   "Wert": "nein",
+   "Erklärung": "Karte bei Zuhause gefunden. nein = Herzen mit den Namen der Hunde. ja = nur Herzen mit Ort und Anzahl."
   }
  ],
  "Texte": [
