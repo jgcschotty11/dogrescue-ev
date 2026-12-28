@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="660" height="660">
+<defs>
+<linearGradient id="hut" x1="0" x2="1"><stop offset="0" stop-color="#cfc6b2"/><stop offset=".3" stop-color="#fffaf0"/><stop offset=".7" stop-color="#f6edda"/><stop offset="1" stop-color="#b9ae98"/></linearGradient>
+<linearGradient id="band" x1="0" x2="1"><stop offset="0" stop-color="#152a5c"/><stop offset=".4" stop-color="#2f55a8"/><stop offset="1" stop-color="#132450"/></linearGradient>
+<linearGradient id="rock" x1="0" x2="1" y2="1"><stop offset="0" stop-color="#335cb4"/><stop offset="1" stop-color="#14275a"/></linearGradient>
+<radialGradient id="fell" cx=".45" cy=".3" r=".8"><stop offset="0" stop-color="#dd9550"/><stop offset=".6" stop-color="#c27835"/><stop offset="1" stop-color="#8a4f20"/></radialGradient>
+<radialGradient id="pf" cx=".42" cy=".3" r=".8"><stop offset="0" stop-color="#fffdf7"/><stop offset=".65" stop-color="#f3e6cf"/><stop offset="1" stop-color="#c7ac85"/></radialGradient>
+<g id="alles">
+<!-- Rock -->
+<path d="M14 220C14 184 34 164 72 156L148 156C186 164 206 184 206 220Z" fill="url(#rock)"/>
+<path d="M72 156L98 220H122L148 156L128 148H92Z" fill="#fffaf0"/>
+<path d="M72 155L56 176L78 184L66 194L92 220H100L84 164ZM148 155L164 176L142 184L154 194L128 220H120L136 164Z" fill="#20408a"/>
+<path d="M72 155L56 176L78 184L66 194L92 220M148 155L164 176L142 184L154 194L128 220" fill="none" stroke="#0e1d45" stroke-width="2"/>
+<!-- Ohren -->
+<path d="M62 84C40 82 26 100 26 126C26 142 34 152 42 150C54 146 60 128 68 108Z" fill="#8a4f20"/><path d="M158 84C180 82 194 100 194 126C194 142 186 152 178 150C166 146 160 128 152 108Z" fill="#7b4419"/>
+<path d="M58 92C46 94 36 108 35 126C36 136 40 140 43 136" fill="none" stroke="#b06a30" stroke-width="4" stroke-linecap="round"/><path d="M162 92C174 94 184 108 185 126C184 136 180 140 177 136" fill="none" stroke="#a05f29" stroke-width="4" stroke-linecap="round"/>
+<!-- Kopf -->
+<path d="M60 96C58 74 82 66 110 66C138 66 162 74 160 96C160 118 154 146 136 156C120 164 100 164 84 156C66 146 60 118 60 96Z" fill="url(#fell)"/>
+<!-- weißes Haar an den Seiten -->
+<path d="M62 82C52 90 50 104 54 116L60 108L60 124L67 114L70 128L74 104L72 84ZM158 82C168 90 170 104 166 116L160 108L160 124L153 114L150 128L146 104L148 84Z" fill="#fff8ea"/>
+<path d="M110 72C103 88 102 100 98 112H122C118 100 117 88 110 72Z" fill="#fff3df"/>
+<!-- Schnauze -->
+<path d="M110 106C92 104 78 118 78 134C78 148 92 156 110 156C128 156 142 148 142 134C142 118 128 104 110 106Z" fill="url(#pf)"/>
+<!-- Schnurr- und Ziegenbart -->
+<path d="M108 136C96 134 82 138 70 150C80 150 82 152 80 157C90 154 100 152 109 144ZM112 136C124 134 138 138 150 150C140 150 138 152 140 157C130 154 120 152 111 144Z" fill="#fffdf6" stroke="#cdbd9f" stroke-width="1.4"/>
+<path d="M97 150C98 162 100 172 104 182L107 174L111 188L114 174L117 181C121 171 122 162 123 150C114 156 106 156 97 150Z" fill="#fffdf6" stroke="#cdbd9f" stroke-width="1.4"/>
+<path d="M110 128V142M110 142Q102 149 95 144M110 142Q118 149 125 144" fill="none" stroke="#3a2418" stroke-width="3" stroke-linecap="round"/>
+<path d="M96 116C96 108 124 108 124 116C124 123 116 130 110 130C104 130 96 123 96 116Z" fill="#21140f"/><path d="M101 114Q107 111 113 113" stroke="#8c7a70" stroke-width="3" stroke-linecap="round" fill="none"/>
+<!-- Augen -->
+<ellipse cx="88" cy="101" rx="10" ry="9.500" fill="#fff"/><ellipse cx="132" cy="101" rx="10" ry="9.500" fill="#fff"/>
+<circle cx="89.500" cy="101.500" r="7.600" fill="#5d3214"/><circle cx="130.500" cy="101.500" r="7.600" fill="#5d3214"/><circle cx="89.500" cy="101.500" r="4.600" fill="#160c07"/><circle cx="130.500" cy="101.500" r="4.600" fill="#160c07"/><circle cx="92.500" cy="98" r="2.400" fill="#fff"/><circle cx="133.500" cy="98" r="2.400" fill="#fff"/>
+<!-- Augenbrauen -->
+<path d="M102 95C94 87 82 84 70 90L75 91L68 97L77 95L74 101C84 94 94 94 102 100ZM118 95C126 87 138 84 150 90L145 91L152 97L143 95L146 101C136 94 126 94 118 100Z" fill="#fffdf6" stroke="#cdbd9f" stroke-width="1.400" stroke-linejoin="round"/>
+<!-- Hut -->
+<g transform="rotate(-4 110 70)">
+<path d="M66 72C64 46 60 26 58 10C84 2 136 2 162 10C160 26 156 46 154 72Z" fill="url(#hut)"/>
+<path d="M73 13L79 72H88L84.500 14ZM96 14L98 72H107L106 14ZM118 14L116 72H125L128 14ZM139 14L133 72H142L149.500 13Z" fill="#d6263b" opacity=".9"/>
+<path d="M58 10C84 17 136 17 162 10C136 2 84 2 58 10Z" fill="#d9cfba"/>
+<path d="M63 44C90 52 130 52 157 44L154 74C130 82 90 82 66 74Z" fill="url(#band)"/>
+<path id="st" d="M110 47L114 58H125.500L116.300 65L119.700 76L110 69.300L100.300 76L103.700 65L94.500 58H106Z" fill="#fff"/>
+<path d="M75 54L77 59.500H82.500L78 63L79.700 68.500L75 65.200L70.300 68.500L72 63L67.500 59.500H73ZM145 54L147 59.500H152.500L148 63L149.700 68.500L145 65.200L140.300 68.500L142 63L137.500 59.500H143Z" fill="#fff"/>
+<path d="M38 72C46 66 58 68 66 73C90 82 130 82 154 73C162 68 174 66 182 72C176 88 144 92 110 92C76 92 44 88 38 72Z" fill="url(#hut)"/><path d="M42 76C60 88 160 88 178 76C168 90 140 92 110 92C80 92 52 90 42 76Z" fill="#a99d86"/>
+</g>
+<!-- Fliege -->
+<path d="M106 170C92 156 76 158 70 164C74 172 74 180 70 190C82 194 96 188 106 178Z" fill="#d6263b"/><path d="M114 170C128 156 144 158 150 164C146 172 146 180 150 190C138 194 124 188 114 178Z" fill="#b71c30"/>
+<path d="M97 150C98 162 100 170 104 178L107 171L111 183L114 171L117 177C121 169 122 162 123 150C114 156 106 156 97 150Z" fill="#fffdf6" stroke="#cdbd9f" stroke-width="1.400"/>
+<!-- Arm und Pfote, zeigt auf dich --><g transform="translate(-22 5)">
+<path d="M14 220C18 196 34 180 58 178C76 178 88 190 90 206V220Z" fill="#2a4f9f" stroke="#0e1d45" stroke-width="2"/>
+<ellipse cx="72" cy="192" rx="29" ry="25" fill="#fffaf0" stroke="#cdbd9f" stroke-width="2"/>
+<path d="M46 188C44 168 58 156 76 156C96 156 108 168 107 187C106 206 94 216 77 216C59 216 48 206 46 188Z" fill="url(#pf)" stroke="#a88a60" stroke-width="2"/>
+<path d="M50 182C47 172 54 163 62 166M104 182C107 172 100 163 92 166" fill="none" stroke="#a88a60" stroke-width="2.500" stroke-linecap="round"/>
+<ellipse cx="58" cy="178" rx="8.500" ry="10.500" fill="url(#pf)" stroke="#a88a60" stroke-width="2" transform="rotate(-18 58 178)"/><ellipse cx="96" cy="178" rx="8.500" ry="10.500" fill="url(#pf)" stroke="#a88a60" stroke-width="2" transform="rotate(18 96 178)"/>
+<ellipse cx="58" cy="180" rx="4.600" ry="6" fill="#4a3027" transform="rotate(-18 58 180)"/><ellipse cx="96" cy="180" rx="4.600" ry="6" fill="#4a3027" transform="rotate(18 96 180)"/>
+<path d="M77 190C66 190 58 199 61 206C64 212 71 208 77 208C83 208 90 212 93 206C96 199 88 190 77 190Z" fill="#4a3027"/>
+<ellipse cx="77" cy="173" rx="14.500" ry="16" fill="url(#pf)" stroke="#a88a60" stroke-width="2.500"/><ellipse cx="77" cy="175" rx="8.500" ry="10" fill="#38231b"/><ellipse cx="74.500" cy="171" rx="3" ry="3.600" fill="#8b6c5e"/>
+</g></g>
+</defs>
+<use href="#alles"/>
+</svg>
