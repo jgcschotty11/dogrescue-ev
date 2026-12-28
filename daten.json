@@ -32,8 +32,8 @@
   },
   {
    "Feld": "Steuerhinweis",
-   "Wert": "",
-   "Erklärung": "Text zu Spendenquittungen. Erst eintragen, wenn der Vorstand ihn geprüft hat."
+   "Wert": "Spendenquittung auf Anfrage",
+   "Erklärung": "Text zu Spendenquittungen, unter dem Spendenfeld auf Spenden und Startseite. Leer lassen blendet ihn aus."
   },
   {
    "Feld": "Wunschlisten-Link",
