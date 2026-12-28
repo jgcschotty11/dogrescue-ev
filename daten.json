@@ -28,12 +28,12 @@
   {
    "Feld": "PayPal-Link",
    "Wert": "petra.sakar@dogrescue.de",
-   "Erklärung": "PayPal-Adresse (E-Mail) oder Spendenlink des Vereins. Leer = kein PayPal."
+   "Erklärung": "PayPal-Adresse (E-Mail) oder Link (paypal.me oder Spendenlink). Leer = kein PayPal."
   },
   {
    "Feld": "PayPal-Hinweis",
-   "Wert": "PayPal über Freundeoption an:",
-   "Erklärung": "Satz über der PayPal-Adresse. Erscheint nur, wenn darüber eine E-Mail-Adresse steht."
+   "Wert": "Der Knopf kopiert unsere PayPal-Adresse und öffnet PayPal. Dort einfügen und die Freundeoption wählen.",
+   "Erklärung": "Satz über dem PayPal-Knopf. Erscheint nur, wenn darüber eine E-Mail-Adresse steht."
   },
   {
    "Feld": "Steuerhinweis",
