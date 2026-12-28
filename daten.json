@@ -685,9 +685,9 @@
   },
   {
    "Stelle": "Firma Spendenquittung",
-   "Text": "",
+   "Text": "Spendenquittung auf Anfrage",
    "Seite": "Helfen: Für Firmen",
-   "Wo": "Spendenquittung, ganz unten. LEER LASSEN, bis der Vorstand die Gemeinnützigkeit bestätigt hat. Vorschlag: Dog Rescue e.V. ist als gemeinnützig anerkannt. Für Geld- und Sachspenden stellen wir eine Spendenquittung für eure Buchhaltung aus."
+   "Wo": "Ganz unten, fett unter den Knöpfen: Hinweis zur Spendenquittung. Leer lassen blendet ihn aus"
   },
   {
    "Stelle": "Sachspenden Überschrift",
