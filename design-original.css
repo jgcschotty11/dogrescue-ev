@@ -1,0 +1,269 @@
+/* Design „Original“ für Dog Rescue e.V.: angelehnt an die bisherige Website dogrescue.de. Ändert nur das Aussehen, nie Inhalte. Schriften: Karla und Montserrat (SIL Open Font License, liegen in schrift-original). */
+@font-face{font-family:"Karla W";src:url(schrift-original/karla-latin.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Karla W";src:url(schrift-original/karla-latin-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Montserrat W";src:url(schrift-original/montserrat-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Montserrat W";src:url(schrift-original/montserrat-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Montserrat W";src:url(schrift-original/montserrat-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+/* Grundton */
+html[data-design=original] {color-scheme:light;--bg:#fff;--ink:#2b292a;--mut:#5c5a5b;--line:#d9d9d9;--tint:#f3f3f3;--pink:#b5262c;--night:#2b292a;--link:#a81f27;--wald:#2b292a;--honig:#f7cfe0;--salbei:#dceefa;--rose:#fbe3ec}
+html[data-design=original] body{font-size:18px;line-height:1.55;background:var(--bg)}
+html[data-design=original] body *{font-family:"Karla W","Montserrat W",Ar,system-ui,sans-serif!important}
+html[data-design=original] body :is(h1,h2,h3,.nm,.dock .i b,.di>b,.tl b,.ab b,#menu a){font-family:"Montserrat W",Ar,sans-serif!important;font-stretch:100%!important;letter-spacing:-.005em!important}
+html[data-design=original] :is(h1,h2,h3){font-weight:700;line-height:1.18}
+html[data-design=original] :is(h1,h2,h3) *{font-family:"Montserrat W",Ar,sans-serif!important;font-weight:inherit;font-stretch:100%!important;letter-spacing:inherit!important;word-spacing:0!important}
+html[data-design=original] :is(h1,h2,h3,.tl b,.nm){font-variant-numeric:lining-nums}
+html[data-design=original] h2{font-size:clamp(1.6rem,3vw,2.5rem)}
+html[data-design=original] h3{font-size:1.4rem}
+html[data-design=original] a{text-underline-offset:3px}
+/* Knöpfe */
+html[data-design=original] .b{border-radius:14px;font-weight:750;background:var(--wald);color:#fff}
+html[data-design=original] .b.p{background:var(--pink);color:#fff}
+html[data-design=original] .b.wh{background:var(--wald);color:#fff}
+html[data-design=original] .b.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+html[data-design=original] :is(.night,.ok,.trip,.dke) .b.wh,html[data-design=original] .dke .b{background:#fff;color:var(--wald)}
+html[data-design=original] .ch{border-radius:12px;border-color:#8a8a8a;font-weight:650}
+html[data-design=original] .ch[aria-pressed=true]{background:var(--wald);border-color:var(--wald);color:#fff}
+html[data-design=original] .night .ch{border-color:#9a9a9a}
+html[data-design=original] .night .ch[aria-pressed=true]{background:var(--honig);border-color:var(--honig);color:#2b292a}
+/* Seitenköpfe: helle Flächen mit dunkler Schrift */
+html[data-design=original] .top{background:var(--salbei)!important;color:var(--ink);padding-top:clamp(30px,6vw,72px)!important;padding-bottom:clamp(28px,5vw,60px)!important}
+html[data-design=original] .top a:not(.b){color:var(--link)}
+html[data-design=original] .top .fl0{color:inherit}
+html[data-design=original] .top[style*="#d2400a"]{background:#f3f3f3!important}
+html[data-design=original] .top[style*="#1557ff"],html[data-design=original] .top[style*="#6a35f0"]{background:var(--rose)!important}
+html[data-design=original] .top.night{background:var(--wald)!important;color:#fff}
+html[data-design=original] .top.night a:not(.b),html[data-design=original] .top.night .fl0{color:#fff}
+html[data-design=original] .pk{background:var(--rose)!important;color:var(--ink)}
+html[data-design=original] .pk a:not(.b){color:var(--link)}
+html[data-design=original] .top h1{font-size:clamp(2.2rem,4.8vw,4.2rem)!important}
+html[data-design=original] .find h1,html[data-design=original] .find h2,html[data-design=original] .top.pk h1{font-size:clamp(2rem,3.9vw,3.4rem)!important}
+html[data-design=original] .top .big{max-width:52ch}
+html[data-design=original] .night{background:var(--wald)}
+html[data-design=original] .fx{background:var(--tint);color:var(--ink)}
+html[data-design=original] .fx span{opacity:1;color:var(--mut)}
+html[data-design=original] .map,html[data-design=original] .hzk{background:#1c1b1b}
+html[data-design=original] .pin{background:var(--pink)}
+html[data-design=original] .pin.g{background:#35607d}
+/* Drei Wege */
+html[data-design=original] .rt{gap:0;background:var(--bg)}
+html[data-design=original] .rt a{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line);border-inline-start:1px solid var(--line)}
+html[data-design=original] .rt a:first-child{border-inline-start:0}
+html[data-design=original] .rt a:hover{filter:none;background:var(--tint)}
+html[data-design=original] .rt h2{color:var(--link)}
+/* Unterseiten-Leiste */
+html[data-design=original] .sub{background:var(--bg);border-bottom:1px solid var(--line)}
+html[data-design=original] .sub a{border-radius:12px}
+html[data-design=original] .sub a[aria-current]{background:var(--tint);color:var(--link)}
+/* Hundekarten: Foto mit Text darunter, ohne Kasten */
+html[data-design=original] .dog{background:none;border-radius:0;overflow:visible}
+html[data-design=original] .dog .im{border-radius:22px;background:#e3ebf1}
+html[data-design=original] .dog .im,html[data-design=original] .grid .dog .im{aspect-ratio:1}
+html[data-design=original] .dog .ph{transition:transform .8s ease}
+html[data-design=original] .dog:hover .ph{transform:scale(1.035)}
+html[data-design=original] .dog .nf,html[data-design=original] .grid .dog .nf{padding:14px 4px 18px}
+html[data-design=original] .dog .nm{font-size:1.75rem;margin-top:6px;font-weight:650}
+html[data-design=original] .kt{font-weight:500}
+html[data-design=original] .cs i{border-color:#bdbdbd}
+html[data-design=original] .fav{border-radius:14px;box-shadow:none;background:#ffff2}
+html[data-design=original] .fav svg{stroke:var(--pink)}
+html[data-design=original] .fav[aria-pressed=true] svg{fill:var(--pink)}
+html[data-design=original] .zm{border-radius:12px;background:#2b292ad9}
+html[data-design=original] .zm:hover{background:var(--pink)}
+html[data-design=original] .bd{border-radius:8px;background:var(--rose);color:#8c1f3c;padding:3px 10px}
+html[data-design=original] .bd.ok{background:var(--salbei);color:#1b4660}
+html[data-design=original] .bd.un{background:#f3f3f3;color:#2b292a}
+html[data-design=original] .bd.re{background:var(--honig);color:#2b292a}
+html[data-design=original] .lab,html[data-design=original] .lab.x{border-radius:8px;background:#f3f3f3;color:#2b292a}
+html[data-design=original] .lab.x{background:var(--pink);color:#fff}
+/* Wischkarten */
+html[data-design=original] .dc .bg{background:#e3ebf1!important}
+html[data-design=original] .dc em{display:none}
+html[data-design=original] .dc,html[data-design=original] .dc .bg,html[data-design=original] .dke{border-radius:26px}
+html[data-design=original] .dc>.ph{border-radius:26px 26px 0 0;height:calc(100% - 150px)}
+html[data-design=original] .di{border-radius:20px;background:#fff}
+html[data-design=original] .dkb button{border-radius:14px}
+html[data-design=original] .dks{background:var(--tint)}
+/* Moshus Reise */
+html[data-design=original] .trip{background:#2b292a}
+html[data-design=original] .wash{background:#4d474a!important}
+/* Flächen und Kacheln */
+html[data-design=original] .ok:not(.bd){background:var(--wald)!important}
+html[data-design=original] .ok img{border-radius:22px 22px 0 0}
+html[data-design=original] .wg a,html[data-design=original] .fw>div{background:var(--tint);color:var(--ink)!important;border-radius:22px}
+html[data-design=original] .wg a:nth-child(3n+1),html[data-design=original] .fw>div:nth-child(1){background:var(--rose)}
+html[data-design=original] .wg a:nth-child(3n+2){background:var(--salbei)}
+html[data-design=original] .wg a:nth-child(3n),html[data-design=original] .fw>div:nth-child(2){background:#f3f3f3}
+html[data-design=original] .wg b{color:var(--link)}
+html[data-design=original] .fg>div{border-color:var(--honig)}
+html[data-design=original] .pz>div{background:var(--salbei);color:var(--ink);border-radius:22px}
+html[data-design=original] .pz>div+div{background:#f3f3f3;color:var(--ink)}
+html[data-design=original] .ask,html[data-design=original] .cmp{border-radius:22px}
+html[data-design=original] .give{border-radius:22px;background:#fff}
+html[data-design=original] .give .ch[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}
+html[data-design=original] .tl b,html[data-design=original] .ab b{font-weight:600;color:var(--pink)}
+html[data-design=original] .st{border-radius:22px}
+html[data-design=original] .st div{background:linear-gradient(transparent,#1d1a12f0 62%)}
+html[data-design=original] .st .pl{background:var(--pink)}
+html[data-design=original] .pic,html[data-design=original] figure img,html[data-design=original] .gal img{border-radius:22px}
+html[data-design=original] .pic[style*="#d9105f"]{background:var(--rose)!important;color:var(--ink)!important}
+html[data-design=original] input,html[data-design=original] select,html[data-design=original] textarea,html[data-design=original] .qb input,html[data-design=original] #gq,html[data-design=original] #wu,html[data-design=original] #bq{border-radius:12px}
+html[data-design=original] .hzt b{color:#f7cfe0}
+html[data-design=original] .hz svg{fill:#e58aac}
+html[data-design=original] .hz[aria-pressed=true] b{color:#a81f27}
+/* Fuß, Leiste unten, Menü */
+html[data-design=original] footer{background:var(--wald)}
+html[data-design=original] #bar{background:#fff;color:var(--ink);box-shadow:0 6px 26px #2b292a38;border-radius:18px}
+html[data-design=original] #bar :is(a,button){color:#454344;border-radius:13px}
+html[data-design=original] #bar [aria-current]{background:var(--wald);color:#fff}
+html[data-design=original] #menu{background:var(--wald)}
+html[data-design=original] #menu a{font-weight:600}
+html[data-design=original] .ruh{border-radius:12px}
+html[data-design=original] .lds{background:var(--salbei)}
+html[data-design=original] .lds i{background:var(--wald)}
+
+/* ---- Eigenheiten der bisherigen Website dogrescue.de ---- */
+/* Kopf: Logo in der Mitte, Menü links und rechts in Großbuchstaben, aktiver Punkt mit Linie oben und unten */
+html[data-design=original] header{background:#fff;color:var(--ink);height:118px;margin-bottom:0;box-shadow:0 1px 0 #ececec}
+html[data-design=original].sc header,html[data-design=original] .sc header{background:#fff}
+html[data-design=original] header .w{height:118px;gap:clamp(14px,2.1vw,34px);position:relative}
+html[data-design=original] header nav{display:contents}
+html[data-design=original] .tag,html[data-design=original] .sc .tag{position:absolute;left:50%;top:0;margin-inline:0;translate:-50% 0;width:158px;height:118px}
+html[data-design=original] .tag i{display:none}
+html[data-design=original] .tag span{animation:none!important}
+html[data-design=original] .tag img,html[data-design=original] .sc .tag img{width:158px;margin-top:10px;filter:none}
+html[data-design=original] header nav>*:nth-child(5){margin-inline-start:auto}
+html[data-design=original] header nav a{color:var(--ink);font-weight:500;font-size:clamp(.92rem,1.25vw,1.08rem)!important;letter-spacing:.045em;text-transform:uppercase;padding:5px 0;border:solid transparent;border-width:1.5px 0;white-space:nowrap}
+html[data-design=original] header nav>a[aria-current],html[data-design=original] header nav .gp>a[aria-current]{border-color:var(--ink)}
+html[data-design=original] .gp>div{background:#fff;border-radius:0;box-shadow:0 10px 30px #0003;padding:12px}
+html[data-design=original] header nav .gp>div a{text-transform:none;letter-spacing:0;font-size:1rem!important}
+html[data-design=original] header nav .gp>div a:hover{background:#f3f3f3}
+html[data-design=original] header nav>*:last-child>div{left:auto;right:-18px}
+html[data-design=original][dir=rtl] header nav>*:last-child>div{right:auto;left:-18px}
+html[data-design=original] #lgb{color:var(--ink);border-color:#8a8a8a;margin-inline-start:0}
+html[data-design=original] .draft button{color:var(--link)}
+@media(min-width:861px) and (max-width:1240px){html[data-design=original] #lgb svg{display:none}html[data-design=original] #lgb{padding:0 9px}html[data-design=original] header .w>.b{padding:8px 14px!important}html[data-design=original] header .w{gap:13px}html[data-design=original] header nav a{letter-spacing:.01em;font-size:.86rem!important}html[data-design=original] .tag,html[data-design=original] .sc .tag{width:130px}html[data-design=original] .tag img,html[data-design=original] .sc .tag img{width:130px;margin-top:18px}}
+@media(max-width:860px){html[data-design=original] header,html[data-design=original] header .w{height:84px}html[data-design=original] .tag,html[data-design=original] .sc .tag{width:116px;height:84px}html[data-design=original] .tag img,html[data-design=original] .sc .tag img{width:116px;margin-top:6px}html[data-design=original] header nav{display:none}html[data-design=original] #lgb{margin-inline-end:auto}html[data-design=original] header .w>.b{margin-inline:0!important}html[data-design=original][lang=ru] .tag,html[data-design=original][lang=ru] .sc .tag{width:92px}html[data-design=original][lang=ru] .tag img,html[data-design=original][lang=ru] .sc .tag img{width:92px;margin-top:14px}html[data-design=original][lang=ru] header .w>.b{font-size:.78rem!important;padding-inline:8px!important}}
+@media(min-width:1121px){html[data-design=original][lang=ru] header nav a,html[data-design=original][lang=tr] header nav a{font-size:.86rem!important;letter-spacing:0}html[data-design=original][lang=ru] header .w,html[data-design=original][lang=tr] header .w{gap:18px}}
+@media(max-width:400px){html[data-design=original] .tag,html[data-design=original] .sc .tag{width:100px}html[data-design=original] .tag img,html[data-design=original] .sc .tag img{width:100px;margin-top:11px}html[data-design=original] header .w>.b{font-size:.84rem!important;padding-inline:12px!important}}
+@media(max-width:345px){html[data-design=original] .tag,html[data-design=original] .sc .tag{width:76px!important}html[data-design=original] .tag img,html[data-design=original] .sc .tag img{width:76px!important;margin-top:18px!important}html[data-design=original] header .w>.b{padding-inline:9px!important}html[data-design=original][lang=ru] header .w>.b{font-size:.7rem!important;padding-inline:6px!important}}
+@media(min-width:861px) and (max-width:1120px){html[data-design=original][lang=ru] header nav a,html[data-design=original][lang=pl] header nav a,html[data-design=original][lang=tr] header nav a{font-size:.74rem!important;letter-spacing:0}html[data-design=original][lang=ru] header .w,html[data-design=original][lang=pl] header .w,html[data-design=original][lang=tr] header .w{gap:9px}html[data-design=original] .tag,html[data-design=original] .sc .tag{width:104px}html[data-design=original] .tag img,html[data-design=original] .sc .tag img{width:104px;margin-top:26px}}
+/* Knöpfe: runde Umrisse in Montserrat */
+html[data-design=original] .b,html[data-design=original] .ch,html[data-design=original] .ruh,html[data-design=original] .dkb button,html[data-design=original] .sub a{font-family:"Montserrat W",Ar,sans-serif!important}
+html[data-design=original] .b{border-radius:99px;font-weight:700;font-size:.98rem;background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+html[data-design=original] .b:hover{background:var(--ink);color:#fff}
+html[data-design=original] .b.wh{background:#fff;color:var(--ink)}
+html[data-design=original] .b.wh:hover{background:var(--ink);color:#fff}
+html[data-design=original] .b.p,html[data-design=original] header .w>.b{background:#f7cfe0;color:#2b292a}
+html[data-design=original] .b.p:hover,html[data-design=original] header .w>.b:hover{background:#2b292a;color:#fff}
+html[data-design=original] :is(.night,.ok,.trip,.dke) .b{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+html[data-design=original] :is(.night,.ok,.trip,.dke) .b:hover{background:#fff;color:#2b292a}
+html[data-design=original] :is(.night,.ok) .b.p{background:#f7cfe0;color:#2b292a;box-shadow:none}
+html[data-design=original] .ch,html[data-design=original] .ruh,html[data-design=original] .dkb button{border-radius:99px}
+html[data-design=original] .dkb button+button{background:#f7cfe0!important;color:#2b292a!important}
+html[data-design=original] .give .ch[aria-pressed=true]{background:#2b292a;border-color:#2b292a}
+/* Seitenköpfe: weißer Kasten mit dunklem Rahmen, Überschrift unterstrichen, alles mittig */
+html[data-design=original] .top:not(.night){background:#fff!important;padding-top:clamp(26px,4vw,52px)!important;padding-bottom:clamp(22px,3.4vw,44px)!important}
+html[data-design=original] .top:not(.night,.pk)>.w{text-align:center;position:relative}
+html[data-design=original] .top:not(.night,.pk)>.w::before{content:"";position:absolute;inset:0 clamp(18px,3vw,40px);border:4px solid var(--ink);pointer-events:none}
+html[data-design=original] .top:not(.night,.pk)>.w>*{margin-inline:clamp(18px,4vw,60px)}
+html[data-design=original] .top:not(.night,.pk)>.w{padding-block:clamp(24px,2.8vw,38px)}
+html[data-design=original] .top:not(.night,.pk)>.w>.big{max-width:none}
+html[data-design=original] .top:not(.night,.pk)>.w>.r{justify-content:center}
+html[data-design=original] .top:not(.night) h1{font-size:clamp(1.55rem,3vw,2.3rem)!important;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+html[data-design=original] .top:not(.night,.pk) h1{text-wrap:balance}
+html[data-design=original] .top:not(.night,.pk)>.w:has(img){text-align:start;padding-block:0}
+html[data-design=original] .top:not(.night,.pk)>.w:has(img)::before{display:none}
+html[data-design=original] .top:not(.night,.pk)>.w:has(img)>*{margin-inline:0}
+html[data-design=original] .top:not(.night,.pk)>.w:has(img) .r{justify-content:flex-start}
+html[data-design=original] .pk{background:#f3f3f3!important}
+html[data-design=original] .top :focus-visible{outline-color:var(--ink)}
+html[data-design=original] .top.night :focus-visible{outline-color:#fff}
+/* Startbild: großes Foto mit Schleier, schräge rosa Schrift */
+html[data-design=original] .stage,html[data-design=original] #stage{background:#2b292a!important;color:#fff}
+html[data-design=original] .stage .gn{display:none}
+html[data-design=original] .pic0,html[data-design=original] #stage .pic0,html[data-design=original] .stage:not(#stage) .pic0{position:absolute!important;inset:0!important;height:auto!important;margin:0!important}
+html[data-design=original] .pic0::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#2b292ac9,#2b292abd 48%,#2b292a1a 84%)}
+html[data-design=original] .stage .k,html[data-design=original] #stage .k{position:absolute;inset:0!important;border-radius:0!important;object-fit:cover!important;object-position:50% 26%!important;max-width:none!important;width:100%;height:100%!important;translate:none!important;scale:none!important;animation:wk 1s ease!important}
+html[data-design=original][dir=rtl] .pic0::after{scale:-1 1}
+@media(max-width:860px){html[data-design=original] .pic0::after{background:linear-gradient(#2b292a8f,#2b292ab8 32%,#2b292ab3 62%,#2b292a26 90%)}}
+@keyframes wk{from{opacity:0}}
+html[data-design=original] .stage h1,html[data-design=original] .stage h1 *{color:#fbdbe8}
+html[data-design=original] .stage h1 b{animation:none!important}
+html[data-design=original] .stage .big{max-width:38ch}
+html[data-design=original] #stage h1{font-size:clamp(2.3rem,min(5vw,8.8svh),4.6rem)!important;line-height:1.1!important;rotate:-6deg;transform-origin:0 100%;margin-top:clamp(18px,min(3.6vw,4.4svh),54px)}
+html[data-design=original][dir=rtl] #stage h1{rotate:6deg;transform-origin:100% 100%}
+html[data-design=original] #stage h1 span{overflow:visible}
+html[data-design=original] .stage .t{padding-top:clamp(12px,3.4svh,50px)!important;max-width:min(860px,100%)!important;z-index:2}
+html[data-design=original] .stage .b{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+html[data-design=original] .stage .b:hover{background:#fff;color:#2b292a}
+html[data-design=original] .stage .bd{background:#fff;color:#8c1f3c}
+html[data-design=original] .dock,html[data-design=original] #stage .dock{background:#fff;color:var(--ink);border-radius:0;box-shadow:0 3px 14px #0005;padding:12px 16px;margin-bottom:22px}
+html[data-design=original] .dock a{color:var(--link)!important}
+html[data-design=original] .th button{border-radius:14px;background:#ddd}
+html[data-design=original] .th button[aria-pressed=true]{border-color:var(--ink)}
+html[data-design=original] .th .ps{color:var(--ink);background:none}
+@media(min-width:861px){html[data-design=original] #stage{height:calc(100svh - 44px - 118px - 118px);min-height:500px;max-height:780px}html[data-design=original] .stage:not(#stage){height:calc(100svh - 44px - 118px - 150px);min-height:400px;max-height:640px}}
+@media(max-width:860px){
+html[data-design=original] #stage{height:calc(100svh - 41px - 84px - 172px);min-height:410px;display:grid;grid-template-rows:1fr auto}
+html[data-design=original] .stage:not(#stage){min-height:min(62svh,460px);display:grid;grid-template-rows:1fr auto;height:auto}
+html[data-design=original] .stage:not(#stage) .t0{align-self:end;padding-bottom:26px}
+html[data-design=original] .stage .t{padding-top:20px!important}
+html[data-design=original] #stage h1{font-size:min(10.4vw,3.4rem)!important;margin-top:26px}
+html[data-design=original] #stage .t1{position:relative!important;inset:auto!important;width:100%!important;padding:0 18px 18px!important}
+html[data-design=original] #stage .dock{display:flex;width:100%;justify-content:space-between;align-items:center;gap:10px;margin:0}
+html[data-design=original] #stage .dock .i{line-height:1.35;font-size:.98rem}
+html[data-design=original] #stage .dock .i b{font-size:1.2rem;letter-spacing:0!important}
+html[data-design=original] #stage .th{gap:6px}
+html[data-design=original] #stage .th :is(.ar,.ps){background:#2b292a;color:#fff;border-radius:99px;width:44px;height:44px}
+}
+@media(max-width:1000px) and (max-height:500px) and (orientation:landscape){
+html[data-design=original] header,html[data-design=original] header .w,html[data-design=original] .tag,html[data-design=original] .sc .tag{height:60px}
+html[data-design=original] .tag img,html[data-design=original] .sc .tag img{width:88px;margin-top:3px}
+html[data-design=original] #stage,html[data-design=original] .stage:not(#stage){height:calc(100svh - 60px - 10px);min-height:250px}
+html[data-design=original] #stage h1{font-size:1.9rem!important;margin-top:22px;rotate:-4deg}
+html[data-design=original] .stage .t{padding-top:8px!important}
+html[data-design=original] .stage:not(#stage) .t{max-width:none!important}
+html[data-design=original] #stage .t1{padding-bottom:62px!important}
+html[data-design=original] #stage .dock{width:fit-content;padding:8px 14px}
+}
+/* Bereiche: Überschriften mittig, wie bisher */
+html[data-design=original] .rt a{text-align:center}
+html[data-design=original] .rt h2{color:var(--ink);font-size:clamp(.95rem,1.5vw,1.25rem)}
+html[data-design=original] .rt a:hover h2{text-decoration:underline;text-underline-offset:5px}
+html[data-design=original] .rt{border-bottom:1px solid var(--line)}
+html[data-design=original] .sub a[aria-current]{background:none;color:var(--ink);box-shadow:0 -1.5px 0 var(--ink),0 1.5px 0 var(--ink);border-radius:0}
+/* Fotos: stark gerundet mit weichem Schatten */
+html[data-design=original] .dog{text-align:center}
+html[data-design=original] .dog .nf{display:flex;flex-direction:column;align-items:center}
+html[data-design=original] .night .ch{padding-inline:11px;font-size:.9rem}
+html[data-design=original] .dog .im{border-radius:34px;box-shadow:0 3px 12px #0003}
+html[data-design=original] .dog .nm{font-size:1.35rem;font-weight:700;margin-top:8px}
+html[data-design=original] .dog .bds,html[data-design=original] .dog .cs{justify-content:center}
+html[data-design=original] .pic,html[data-design=original] figure img,html[data-design=original] .gal img,html[data-design=original] .st{border-radius:34px}
+html[data-design=original] .st{box-shadow:0 3px 12px #0003}
+html[data-design=original] .bd,html[data-design=original] .lab,html[data-design=original] .lab.x{border-radius:99px;font-weight:700}
+html[data-design=original] .lab{background:#dceefa}
+html[data-design=original] .lab.x{background:#8c1f3c}
+html[data-design=original] .fav,html[data-design=original] .zm{border-radius:99px}
+html[data-design=original] .dc,html[data-design=original] .dc .bg,html[data-design=original] .dke{border-radius:34px}
+html[data-design=original] .dc>.ph{border-radius:34px 34px 0 0}
+html[data-design=original] .di{border-radius:0;box-shadow:0 3px 12px #0003}
+html[data-design=original] :is(.wg a,.fw>div,.pz>div,.ask,.cmp,.give){border-radius:0}
+html[data-design=original] .give{box-shadow:0 3px 14px #0003}
+html[data-design=original] .wg a{background:#fff!important;box-shadow:0 3px 12px #0003;text-align:center}
+html[data-design=original] .fw>div,html[data-design=original] .fw>div:nth-child(1),html[data-design=original] .fw>div:nth-child(2){background:#fff;box-shadow:inset 0 0 0 4px var(--ink)}
+html[data-design=original] .pz>div{background:#dceefa}
+html[data-design=original] .pz>div+div{background:#fbe3ec}
+html[data-design=original] input,html[data-design=original] select,html[data-design=original] textarea,html[data-design=original] .qb input,html[data-design=original] #gq,html[data-design=original] #wu,html[data-design=original] #bq{border-radius:0}
+html[data-design=original] .ok img{border-radius:34px 34px 0 0}
+html[data-design=original] .hz svg{fill:#f0a5c1}
+/* Fuß: dunkel, mittig, Links als Umriss-Knöpfe */
+html[data-design=original] footer{background:#2b292a}
+html[data-design=original] footer .w{display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px}
+html[data-design=original] footer .fh{font-size:1.25rem;text-align:center}
+html[data-design=original] footer .fl{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(230px,42vw),1fr));gap:12px;width:min(1020px,88vw)}
+html[data-design=original] footer .fl a{border:2px solid #a9a7a8;border-radius:99px;padding:9px 14px;margin:0;text-decoration:none;font-family:"Montserrat W",Ar,sans-serif!important;font-weight:700;font-size:.95rem;color:#e6e4e5}
+html[data-design=original] footer .fl a:hover{background:#fff;color:#2b292a;border-color:#fff}
+html[data-design=original] #bar{border-radius:0;left:0;right:0;bottom:0;width:100%;max-width:none;translate:none;padding-bottom:max(6px,env(safe-area-inset-bottom));box-shadow:0 -2px 14px #0002}
+html[data-design=original] #bar :is(a,button){border-radius:0}
+html[data-design=original] #bar [aria-current]{background:none;color:#2b292a;box-shadow:inset 0 2px 0 #2b292a}
