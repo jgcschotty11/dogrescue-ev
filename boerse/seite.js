@@ -5,7 +5,7 @@
   const STD = {
     'Börse Überschrift': 'Hilfe-Börse', 'Börse Text': 'Krankenhaus, Urlaub, Spätschicht oder einfach mal Hilfe beim Gassigehen: Hier helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.',
     'Börse Regel Titel': 'Hier wird geholfen, nicht verdient', 'Börse Regel Text': 'Hundehalter helfen sich gegenseitig, ohne Bezahlung. Angebote gegen Geld, Hundepensionen und Gassi-Services veröffentlichen wir nicht.',
-    'Börse Sicherheit Titel': 'Pass auf dich auf', 'Börse Sicherheit Text': 'Wir stellen nur die Seite bereit. Wir können niemanden überprüfen, der sie nutzt, und sind nicht verantwortlich für das, was ihr miteinander vereinbart. Schütz dich deshalb selbst:',
+    'Börse Sicherheit Titel': 'Nutzung auf eigene Gefahr', 'Börse Sicherheit Text': 'Du nutzt die Hilfe-Börse auf eigene Gefahr. Der Verein stellt nur die Seite bereit. Wir überprüfen niemanden und übernehmen keine Verantwortung für das, was ihr vereinbart. Triff Vorsichtsmaßnahmen und nutze deinen gesunden Menschenverstand:',
     'Börse Sicherheit Punkte': 'Gib Adresse und Telefonnummer erst weiter, wenn du der Person vertraust; Schreib nie öffentlich, wann dein Zuhause leer steht; Trefft euch zuerst draußen an einem belebten Ort und nimm jemanden mit; Klärt vorher, wer bei Krankheit oder Schaden zahlt; Fühlt sich etwas falsch an, brich den Kontakt ab und sag uns Bescheid',
     'Börse Hinweis': 'Heute hilfst du mir, morgen helfe ich dir. Unsere Tierschutzhunde werden hier nicht vermittelt.', 'Börse Fußnote': 'Der Verein liest jeden Eintrag, bevor er hier erscheint. Deine E-Mail-Adresse und deine Nummer stehen nie auf dieser Seite.',
     'Impressum Name': 'Tierschutzverein Dog Rescue e.V.', 'Impressum Adresse': 'Gretenberger Str. 65, 31319 Sehnde'
