@@ -56,11 +56,11 @@
   "поглотить затраты"
  ],
  "Geld hilft am schnellsten, weil wir es dort einsetzen, wo es gerade fehlt. Einmalig oder jeden Monat: Ihr tragt Tierarzt, Impfungen, Futter und Pflegestellen mit.": [
-  "Money helps the fastest because we use it where it's most needed. Whether a one-time donation or a monthly contribution: you'll be covering veterinary costs, vaccinations, food, and foster care.",
-  "Para, en çok ihtiyaç duyulan yerlerde kullanıldığı için en hızlı şekilde yardımcı olur. İster tek seferlik bir bağış olsun ister aylık katkı: veteriner masraflarını, aşıları, mama ve geçici bakım masraflarını karşılayacaksınız.",
-  "يُحدث المال فرقًا كبيرًا لأننا نستخدمه حيث تشتد الحاجة إليه. سواءً كان تبرعًا لمرة واحدة أو مساهمة شهرية، فإنك ستغطي تكاليف العلاج البيطري والتطعيمات والطعام ورعاية الحيوانات.",
-  "Pieniądze pomagają najszybciej, ponieważ wykorzystujemy je tam, gdzie są najbardziej potrzebne. Niezależnie od tego, czy jest to jednorazowa darowizna, czy comiesięczna składka: pokryjesz koszty leczenia weterynaryjnego, szczepień, karmy i opieki zastępczej.",
-  "Деньги помогают быстрее всего, потому что мы используем их там, где они больше всего нужны. Будь то разовое пожертвование или ежемесячный взнос, вы покроете ветеринарные расходы, вакцинацию, корм и содержание животных в приемных семьях."
+  "Money helps the fastest because we use it where it's most needed. Whether a one-time donation or a monthly contribution: you'll be helping to cover veterinary costs, vaccinations, food, and foster care.",
+  "Para, en çok ihtiyaç duyulan yerlerde kullanıldığı için en hızlı şekilde yardımcı olur. İster tek seferlik bir bağış olsun ister aylık katkı: veteriner masraflarını, aşıları, mama ve geçici bakım masraflarını karşılamaya yardımcı olacaksınız.",
+  "يُعدّ المال أسرع وسيلة للمساهمة لأننا نستخدمه حيث تشتد الحاجة إليه. سواءً أكان تبرعًا لمرة واحدة أو مساهمة شهرية، فإنك ستساعد في تغطية تكاليف العلاج البيطري والتطعيمات والطعام ورعاية الحيوانات.",
+  "Pieniądze pomagają najszybciej, ponieważ wykorzystujemy je tam, gdzie są najbardziej potrzebne. Niezależnie od tego, czy jest to jednorazowa darowizna, czy comiesięczna składka: pomożesz pokryć koszty leczenia weterynaryjnego, szczepień, karmy i opieki zastępczej.",
+  "Деньги помогают быстрее всего, потому что мы используем их там, где они больше всего нужны. Будь то разовое пожертвование или ежемесячный взнос, вы поможете покрыть расходы на ветеринарное обслуживание, вакцинацию, корм и содержание животных в приемных семьях."
  ],
  "Eine Sammelbox aufstellen": [
   "Set up a collection box",
@@ -164,15 +164,36 @@
   "Dog owners help each other without payment. We do not publish offers for money, dog boarding facilities, or dog walking services.",
   "Köpek sahipleri birbirlerine karşılıksız olarak yardımcı olurlar. Para karşılığı hizmet, köpek pansiyonu veya köpek gezdirme hizmeti teklifleri yayınlamıyoruz.",
   "يتعاون أصحاب الكلاب فيما بينهم دون مقابل. لا ننشر عروضاً مدفوعة الأجر، أو خدمات إيواء الكلاب، أو خدمات تمشية الكلاب.",
-  "Właściciele psów pomagają sobie nawzajem bez wynagrodzenia. Nie publikujemy ofert za pieniądze, usług związanych z hotelarstwem dla psów ani usług wyprowadzania psów na spacery.",
+  "Właściciele psów pomagają sobie nawzajem bez wynagrodzenia. Nie publikujemy ofert za pieniądze, usług związanych z hotelarstwem dla psów ani wyprowadzaniem psów na spacery.",
   "Владельцы собак помогают друг другу бесплатно. Мы не публикуем предложения о денежной оплате, услуги по передержке собак или выгулу собак."
  ],
- "Heute hilfst du mir, morgen helfe ich dir. Unsere Tierschutzhunde werden hier nicht vermittelt. Der Verein prüft nicht, wer hinter einem Eintrag steht. Lernt euch vorher in Ruhe kennen und klärt, wer im Schadensfall haftet.": [
-  "Today you help me, tomorrow I'll help you. Our rescue dogs are not rehomed through this platform. The organization does not verify the identity of the person behind each listing. Please get to know each other beforehand and clarify who is liable in case of damage.",
-  "Bugün sen bana yardım et, yarın ben sana yardım ederim. Kurtardığımız köpekler bu platform üzerinden sahiplendirilmiyor. Kuruluş, her ilanın arkasındaki kişinin kimliğini doğrulamıyor. Lütfen önceden birbirinizi tanıyın ve hasar durumunda kimin sorumlu olduğunu netleştirin.",
-  "اليوم تساعدني، وغدًا أساعدك. لا يتم إعادة إيواء كلابنا التي ننقذها عبر هذه المنصة. لا تتحقق المنظمة من هوية الشخص الذي يقف وراء كل إعلان. يُرجى التعارف مسبقًا وتحديد المسؤولية في حال حدوث أي ضرر.",
-  "Dzisiaj ty pomożesz mi, jutro ja pomogę tobie. Nasze psy ze schroniska nie są znajdowane za pośrednictwem tej platformy. Organizacja nie weryfikuje tożsamości osób, które stoją za każdym ogłoszeniem. Prosimy o wcześniejsze poznanie się i ustalenie, kto ponosi odpowiedzialność w przypadku szkody.",
-  "Сегодня вы помогаете мне, завтра я помогу вам. Наши спасенные собаки не находят новые дома через эту платформу. Организация не проверяет личность человека, разместившего объявление. Пожалуйста, познакомьтесь друг с другом заранее и выясните, кто несет ответственность в случае причинения ущерба."
+ "Pass auf dich auf": [
+  "You take care",
+  "Kendinize iyi bakın.",
+  "اعتني بنفسك",
+  "Ty się tym zajmij",
+  "Береги себя"
+ ],
+ "Wir stellen nur die Seite bereit. Wir können niemanden überprüfen, der sie nutzt, und sind nicht verantwortlich für das, was ihr miteinander vereinbart. Schütz dich deshalb selbst:": [
+  "We only provide the website. We cannot verify anyone who uses it and are not responsible for any agreements you make with each other. Therefore, protect yourself:",
+  "Biz sadece web sitesini sağlıyoruz. Siteyi kullanan hiç kimseyi doğrulayamıyoruz ve aranızda yaptığınız anlaşmalardan sorumlu değiliz. Bu nedenle, kendinizi koruyun:",
+  "نحن نوفر الموقع الإلكتروني فقط. لا يمكننا التحقق من هوية أي شخص يستخدمه، ولسنا مسؤولين عن أي اتفاقيات تُبرم بينكم. لذا، احمِ نفسك.",
+  "My tylko udostępniamy stronę internetową. Nie możemy weryfikować użytkowników i nie ponosimy odpowiedzialności za jakiekolwiek umowy, które między sobą zawieracie. Dlatego dbaj o siebie:",
+  "Мы предоставляем только веб-сайт. Мы не можем проверить личность пользователя и не несем ответственности за любые соглашения, которые вы заключаете между собой. Поэтому, берегите себя:"
+ ],
+ "Gib Adresse und Telefonnummer erst weiter, wenn du der Person vertraust; Schreib nie öffentlich, wann dein Zuhause leer steht; Trefft euch zuerst draußen an einem belebten Ort und nimm jemanden mit; Klärt vorher, wer bei Krankheit oder Schaden zahlt; Fühlt sich etwas falsch an, brich den Kontakt ab und sag uns Bescheid": [
+  "Only give out your address and phone number if you trust the person; never post publicly when your home will be empty; meet outside in a busy place first and bring someone with you; clarify beforehand who will pay in case of illness or damage; if something feels wrong, break off contact and let us know.",
+  "Sadece güvendiğiniz kişilere adresinizi ve telefon numaranızı verin; evinizin boş olacağı zamanı asla herkese açık bir şekilde paylaşmayın; önce kalabalık bir yerde dışarıda buluşun ve yanınızda birini getirin; hastalık veya hasar durumunda kimin ödeme yapacağını önceden netleştirin; bir şeylerin ters gittiğini hissederseniz, iletişimi kesin ve bize bildirin.",
+  "لا تُفصح عن عنوانك ورقم هاتفك إلا إذا كنت تثق بالشخص؛ لا تنشر أبدًا في الأماكن العامة عندما يكون منزلك خاليًا؛ قابل الشخص في مكان مزدحم في الخارج أولًا واصطحب معك شخصًا؛ وضح مسبقًا من سيدفع في حالة المرض أو حدوث ضرر؛ إذا شعرت أن هناك خطأ ما، فاقطع الاتصال وأخبرنا بذلك.",
+  "Podawaj swój adres i numer telefonu tylko tym osobom, którym ufasz; nigdy nie ogłaszaj publicznie, kiedy nikogo nie będzie w domu; najpierw spotkaj się na zewnątrz w zatłoczonym miejscu i przyprowadź kogoś ze sobą; wcześniej ustal, kto zapłaci w razie choroby lub szkody; jeśli coś wydaje ci się niepokojące, zerwij kontakt i daj nam znać.",
+  "Сообщайте свой адрес и номер телефона только в том случае, если вы доверяете человеку; никогда не публикуйте информацию в открытом доступе, если ваш дом будет пуст; сначала встретьтесь на улице в людном месте и возьмите с собой кого-нибудь; заранее уточните, кто будет платить в случае болезни или повреждений; если что-то кажется подозрительным, прекратите общение и сообщите нам."
+ ],
+ "Heute hilfst du mir, morgen helfe ich dir. Unsere Tierschutzhunde werden hier nicht vermittelt.": [
+  "Today you help me, tomorrow I'll help you. Our rescue dogs are not rehomed here.",
+  "Bugün sen bana yardım et, yarın ben sana yardım ederim. Kurtardığımız köpekler burada sahiplendirilmiyor.",
+  "اليوم تساعدني، وغداً أساعدك. كلاب الإنقاذ التي نرعاها لا يتم إعادة إيوائها هنا.",
+  "Dzisiaj ty pomożesz mi, jutro ja pomogę tobie. Nasze psy ze schroniska nie są tu adoptowane.",
+  "Сегодня ты мне поможешь, завтра я помогу тебе. Наших спасенных собак здесь не пристраивают в новые семьи."
  ],
  "Woofi Translator": [
   "Woofi Translator",
