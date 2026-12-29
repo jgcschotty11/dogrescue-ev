@@ -1,15 +1,19 @@
 # Hilfe-Börse: schreiben, ohne Nummer und E-Mail-Adresse zu zeigen
 
-Stand: Teil der Website (`#boerse`), noch im Test. Der Tab Börse im Website-Sheet wird nur noch benutzt, wenn `adresse.js` leer ist.
+Eigene Website, noch im Test. Sie braucht nur diesen Ordner und das Google-Skript und passt zu jeder Vereinswebsite: Dort genügt ein Link hierher.
+
+Ein und aus: Website-Sheet, Einstellungen, „Börse zeigen“. Bei nein verschwindet der Knopf auf der neuen Website und die Börse nimmt nichts Neues an, laufende Gespräche gehen weiter. „Börse Link zur Website“ sagt, wohin „Zur Website“ führt.
+
+Umzug auf eine andere Adresse: Ordner kopieren, in `adresse.js` BOERSE_DATEN anpassen, im Google-Skript SEITE auf die neue Adresse stellen und eine neue Version bereitstellen.
 
 - `kern.js`: alle Regeln. Dieselbe Datei läuft im Test und bei Google.
 - `google.js`: verbindet die Regeln mit einem privaten Google Sheet und Gmail.
 - `alles-google.txt`: beide zusammen zum Einfügen in Apps Script. Nach jeder Änderung `python3 boerse/bauen.py` ausführen, neu einfügen und unter „Bereitstellungen verwalten“ eine neue Version bereitstellen. Die Adresse bleibt dann gleich.
 - `einrichten.html`: Anleitung Schritt für Schritt.
-- `adresse.js`: Webadresse des Skripts. Leer = nicht verbunden.
-- `index.html`: leitet die Links aus den E-Mails in die Website weiter (`#boerse-gespraech=…`).
+- `adresse.js`: Webadresse des Skripts und woher Texte und Schalter kommen.
+- `index.html`, `seite.js`, `seite.css`: die Website der Börse. Zu ihr führen auch die Links in den E-Mails.
 - `test.html`: Anna, Ben und der Verein zum Durchspielen, nur im Browser.
-- `ansicht.js`, `stil.css`: Ansichten und Aussehen.
+- `ansicht.js`, `stil.css`: Formulare und Gespräche, Aussehen von Test und Anleitung.
 
 Freigeben: im privaten Sheet, Tab Eintraege, Spalte status auf `frei` oder `abgelehnt` stellen. Wirkt nach höchstens zehn Minuten oder sofort über das Menü Hilfe-Börse.
 

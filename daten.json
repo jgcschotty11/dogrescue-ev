@@ -48,7 +48,7 @@
   {
    "Feld": "Börse zeigen",
    "Wert": "ja",
-   "Erklärung": "ja oder nein. Schaltet die Hilfe-Börse ein oder aus."
+   "Erklärung": "ja = Die Hilfe-Börse ist offen und ihr Knopf steht auf der Website. nein = Der Knopf verschwindet und die Börse nimmt nichts Neues an. Laufende Gespräche gehen weiter."
   },
   {
    "Feld": "Geschichten zeigen",
@@ -59,6 +59,11 @@
    "Feld": "Belindas Website zeigen",
    "Wert": "ja",
    "Erklärung": "ja oder nein. Schaltet den Hinweis auf Belindas Hundetraining ein oder aus."
+  },
+  {
+   "Feld": "Börse Link zur Website",
+   "Wert": "https://jgcschotty11.github.io/dogrescue-ev/",
+   "Erklärung": "Wohin der Knopf „Zur Website“ in der Hilfe-Börse führt. Bleibt der Verein bei der bisherigen Website: https://www.dogrescue.de/ eintragen."
   },
   {
    "Feld": "Belindas Website Link",
