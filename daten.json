@@ -84,6 +84,11 @@
    "Feld": "Karte nur Herzen",
    "Wert": "nein",
    "Erklärung": "Karte bei Zuhause gefunden. nein = Herzen mit den Namen der Hunde. ja = nur Herzen mit Ort und Anzahl."
+  },
+  {
+   "Feld": "Design",
+   "Wert": "Kräftig",
+   "Erklärung": "Aussehen der ganzen Website. Kräftig = bunt mit freigestellten Hunden. Warm = ruhige Naturtöne mit echten Fotos. Texte und Hunde bleiben gleich."
   }
  ],
  "Texte": [
