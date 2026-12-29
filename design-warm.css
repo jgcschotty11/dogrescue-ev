@@ -185,3 +185,4 @@ html[data-design=warm] #menu a{font-weight:600}
 html[data-design=warm] .ruh{border-radius:12px}
 html[data-design=warm] .lds{background:var(--salbei)}
 html[data-design=warm] .lds i{background:var(--wald)}
+html[data-design=warm] .regel{background:#f6e3bd;color:var(--ink);border-radius:22px}

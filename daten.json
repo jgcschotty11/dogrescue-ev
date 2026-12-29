@@ -736,15 +736,27 @@
   },
   {
    "Stelle": "Börse Text",
-   "Text": "Krankenhaus, Urlaub, Spätschicht oder einfach mal Hilfe beim Gassigehen: Hier finden Hundehalter Menschen in ihrer Nähe.",
+   "Text": "Krankenhaus, Urlaub, Spätschicht oder einfach mal Hilfe beim Gassigehen: Hier helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.",
    "Seite": "Für Hundehalter: Hilfe-Börse",
    "Wo": "Ganz oben, Text über der Suche"
   },
   {
-   "Stelle": "Börse Hinweis",
-   "Text": "Die Börse ist Nachbarschaftshilfe unter Hundehaltern. Sie ist keine Vermittlung unserer Tierschutzhunde, und der Verein prüft die Angebote nicht. Lernt euch vorher in Ruhe kennen und klärt, wer im Schadensfall haftet.",
+   "Stelle": "Börse Regel Titel",
+   "Text": "Hier wird geholfen, nicht verdient",
    "Seite": "Für Hundehalter: Hilfe-Börse",
-   "Wo": "Unter der Karte, nach „Wofür ist das?“"
+   "Wo": "Auffälliger Kasten unter der Karte, Überschrift"
+  },
+  {
+   "Stelle": "Börse Regel Text",
+   "Text": "Hundehalter helfen sich gegenseitig, ohne Bezahlung. Angebote gegen Geld, Hundepensionen und Gassi-Services veröffentlichen wir nicht.",
+   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Wo": "Auffälliger Kasten unter der Karte, Text"
+  },
+  {
+   "Stelle": "Börse Hinweis",
+   "Text": "Heute hilfst du mir, morgen helfe ich dir. Unsere Tierschutzhunde werden hier nicht vermittelt. Der Verein prüft nicht, wer hinter einem Eintrag steht. Lernt euch vorher in Ruhe kennen und klärt, wer im Schadensfall haftet.",
+   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Wo": "Unter dem Kasten, nach „Wofür ist das?“"
   },
   {
    "Stelle": "Börse Fußnote",
@@ -1805,7 +1817,7 @@
    "Ort": "Hannover",
    "Zeitraum": "tageweise, Wochenende",
    "Hund": "bis mittelgroß",
-   "Text": "Ich arbeite zu Hause und gehe täglich lange spazieren. Gern erst eine Kennenlernrunde.",
+   "Text": "Ich arbeite zu Hause und nehme deinen Hund gern mit auf unsere Runde. Vielleicht passt du dafür im Urlaub auf meinen auf.",
    "Freigegeben": "ja",
    "KontaktTyp": "",
    "KontaktWert": ""
