@@ -51,7 +51,8 @@ function boerse(h) {
     if (!/^[^\s@<>",;:]+@[^\s@<>",;:]+\.[a-z]{2,}$/.test(v)) throw boerseFehler('Bitte prüf die E-Mail-Adresse.');
     return v;
   }
-  function ohneGeld(d) { if (d.ohneGeld !== true) throw boerseFehler('Bitte bestätige, dass du ohne Bezahlung hilfst oder Hilfe suchst.'); }
+  function ohneGeld(d) { if (d.ohneGeld !== true) throw boerseFehler('Bitte bestätige, dass du ohne Bezahlung hilfst oder Hilfe suchst.');
+    if (d.selbst !== true) throw boerseFehler('Bitte bestätige, dass du selbst auf deinen Schutz achtest.'); }
   function zuViel(tab, feld, mailadresse, max) {
     var ab = h.jetzt() - BOERSE_TAG;
     if (db.alle(tab).filter(function (x) { return x[feld] === mailadresse && +x.erstellt > ab; }).length >= max)
@@ -133,7 +134,7 @@ function boerse(h) {
       if (g.status === 'unbestaetigt') {
         db.aendern('Gespraeche', g.id, { status: 'offen', zuletzt: h.jetzt() });
         g.status = 'offen';
-        sagBescheid({ g: g, ich: 'b', du: 'a' }, g.bName + ' hat dir geschrieben', g.bName + ' hat auf deinen Eintrag in der Hilfe-Börse geantwortet. Hier kannst du die Nachricht lesen und antworten:');
+        sagBescheid({ g: g, ich: 'b', du: 'a' }, g.bName + ' hat dir geschrieben', g.bName + ' hat auf deinen Eintrag in der Hilfe-Börse geantwortet. Wir kennen die Person nicht und können sie nicht überprüfen. Gib Adresse und Nummer erst weiter, wenn du ihr vertraust. Hier kannst du die Nachricht lesen und antworten:');
         mail(g.bEmail, 'Deine Nachricht ist unterwegs', 'Hallo ' + g.bName + ',\n\ndeine Nachricht ist abgeschickt. Unter diesem Link geht euer Gespräch weiter. Heb die E-Mail gut auf und gib den Link nicht weiter:\n\n' + link('gespraech', g.bLink));
       }
       return { ok: true };

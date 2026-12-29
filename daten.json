@@ -753,10 +753,28 @@
    "Wo": "Auffälliger Kasten unter der Karte, Text"
   },
   {
-   "Stelle": "Börse Hinweis",
-   "Text": "Heute hilfst du mir, morgen helfe ich dir. Unsere Tierschutzhunde werden hier nicht vermittelt. Der Verein prüft nicht, wer hinter einem Eintrag steht. Lernt euch vorher in Ruhe kennen und klärt, wer im Schadensfall haftet.",
+   "Stelle": "Börse Sicherheit Titel",
+   "Text": "Pass auf dich auf",
    "Seite": "Für Hundehalter: Hilfe-Börse",
-   "Wo": "Unter dem Kasten, nach „Wofür ist das?“"
+   "Wo": "Kasten Sicherheit, Überschrift"
+  },
+  {
+   "Stelle": "Börse Sicherheit Text",
+   "Text": "Wir stellen nur die Seite bereit. Wir können niemanden überprüfen, der sie nutzt, und sind nicht verantwortlich für das, was ihr miteinander vereinbart. Schütz dich deshalb selbst:",
+   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Wo": "Kasten Sicherheit, Text"
+  },
+  {
+   "Stelle": "Börse Sicherheit Punkte",
+   "Text": "Gib Adresse und Telefonnummer erst weiter, wenn du der Person vertraust; Schreib nie öffentlich, wann dein Zuhause leer steht; Trefft euch zuerst draußen an einem belebten Ort und nimm jemanden mit; Klärt vorher, wer bei Krankheit oder Schaden zahlt; Fühlt sich etwas falsch an, brich den Kontakt ab und sag uns Bescheid",
+   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Wo": "Kasten Sicherheit, Punkte. Mit Strichpunkt trennen"
+  },
+  {
+   "Stelle": "Börse Hinweis",
+   "Text": "Heute hilfst du mir, morgen helfe ich dir. Unsere Tierschutzhunde werden hier nicht vermittelt.",
+   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Wo": "Unter den Kästen, nach „Wofür ist das?“"
   },
   {
    "Stelle": "Börse Fußnote",
