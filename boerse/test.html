@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Hilfe-Börse zum Ausprobieren</title>
+<style>
+@font-face{font-family:Ar;src:url(../schrift.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Ar;src:url(../schrift-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;unicode-range:U+0100-024F;font-display:swap}
+*{box-sizing:border-box}html{color-scheme:light;-webkit-text-size-adjust:100%}body{margin:0;background:#e9ebf2;color:#0d0d12;font:400 17px/1.5 Ar,system-ui,sans-serif}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.12;letter-spacing:-.02em;margin:0;text-wrap:balance}p{margin:.5em 0}[hidden]{display:none!important}
+.kopf{background:#0d0d12;color:#fff;padding:18px clamp(16px,3vw,36px) 20px}.kopf h1{font-size:clamp(1.6rem,4vw,2.5rem)}.kopf p{max-width:70ch;margin:.5em 0 0}.kopf .warn{display:inline-block;background:#ffd21f;color:#0d0d12;font-weight:700;border-radius:8px;padding:3px 10px;margin:0 0 12px}
+.weiter{background:#ffd21f;padding:12px clamp(16px,3vw,36px);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;position:sticky;top:0;z-index:5}.weiter p{margin:0;flex:1 1 230px;font-weight:650}.weiter span{font-weight:400}
+.tabs{display:none}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:20px clamp(16px,3vw,36px) 60px;align-items:start;max-width:1500px;margin:auto}
+.wer{background:#fff;border-radius:24px;overflow:hidden;border-top:10px solid var(--f)}.wer>header{padding:16px 18px 12px}.wer>header p{margin:.2em 0 0;color:#55555f;font-size:.95rem}
+.post{background:#f1f2f6;padding:14px 18px}.post h3{font-size:1.05rem;margin-bottom:8px}.post details{background:#fff;border-radius:12px;margin-top:8px;border:2px solid transparent}.post details.neu{border-color:var(--f)}.post summary{padding:11px 14px;cursor:pointer;font-weight:650;min-height:46px}.post details.neu summary::after{content:"neu";background:var(--f);color:#fff;border-radius:6px;padding:1px 7px;margin-inline-start:8px;font-size:.8rem}.post pre{font:inherit;font-size:.95rem;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:0 14px 6px}.post .von{font-size:.85rem;color:#55555f;padding:0 14px;margin:0 0 8px;overflow-wrap:anywhere}.post .kn{margin:4px 14px 14px}
+.web{padding:18px}.web>*+*{margin-top:14px}
+.kn{font:700 1rem Ar,sans-serif;min-height:46px;border:0;border-radius:99px;padding:10px 20px;background:#0d0d12;color:#fff;cursor:pointer}.kn.p{background:#d9105f}.kn.hell{background:#fff;color:#0d0d12;box-shadow:inset 0 0 0 2px #0d0d12}.kn:hover{filter:brightness(1.12)}
+:focus-visible{outline:3px solid #1557ff;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.regel{background:#ffd21f;border-radius:18px;padding:16px}.regel h2{font-size:1.45rem}.regel p{margin:.4em 0 0}
+.ein{border:2px solid #dcdde5;border-radius:18px;padding:16px}.ein h3{font-size:1.2rem;margin-top:8px}.ein .wo{color:#55555f}.art{background:#dff3e6;color:#0b5237;border-radius:8px;padding:2px 9px;font-weight:700;font-size:.9rem}.art.su{background:#ffe0ec;color:#96093f}
+form{display:grid;gap:14px}form>.kn{justify-self:start}label{font-weight:700;display:block}small{display:block;font-weight:400;color:#55555f;font-size:.92rem;margin-top:4px}input:not([type=checkbox],[type=radio]),textarea{width:100%;font:400 1.05rem/1.4 Ar,sans-serif;color:inherit;background:#fff;border:2px solid #7c7c88;border-radius:12px;padding:10px 12px;margin-top:5px;min-height:46px}.hk{display:flex;gap:11px;font-weight:600;align-items:flex-start;min-height:28px}.hk input{width:26px;height:26px;margin:0;flex:none;accent-color:#0d0d12}fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 22px}legend{font-weight:700;margin-bottom:6px;padding:0}.zw{display:grid;grid-template-columns:1fr 1.5fr;gap:12px}.tr{font-weight:800;margin:6px 0 -4px;border-top:2px solid #dcdde5;padding-top:14px}
+.fe{background:#ffe0e0;color:#8a0f0f;border-radius:12px;padding:10px 14px;margin:0;font-weight:600}.gut p{max-width:44ch}.gut h2:focus{outline:0;box-shadow:none}
+.chat>*+*{margin-top:14px}.chat header p{color:#55555f;margin:.3em 0 0}.nb{background:#eaf0ff;border-radius:18px;padding:14px 16px}.nb h3{font-size:1.12rem}.nb p{margin:.4em 0 .7em}.nb p:only-of-type:last-of-type{margin-bottom:.4em}.nb .kn{margin:0 4px 6px 0}.nb form{margin-top:10px}.nr{display:inline-block;font-size:1.6rem;font-weight:800;color:#0d3fc4;overflow-wrap:anywhere}
+.tx{max-height:340px;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:2px}.tx p{background:#f1f2f6;border-radius:4px 16px 16px 16px;padding:9px 13px;margin:0;max-width:86%;align-self:flex-start;white-space:pre-wrap;overflow-wrap:anywhere}.tx p.ich{align-self:flex-end;background:#0d0d12;color:#fff;border-radius:16px 4px 16px 16px}.tx small{font-size:.8rem}.tx .ich small{color:#d3d3dc}.vs{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tip{background:#dff3e6;border-radius:14px;padding:11px 14px}.en{display:flex;flex-wrap:wrap;gap:8px}
+.fuss{max-width:1500px;margin:auto;padding:0 clamp(16px,3vw,36px) 50px}.fuss .kn{margin:0 6px 8px 0}
+@media(max-width:980px){main{display:block;padding:14px 12px 30px}.wer[data-aus]{display:none}.tabs{display:flex;background:#fff;gap:4px;padding:6px 12px}.tabs button{flex:1;font:700 1rem Ar,sans-serif;min-height:48px;border:0;background:none;color:inherit;border-radius:12px;cursor:pointer;padding:4px}.tabs button[aria-pressed=true]{background:#0d0d12;color:#fff}.tabs i{font-style:normal;background:#d9105f;color:#fff;border-radius:99px;padding:1px 8px;margin-inline-start:6px;font-size:.85rem}.weiter{padding-block:10px}.weiter .kn{padding:8px 16px}}
+</style></head><body>
+<div class="kopf"><p class="warn">Test mit erfundenen Personen</p><h1>Hilfe-Börse zum Ausprobieren</h1><p>Spiel Anna, Ben und den Verein. Nichts wird verschickt, die Postfächer sind nachgebaut. Alles bleibt in diesem Browser. Bitte keine echten Daten eintragen.</p></div>
+<div class="weiter"><p id="hin" role="status"></p><button class="kn" id="hinb">Dorthin</button></div>
+<div class="tabs" role="group" aria-label="Person wählen"></div>
+<main id="main"></main>
+<div class="fuss"><h2 style="font-size:1.3rem;margin-bottom:12px">Zum Testen</h2><button class="kn hell" id="spaeter">31 Tage später</button><button class="kn hell" id="vorn">Von vorn anfangen</button><p id="fm" role="status"></p></div>
+<script src="kern.js"></script><script src="ansicht.js"></script>
+<script>
+(function(){
+const $=i=>document.getElementById(i),e=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),VER='verein@beispiel.de';
+const P={anna:{n:'Anna',f:'#d9105f',s:'Hat einen Hund und braucht Hilfe',email:'anna@beispiel.de',vor:{art:'Suche',plz:'31319',ort:'Sehnde',zeitraum:'5. bis 14. Februar',hund:'Bella, Mischling, 18 kg',text:'Ich bin zehn Tage nicht zu Hause. Wer nimmt Bella zu sich?',name:'Anna',email:'anna@beispiel.de',nummer:'0171 3920011',antwort:'Hallo, ich helfe gern. Erzähl mir mehr von deinem Hund.'}},
+ben:{n:'Ben',f:'#1557ff',s:'Möchte helfen',email:'ben@beispiel.de',vor:{art:'Biete',plz:'31275',ort:'Lehrte',zeitraum:'am Wochenende',hund:'kleine und mittlere Hunde',text:'Ich nehme deinen Hund gern mit auf unsere Runde.',name:'Ben',email:'ben@beispiel.de',nummer:'0171 3920047',antwort:'Hallo, ich wohne in der Nähe und habe Zeit. Wollen wir uns beim Freilauf treffen?'}},
+verein:{n:'Verein',f:'#08785a',s:'Liest neue Einträge und gibt sie frei',email:VER}};
+let Z,aktiv='ben',V={};const leer=()=>({T:{Eintraege:[],Gespraeche:[],Nachrichten:[]},M:[],plus:0});
+const sichern=()=>{try{sessionStorage.boerse=JSON.stringify(Z)}catch(x){}};
+const db={alle:t=>Z.T[t].map(x=>({...x})),neu:(t,o)=>{Z.T[t].push({...o})},aendern:(t,i,p)=>{const x=Z.T[t].find(y=>y.id===i);if(x)Object.assign(x,p)},weg:(t,i)=>{Z.T[t]=Z.T[t].filter(x=>x.id!==i)}};
+const B=boerse({db,mail:(an,b,t)=>Z.M.push({an,b,t,neu:true}),id:()=>crypto.randomUUID?crypto.randomUUID():[...crypto.getRandomValues(new Uint8Array(18))].map(x=>x.toString(16).padStart(2,'0')).join(''),jetzt:()=>Date.now()+Z.plus,seite:'',verein:VER,protokoll:x=>console.error(x)});
+const rufen=d=>{const r=B.tu(d);sichern();if(d.tu!=='liste'&&d.tu!=='lesen'&&d.tu!=='eintragSehen')setTimeout(alles);else if(d.tu==='lesen')setTimeout(rahmen);return Promise.resolve(r)};
+function start(){Z=leer();const a=P.anna;B.tu({tu:'eintragNeu',...a.vor,ohneGeld:true});const x=Z.T.Eintraege[0];B.tu({tu:'eintragOk',k:x.link});x.status='frei';B.pruefen();Z.M=Z.M.filter(m=>/online/.test(m.b));Z.M.forEach(m=>m.neu=false);sichern()}
+try{Z=JSON.parse(sessionStorage.boerse)}catch(x){}if(!Z||!Z.T)start();
+$('main').innerHTML=Object.keys(P).map(k=>`<section class="wer" id="w-${k}" style="--f:${P[k].f}" aria-label="${P[k].n}"><header><h2>${P[k].n}</h2><p>${P[k].s}</p></header><div class="post"></div><div class="web"></div></section>`).join('');
+const offenM=new Set();
+function rahmen(){for(const k in P){const m=Z.M.map((x,i)=>[x,i]).filter(([x])=>x.an===P[k].email).reverse();$('w-'+k).querySelector('.post').innerHTML=`<h3>Postfach</h3>`+(m.map(([x,i])=>{const l=/#(\w+)=(\S+)/.exec(x.t);return`<details data-m="${i}" class="${x.neu?'neu':''}"${offenM.has(i)?' open':''}><summary>${e(x.b)}</summary><p class="von">Von: Dog Rescue Hilfe-Börse &lt;dogrescue.boerse@gmail.com&gt;</p><pre>${e(x.t.replace(/#\w+=\S+\n*/,''))}</pre>${l?`<button class="kn" data-l="${l[1]}" data-k="${e(l[2])}">Link öffnen</button>`:''}</details>`}).join('')||'<p>Noch keine E-Mails.</p>');
+if(innerWidth<981)$('w-'+k).toggleAttribute('data-aus',k!==aktiv);else $('w-'+k).removeAttribute('data-aus')}
+document.querySelector('.tabs').innerHTML=Object.keys(P).map(k=>{const n=Z.M.filter(x=>x.neu&&x.an===P[k].email).length;return`<button data-w="${k}" aria-pressed="${k===aktiv}">${P[k].n}${n?`<i>${n}</i>`:''}</button>`}).join('');hinweis()}
+function verein(){const w=Z.T.Eintraege.filter(x=>x.status==='wartet'),g=Z.T.Gespraeche.filter(x=>x.status==='gemeldet');$('w-verein').querySelector('.web').innerHTML='<h3>Neue Einträge</h3>'+(w.map(x=>`<div class="ein"><span class="art ${x.art==='Suche'?'su':''}">${x.art==='Suche'?'Sucht Hilfe':'Bietet Hilfe'}</span><h3>${e(x.hund)}</h3><p class="wo">${e(x.plz+' '+x.ort)}, ${e(x.zeitraum)}</p><p>${e(x.text)}</p><p class="wo">${e(x.name)}, ${e(x.email)}</p><button class="kn p" data-v="frei" data-i="${e(x.id)}">Freigeben</button> <button class="kn hell" data-v="abgelehnt" data-i="${e(x.id)}">Ablehnen</button></div>`).join('')||'<p>Gerade wartet nichts.</p>')+'<h3>Gemeldete Gespräche</h3>'+(g.map(x=>`<div class="ein"><h3>${e(x.aName)} und ${e(x.bName)}</h3><p><b>Gemeldet von ${e(x.grund)}</b></p>${Z.T.Nachrichten.filter(n=>n.gespraech===x.id).map(n=>`<p>${e(n.von==='a'?x.aName:x.bName)}: ${e(n.text)}</p>`).join('')}</div>`).join('')||'<p>Keine.</p>')}
+function alles(){rahmen();verein();for(const k in V)V[k].neu()}
+let ziel='ben';function hinweis(){const g=Z.T.Gespraeche.slice(-1)[0],w=Z.T.Eintraege.find(x=>x.status==='wartet'),u=Z.T.Eintraege.find(x=>x.status==='unbestaetigt'),nm=x=>x===P.anna.email?'anna':'ben',N=(k,t)=>{ziel=k;$('hin').innerHTML='Nächster Schritt, '+P[k].n+': <span>'+t+'</span>'};
+if(u)N(nm(u.email),'Im Postfach den Eintrag bestätigen.');else if(w)N('verein','Den neuen Eintrag lesen und freigeben.');
+else if(!g)N('ben',Z.T.Eintraege.some(x=>x.status==='frei')?'In der Börse auf einen Eintrag antworten.':'Einen Eintrag aufgeben.');
+else{const a=nm(g.aEmail),b=nm(g.bEmail),p=Z.T.Nachrichten.filter(x=>x.gespraech===g.id);
+if(g.status==='unbestaetigt')N(b,'Im Postfach die Nachricht bestätigen.');else if(g.status==='gemeldet')N('verein','Das gemeldete Gespräch ansehen.');else if(g.status!=='offen')N(b,'Das Gespräch ist beendet. Du kannst von vorn anfangen.');
+else if(!p.some(x=>x.von==='a'))N(a,'E-Mail öffnen, dem Link folgen und antworten.');else if(!g.aNummer&&!g.bNummer)N(b,'Im Gespräch auf „Nummern austauschen“ tippen. Probier vorher auch, eine Nummer in eine Nachricht zu schreiben.');
+else if(!g.aNummer||!g.bNummer)N(g.aNummer?b:a,'Entscheiden, ob du auch Ja sagst.');else N(a,'Fertig: Jetzt sehen beide die Nummer. Schau bei Anna und bei Ben nach.')}
+$('hinb').hidden=innerWidth<981&&ziel===aktiv}
+function hin(k){aktiv=k;rahmen();if(innerWidth<981)scrollTo({top:document.querySelector('.kopf').offsetHeight});else $('w-'+k).scrollIntoView({block:'start'})}
+document.addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;const s=b.dataset;
+if(s.w)hin(s.w);if(b.id==='hinb')hin(ziel);
+if(s.l){const w=b.closest('.wer'),d=b.closest('details');Z.M[+d.dataset.m].neu=false;offenM.delete(+d.dataset.m);sichern();const k=w.id.slice(2);V[k]&&V[k].geh(s.l,s.k).then(()=>{rahmen();const z=w.querySelector('.web');scrollTo({top:z.getBoundingClientRect().top+scrollY-document.querySelector('.weiter').offsetHeight-8})})}
+if(s.v){const x=Z.T.Eintraege.find(y=>y.id===s.i);x.status=s.v;B.pruefen();sichern();alles()}
+if(b.id==='vorn'){start();offenM.clear();aktiv='ben';for(const k in V)V[k].geh('liste');alles();$('fm').textContent='';scrollTo(0,0)}
+if(b.id==='spaeter'){Z.plus+=31*864e5;const n=B.aufraeumen();sichern();for(const k in V)if(V[k].wo()[0]!=='liste')V[k].geh(...V[k].wo());alles();$('fm').textContent=n?'Alte Gespräche und Einträge sind automatisch gelöscht. Die Links in den E-Mails gehen nicht mehr.':'Es gab noch nichts zu löschen. Einträge bleiben 90 Tage, Gespräche 30 Tage nach der letzten Nachricht.'}});
+document.addEventListener('toggle',v=>{const d=v.target;if(!d.dataset||!d.dataset.m)return;const i=+d.dataset.m;if(d.open)offenM.add(i);else offenM.delete(i);if(d.open&&Z.M[i].neu){Z.M[i].neu=false;d.classList.remove('neu');sichern();const t=document.querySelector(`.tabs [data-w="${d.closest('.wer').id.slice(2)}"] i`);if(t){const n=+t.textContent-1;if(n)t.textContent=n;else t.remove()}}},true);
+for(const k of['anna','ben'])V[k]=boerseAnsicht($('w-'+k).querySelector('.web'),rufen,P[k].vor);
+let bw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==bw){bw=innerWidth;rahmen()}});alles();
+})();
+</script></body></html>
