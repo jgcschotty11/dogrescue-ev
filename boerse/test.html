@@ -13,7 +13,7 @@ const $=i=>document.getElementById(i),e=t=>String(t).replace(/[&<>"']/g,c=>'&#'+
 const P={anna:{n:'Anna',f:'#d9105f',s:'Hat einen Hund und braucht Hilfe',email:'anna@beispiel.de',vor:{art:'Suche',plz:'31319',ort:'Sehnde',zeitraum:'5. bis 14. Februar',hund:'Bella, Mischling, 18 kg',text:'Bella braucht zehn Tage lang einen lieben Platz. Sie mag andere Hunde.',name:'Anna',email:'anna@beispiel.de',nummer:'0171 3920011',antwort:'Hallo, ich helfe gern. Erzähl mir mehr von deinem Hund.'}},
 ben:{n:'Ben',f:'#1557ff',s:'Möchte helfen',email:'ben@beispiel.de',vor:{art:'Biete',plz:'31275',ort:'Lehrte',zeitraum:'am Wochenende',hund:'kleine und mittlere Hunde',text:'Ich nehme deinen Hund gern mit auf unsere Runde.',name:'Ben',email:'ben@beispiel.de',nummer:'0171 3920047',antwort:'Hallo, ich wohne in der Nähe und habe Zeit. Wollen wir uns beim Freilauf treffen?'}},
 verein:{n:'Verein',f:'#08785a',s:'Liest neue Einträge und gibt sie frei',email:VER}};
-let Z,aktiv='ben',V={};const leer=()=>({T:{Eintraege:[],Gespraeche:[],Nachrichten:[]},M:[],plus:0});
+let Z,aktiv='ben',V={};const leer=()=>({T:{Eintraege:[],Gespraeche:[],Nachrichten:[],Nummern:[]},M:[],plus:0});
 const sichern=()=>{try{sessionStorage.boerse=JSON.stringify(Z)}catch(x){}};
 const db={alle:t=>Z.T[t].map(x=>({...x})),neu:(t,o)=>{Z.T[t].push({...o})},aendern:(t,i,p)=>{const x=Z.T[t].find(y=>y.id===i);if(x)Object.assign(x,p)},weg:(t,i)=>{Z.T[t]=Z.T[t].filter(x=>x.id!==i)}};
 const B=boerse({db,mail:(an,b,t)=>Z.M.push({an,b,t,neu:true}),id:()=>crypto.randomUUID?crypto.randomUUID():[...crypto.getRandomValues(new Uint8Array(18))].map(x=>x.toString(16).padStart(2,'0')).join(''),jetzt:()=>Date.now()+Z.plus,seite:'',verein:VER,protokoll:x=>console.error(x)});

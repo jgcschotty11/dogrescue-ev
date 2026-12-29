@@ -10,7 +10,8 @@ var VEREIN = ''; /* Adresse, an die Hinweise für den Verein gehen */
 var SPALTEN = {
   Eintraege: ['id', 'status', 'art', 'plz', 'ort', 'zeitraum', 'hund', 'text', 'name', 'email', 'erstellt', 'gemeldet', 'link'],
   Gespraeche: ['id', 'status', 'grund', 'thema', 'aName', 'bName', 'aEmail', 'bEmail', 'aNummer', 'bNummer', 'aNein', 'bNein', 'aMail', 'bMail', 'aSeit', 'bSeit', 'eintrag', 'erstellt', 'zuletzt', 'aLink', 'bLink'],
-  Nachrichten: ['id', 'gespraech', 'von', 'text', 'zeit']
+  Nachrichten: ['id', 'gespraech', 'von', 'text', 'zeit'],
+  Nummern: ['id', 'nummer', 'name', 'email', 'erlaubt', 'grund', 'erstellt']
 };
 function blatt(tab) {
   var s = SpreadsheetApp.getActive(), b = s.getSheetByName(tab);
@@ -80,6 +81,7 @@ function einrichten() {
   laden();
   Object.keys(SPALTEN).forEach(blatt);
   blatt('Eintraege').getRange('B2:B').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(['unbestaetigt', 'wartet', 'frei', 'abgelehnt'], true).build());
+  blatt('Nummern').getRange('E2:E').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(['ja', 'nein'], true).build());
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
   ScriptApp.newTrigger('pruefen').timeBased().everyMinutes(10).create();
   ScriptApp.newTrigger('aufraeumen').timeBased().everyDays(1).atHour(4).create();
@@ -143,7 +145,7 @@ function boerse(h) {
     return v;
   }
   function ohneGeld(d) { if (d.ohneGeld !== true) throw boerseFehler('Bitte bestätige, dass du ohne Bezahlung hilfst oder Hilfe suchst.');
-    if (d.selbst !== true) throw boerseFehler('Bitte bestätige, dass du selbst auf deinen Schutz achtest.'); }
+    if (d.selbst !== true) throw boerseFehler('Bitte bestätige, dass du die Hilfe-Börse auf eigene Gefahr nutzt.'); }
   function zuViel(tab, feld, mailadresse, max) {
     var ab = h.jetzt() - BOERSE_TAG;
     if (db.alle(tab).filter(function (x) { return x[feld] === mailadresse && +x.erstellt > ab; }).length >= max)
@@ -160,6 +162,16 @@ function boerse(h) {
   function offen(f) { if (f.g.status !== 'offen') throw boerseFehler('Dieses Gespräch ist beendet.'); }
   function posts(g) { return db.alle('Nachrichten').filter(function (n) { return n.gespraech === g.id; }).sort(function (x, y) { return x.zeit - y.zeit; }); }
   function beideDa(g) { var p = posts(g); return ['a', 'b'].every(function (s) { return p.some(function (n) { return n.von === s; }); }); }
+  /* Tab Nummern: jede geteilte Nummer steht zuerst auf erlaubt = ja. Stellt der Verein sie auf nein (Grund daneben), sieht sie niemand mehr
+     und die Person kann in keinem Gespräch mehr Nummern tauschen. Den Grund sieht nur der Verein. */
+  function glatt(n) { return String(n || '').replace(/\D/g, '').replace(/^(00)?49/, '0').replace(/^00/, '0'); }
+  function nein(x) { return String(x.erlaubt).trim().toLowerCase() === 'nein'; }
+  function gesperrt(mailadresse, nummer) { return db.alle('Nummern').some(function (x) { return nein(x) && (x.email === mailadresse || (nummer && glatt(x.nummer) === glatt(nummer))); }); }
+  function zu(g) { return gesperrt(g.aEmail, g.aNummer) || gesperrt(g.bEmail, g.bNummer); }
+  function merke(name, mailadresse, nummer) {
+    if (!eins('Nummern', function (x) { return x.email === mailadresse && glatt(x.nummer) === glatt(nummer); }))
+      db.neu('Nummern', { id: h.id(), nummer: nummer, name: name, email: mailadresse, erlaubt: 'ja', grund: '', erstellt: h.jetzt() });
+  }
   /* Eine E-Mail je Seite, bis sie das Gespräch wieder geöffnet hat */
   function sagBescheid(f, betreff, t, immer) {
     if (!immer && f.g[f.du + 'Mail']) return;
@@ -225,7 +237,7 @@ function boerse(h) {
       if (g.status === 'unbestaetigt') {
         db.aendern('Gespraeche', g.id, { status: 'offen', zuletzt: h.jetzt() });
         g.status = 'offen';
-        sagBescheid({ g: g, ich: 'b', du: 'a' }, g.bName + ' hat dir geschrieben', g.bName + ' hat auf deinen Eintrag in der Hilfe-Börse geantwortet. Wir kennen die Person nicht und können sie nicht überprüfen. Gib Adresse und Nummer erst weiter, wenn du ihr vertraust. Hier kannst du die Nachricht lesen und antworten:');
+        sagBescheid({ g: g, ich: 'b', du: 'a' }, g.bName + ' hat dir geschrieben', g.bName + ' hat auf deinen Eintrag in der Hilfe-Börse geantwortet. Wir haben die Person nicht überprüft. Du nutzt die Hilfe-Börse auf eigene Gefahr. Gib Adresse und Nummer erst weiter, wenn du ihr vertraust. Hier kannst du die Nachricht lesen und antworten:');
         mail(g.bEmail, 'Deine Nachricht ist unterwegs', 'Hallo ' + g.bName + ',\n\ndeine Nachricht ist abgeschickt. Unter diesem Link geht euer Gespräch weiter. Heb die E-Mail gut auf und gib den Link nicht weiter:\n\n' + link('gespraech', g.bLink));
       }
       return { ok: true };
@@ -233,16 +245,16 @@ function boerse(h) {
     lesen: function (d) {
       var f = finde(d.k), g = f.g, p = {};
       if (g[f.ich + 'Mail']) { p[f.ich + 'Mail'] = ''; db.aendern('Gespraeche', g.id, p); }
-      var ichJa = !!g[f.ich + 'Nummer'], duJa = !!g[f.du + 'Nummer'], beide = ichJa && duJa;
+      var ichJa = !!g[f.ich + 'Nummer'], duJa = !!g[f.du + 'Nummer'], beide = ichJa && duJa, sperre = g.status === 'offen' && zu(g);
       return { ich: g[f.ich + 'Name'], du: g[f.du + 'Name'], thema: g.thema, status: g.status,
         texte: posts(g).map(function (n) { return { ich: n.von === f.ich, text: n.text, zeit: +n.zeit }; }),
-        nummer: g.status !== 'offen' ? 'zu' : beide ? 'beide' : ichJa ? 'gewartet' : duJa && g[f.ich + 'Nein'] !== 'ja' ? 'gefragt' : beideDa(g) ? 'moeglich' : 'noch nicht',
-        seineNummer: beide && g.status === 'offen' ? g[f.du + 'Nummer'] : '' };
+        nummer: g.status !== 'offen' ? 'zu' : sperre ? 'gesperrt' : beide ? 'beide' : ichJa ? 'gewartet' : duJa && g[f.ich + 'Nein'] !== 'ja' ? 'gefragt' : beideDa(g) ? 'moeglich' : 'noch nicht',
+        seineNummer: beide && g.status === 'offen' && !sperre ? g[f.du + 'Nummer'] : '' };
     },
     schreiben: function (d) {
       var f = finde(d.k), g = f.g; offen(f);
       var t = text(d.text, 'Nachricht', 1000);
-      if (!(g.aNummer && g.bNummer)) ohneKontakt(t);
+      if (!(g.aNummer && g.bNummer) || zu(g)) ohneKontakt(t);
       var ab = h.jetzt() - BOERSE_TAG;
       if (posts(g).filter(function (n) { return n.von === f.ich && +n.zeit > ab; }).length >= 40) throw boerseFehler('Das waren heute schon sehr viele Nachrichten. Bitte schreib morgen weiter.');
       db.neu('Nachrichten', { id: h.id(), gespraech: g.id, von: f.ich, text: t, zeit: h.jetzt() });
@@ -255,6 +267,8 @@ function boerse(h) {
       if (!beideDa(g)) throw boerseFehler('Schreibt euch erst einmal beide. Danach könnt ihr Nummern austauschen.');
       var n = text(d.nummer, 'Telefonnummer', 30), z = n.replace(/\D/g, '');
       if (!/^[+\d][\d\s\/().\-]+$/.test(n) || z.length < 7 || z.length > 15) throw boerseFehler('Bitte prüf die Telefonnummer.');
+      if (gesperrt(g[f.ich + 'Email'], n) || zu(g)) throw boerseFehler('Der Verein hat den Nummerntausch hier gesperrt. Fragen dazu beantwortet der Verein.');
+      merke(g[f.ich + 'Name'], g[f.ich + 'Email'], n);
       var p = { zuletzt: h.jetzt() }; p[f.ich + 'Nummer'] = n; p[f.ich + 'Nein'] = '';
       var erst = !g[f.ich + 'Nummer'];
       db.aendern('Gespraeche', g.id, p);
@@ -274,6 +288,7 @@ function boerse(h) {
     nummerWeg: function (d) {
       var f = finde(d.k), g = f.g, p = {}; offen(f);
       if (g[f.du + 'Nummer']) throw boerseFehler('Ihr habt schon beide zugestimmt.');
+      db.alle('Nummern').forEach(function (x) { if (x.email === g[f.ich + 'Email'] && !nein(x) && glatt(x.nummer) === glatt(g[f.ich + 'Nummer'])) db.weg('Nummern', x.id); });
       p[f.ich + 'Nummer'] = ''; p[f.du + 'Nein'] = ''; db.aendern('Gespraeche', g.id, p);
       return A.lesen(d);
     },
@@ -336,6 +351,11 @@ function boerse(h) {
           posts(g).forEach(function (p) { db.weg('Nachrichten', p.id); });
           db.weg('Gespraeche', g.id); n++;
         }
+      });
+      /* Erlaubte Nummern verschwinden mit dem letzten Gespräch der Person, gesperrte nach einem Jahr */
+      var g = db.alle('Gespraeche');
+      db.alle('Nummern').forEach(function (x) {
+        if (nein(x) ? t - x.erstellt > 365 * BOERSE_TAG : !g.some(function (y) { return y.aEmail === x.email || y.bEmail === x.email; })) { db.weg('Nummern', x.id); n++; }
       });
       return n;
     }

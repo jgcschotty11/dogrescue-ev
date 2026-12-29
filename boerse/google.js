@@ -5,7 +5,8 @@ var VEREIN = ''; /* Adresse, an die Hinweise für den Verein gehen */
 var SPALTEN = {
   Eintraege: ['id', 'status', 'art', 'plz', 'ort', 'zeitraum', 'hund', 'text', 'name', 'email', 'erstellt', 'gemeldet', 'link'],
   Gespraeche: ['id', 'status', 'grund', 'thema', 'aName', 'bName', 'aEmail', 'bEmail', 'aNummer', 'bNummer', 'aNein', 'bNein', 'aMail', 'bMail', 'aSeit', 'bSeit', 'eintrag', 'erstellt', 'zuletzt', 'aLink', 'bLink'],
-  Nachrichten: ['id', 'gespraech', 'von', 'text', 'zeit']
+  Nachrichten: ['id', 'gespraech', 'von', 'text', 'zeit'],
+  Nummern: ['id', 'nummer', 'name', 'email', 'erlaubt', 'grund', 'erstellt']
 };
 function blatt(tab) {
   var s = SpreadsheetApp.getActive(), b = s.getSheetByName(tab);
@@ -75,6 +76,7 @@ function einrichten() {
   laden();
   Object.keys(SPALTEN).forEach(blatt);
   blatt('Eintraege').getRange('B2:B').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(['unbestaetigt', 'wartet', 'frei', 'abgelehnt'], true).build());
+  blatt('Nummern').getRange('E2:E').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(['ja', 'nein'], true).build());
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
   ScriptApp.newTrigger('pruefen').timeBased().everyMinutes(10).create();
   ScriptApp.newTrigger('aufraeumen').timeBased().everyDays(1).atHour(4).create();

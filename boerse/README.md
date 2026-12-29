@@ -17,4 +17,6 @@ Umzug auf eine andere Adresse: Ordner kopieren, in `adresse.js` BOERSE_DATEN anp
 
 Freigeben: im privaten Sheet, Tab Eintraege, Spalte status auf `frei` oder `abgelehnt` stellen. Wirkt nach höchstens zehn Minuten oder sofort über das Menü Hilfe-Börse.
 
-Gelöscht wird von selbst: Unbestätigtes nach 2 Tagen, Gespräche 30 Tage nach der letzten Nachricht, Einträge nach 90 Tagen. Vor dem echten Start braucht es einen Abschnitt in der Datenschutzerklärung.
+Nummern sperren: Tab Nummern, Spalte `erlaubt` auf `nein`, Grund daneben. Wirkt sofort in allen Gesprächen der Person, auch mit derselben Nummer von einem anderen Postfach aus. Den Grund sieht nur der Verein.
+
+Gelöscht wird von selbst: Erlaubte Nummern mit dem letzten Gespräch der Person, gesperrte nach einem Jahr, Unbestätigtes nach 2 Tagen, Gespräche 30 Tage nach der letzten Nachricht, Einträge nach 90 Tagen. Vor dem echten Start braucht es einen Abschnitt in der Datenschutzerklärung.
