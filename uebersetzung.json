@@ -56,11 +56,11 @@
   "поглотить затраты"
  ],
  "Geld hilft am schnellsten, weil wir es dort einsetzen, wo es gerade fehlt. Einmalig oder jeden Monat: Ihr tragt Tierarzt, Impfungen, Futter und Pflegestellen mit.": [
-  "Money helps the fastest because we use it where it's most needed. Whether a one-time donation or a monthly contribution: you'll be helping to cover veterinary costs, vaccinations, food, and foster care.",
-  "Para, en çok ihtiyaç duyulan yerlerde kullanıldığı için en hızlı şekilde yardımcı olur. İster tek seferlik bir bağış olsun ister aylık katkı: veteriner masraflarını, aşıları, mama ve geçici bakım masraflarını karşılamaya yardımcı olacaksınız.",
-  "يُعدّ المال أسرع وسيلة للمساهمة لأننا نستخدمه حيث تشتد الحاجة إليه. سواءً أكان تبرعًا لمرة واحدة أو مساهمة شهرية، فإنك ستساعد في تغطية تكاليف العلاج البيطري والتطعيمات والطعام ورعاية الحيوانات.",
-  "Pieniądze pomagają najszybciej, ponieważ wykorzystujemy je tam, gdzie są najbardziej potrzebne. Niezależnie od tego, czy jest to jednorazowa darowizna, czy comiesięczna składka: pomożesz pokryć koszty leczenia weterynaryjnego, szczepień, karmy i opieki zastępczej.",
-  "Деньги помогают быстрее всего, потому что мы используем их там, где они больше всего нужны. Будь то разовое пожертвование или ежемесячный взнос, вы поможете покрыть расходы на ветеринарное обслуживание, вакцинацию, корм и содержание животных в приемных семьях."
+  "Money helps the fastest because we use it where it's most needed. Whether a one-time donation or a monthly contribution: you'll be covering veterinary costs, vaccinations, food, and foster care.",
+  "Para, en çok ihtiyaç duyulan yerlerde kullanıldığı için en hızlı şekilde yardımcı olur. İster tek seferlik bir bağış olsun ister aylık katkı: veteriner masraflarını, aşıları, mama ve geçici bakım masraflarını karşılayacaksınız.",
+  "يُحدث المال فرقًا كبيرًا لأننا نستخدمه حيث تشتد الحاجة إليه. سواءً كان تبرعًا لمرة واحدة أو مساهمة شهرية، فإنك ستغطي تكاليف العلاج البيطري والتطعيمات والطعام ورعاية الحيوانات.",
+  "Pieniądze pomagają najszybciej, ponieważ wykorzystujemy je tam, gdzie są najbardziej potrzebne. Niezależnie od tego, czy jest to jednorazowa darowizna, czy comiesięczna składka: pokryjesz koszty leczenia weterynaryjnego, szczepień, karmy i opieki zastępczej.",
+  "Деньги помогают быстрее всего, потому что мы используем их там, где они больше всего нужны. Будь то разовое пожертвование или ежемесячный взнос, вы покроете ветеринарные расходы, вакцинацию, корм и содержание животных в приемных семьях."
  ],
  "Eine Sammelbox aufstellen": [
   "Set up a collection box",
@@ -164,7 +164,7 @@
   "Dog owners help each other without payment. We do not publish offers for money, dog boarding facilities, or dog walking services.",
   "Köpek sahipleri birbirlerine karşılıksız olarak yardımcı olurlar. Para karşılığı hizmet, köpek pansiyonu veya köpek gezdirme hizmeti teklifleri yayınlamıyoruz.",
   "يتعاون أصحاب الكلاب فيما بينهم دون مقابل. لا ننشر عروضاً مدفوعة الأجر، أو خدمات إيواء الكلاب، أو خدمات تمشية الكلاب.",
-  "Właściciele psów pomagają sobie nawzajem bez wynagrodzenia. Nie publikujemy ofert za pieniądze, usług związanych z hotelarstwem dla psów ani wyprowadzaniem psów na spacery.",
+  "Właściciele psów pomagają sobie nawzajem bez wynagrodzenia. Nie publikujemy ofert za pieniądze, usług związanych z hotelarstwem dla psów ani usług wyprowadzania psów na spacery.",
   "Владельцы собак помогают друг другу бесплатно. Мы не публикуем предложения о денежной оплате, услуги по передержке собак или выгулу собак."
  ],
  "Pass auf dich auf": [
@@ -194,6 +194,13 @@
   "اليوم تساعدني، وغداً أساعدك. كلاب الإنقاذ التي نرعاها لا يتم إعادة إيوائها هنا.",
   "Dzisiaj ty pomożesz mi, jutro ja pomogę tobie. Nasze psy ze schroniska nie są tu adoptowane.",
   "Сегодня ты мне поможешь, завтра я помогу тебе. Наших спасенных собак здесь не пристраивают в новые семьи."
+ ],
+ "Der Verein liest jeden Eintrag, bevor er hier erscheint. Deine E-Mail-Adresse und deine Nummer stehen nie auf dieser Seite.": [
+  "The club reads every entry before it appears here. Your email address and phone number will never be displayed on this page.",
+  "Kulüp, buraya yazılmadan önce her girişi okur. E-posta adresiniz ve telefon numaranız bu sayfada asla gösterilmeyecektir.",
+  "يقرأ النادي كل مشاركة قبل نشرها هنا. لن يتم عرض بريدك الإلكتروني ورقم هاتفك على هذه الصفحة مطلقاً.",
+  "Klub czyta każdy wpis, zanim się tu pojawi. Twój adres e-mail i numer telefonu nigdy nie będą wyświetlane na tej stronie.",
+  "Клуб проверяет каждую запись, прежде чем она появится здесь. Ваш адрес электронной почты и номер телефона никогда не будут отображаться на этой странице."
  ],
  "Woofi Translator": [
   "Woofi Translator",
