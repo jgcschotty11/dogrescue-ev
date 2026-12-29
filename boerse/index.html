@@ -1,18 +1,5 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Hilfe-Börse | Dog Rescue e.V.</title>
-<link rel="stylesheet" href="stil.css"><style>main{display:block;max-width:660px;padding:18px 14px 60px}.kopf a{color:#fff}.kopf>*{max-width:632px;margin-inline:auto}.kopf p.warn{display:table;margin:0 auto 12px 0}@media(min-width:660px){.kopf p.warn{margin-left:calc(50% - 316px)}}.web{background:#fff;border-radius:24px}</style></head><body>
-<div class="kopf"><p class="warn">Testbetrieb</p><h1>Hilfe-Börse</h1><p>Gegenseitige Hilfe unter Hundehaltern, ohne Bezahlung. <a href="../">Zur Website von Dog Rescue</a></p></div>
-<main id="main"><div class="web" id="b"></div></main>
-<script src="adresse.js"></script><script src="ansicht.js"></script>
-<script>
-(function(){
-var b=document.getElementById('b'),lies=function(){var m=/^#(eintrag|bestaetigen|gespraech)=([\w-]+)$/.exec(location.hash);return m?[m[1],m[2]]:['liste']};
-if(!BOERSE_ADRESSE){b.innerHTML='<h2>Noch nicht verbunden</h2><p>Die Hilfe-Börse wird gerade eingerichtet. Zum Ausprobieren gibt es eine <a href="test.html">Testseite mit erfundenen Personen</a>.</p>';return}
-var rufen=function(d){return fetch(BOERSE_ADRESSE,{method:'POST',body:JSON.stringify(d)}).then(function(r){return r.json()}).catch(function(){return{ok:false,netz:true,fehler:'Das hat nicht geklappt. Bitte prüf deine Internetverbindung und versuch es noch einmal.'}})};
-var bereit=false,V=boerseAnsicht(b,rufen,{gegangen:function(a,k){if(!bereit)return;var h=/^(eintrag|bestaetigen|gespraech)$/.test(a)?'#'+a+'='+k:'#';if(location.hash!==h&&!(h==='#'&&!location.hash))history.pushState(null,'',h==='#'?location.pathname:h);scrollTo(0,0)}},lies());
-bereit=true;
-var los=function(){bereit=false;V.geh.apply(null,lies());bereit=true};addEventListener('hashchange',los);addEventListener('popstate',los);
-/* Neue Nachrichten holen, solange das Gespräch offen vor einem liegt */
-setInterval(function(){var a=document.activeElement;if(!document.hidden&&V.wo()[0]==='gespraech'&&b.getAttribute('aria-busy')!=='true'&&!(a&&/INPUT|TEXTAREA/.test(a.tagName))&&!b.querySelector('form:not([hidden])[data-f=melden]'))V.neu()},30000);
-})();
-</script></body></html>
+<!-- Die Links in den E-Mails zeigen hierher. Die Hilfe-Börse selbst ist Teil der Website, deshalb geht es sofort dorthin weiter. -->
+<script>(function(){var m=/^#(eintrag|bestaetigen|gespraech)=([\w-]+)$/.exec(location.hash);location.replace('../'+location.search+'#boerse'+(m?'-'+m[1]+'='+m[2]:''))})()</script>
+</head><body><p><a href="../#boerse">Zur Hilfe-Börse</a></p></body></html>
