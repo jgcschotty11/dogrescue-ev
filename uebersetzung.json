@@ -56,11 +56,11 @@
   "поглотить затраты"
  ],
  "Geld hilft am schnellsten, weil wir es dort einsetzen, wo es gerade fehlt. Einmalig oder jeden Monat: Ihr tragt Tierarzt, Impfungen, Futter und Pflegestellen mit.": [
-  "Money helps the fastest because we use it where it's most needed. Whether a one-time donation or a monthly contribution: you'll be helping to cover veterinary costs, vaccinations, food, and foster care.",
-  "Para, en çok ihtiyaç duyulan yerlerde kullanıldığı için en hızlı şekilde yardımcı olur. İster tek seferlik bir bağış olsun ister aylık katkı: veteriner masraflarını, aşıları, mama ve geçici bakım masraflarını karşılamaya yardımcı olacaksınız.",
-  "يُعدّ المال أسرع وسيلة للمساهمة لأننا نستخدمه حيث تشتد الحاجة إليه. سواءً أكان تبرعًا لمرة واحدة أو مساهمة شهرية، فإنك ستساعد في تغطية تكاليف العلاج البيطري والتطعيمات والطعام ورعاية الحيوانات.",
-  "Pieniądze pomagają najszybciej, ponieważ wykorzystujemy je tam, gdzie są najbardziej potrzebne. Niezależnie od tego, czy jest to jednorazowa darowizna, czy comiesięczna składka: pomożesz pokryć koszty leczenia weterynaryjnego, szczepień, karmy i opieki zastępczej.",
-  "Деньги помогают быстрее всего, потому что мы используем их там, где они больше всего нужны. Будь то разовое пожертвование или ежемесячный взнос, вы поможете покрыть расходы на ветеринарное обслуживание, вакцинацию, корм и содержание животных в приемных семьях."
+  "Money helps the fastest because we use it where it's most needed. Whether a one-time donation or a monthly contribution: you'll be covering veterinary costs, vaccinations, food, and foster care.",
+  "Para, en çok ihtiyaç duyulan yerlerde kullanıldığı için en hızlı şekilde yardımcı olur. İster tek seferlik bir bağış olsun ister aylık katkı: veteriner masraflarını, aşıları, mama ve geçici bakım masraflarını karşılayacaksınız.",
+  "يُحدث المال فرقًا كبيرًا لأننا نستخدمه حيث تشتد الحاجة إليه. سواءً كان تبرعًا لمرة واحدة أو مساهمة شهرية، فإنك ستغطي تكاليف العلاج البيطري والتطعيمات والطعام ورعاية الحيوانات.",
+  "Pieniądze pomagają najszybciej, ponieważ wykorzystujemy je tam, gdzie są najbardziej potrzebne. Niezależnie od tego, czy jest to jednorazowa darowizna, czy comiesięczna składka: pokryjesz koszty leczenia weterynaryjnego, szczepień, karmy i opieki zastępczej.",
+  "Деньги помогают быстрее всего, потому что мы используем их там, где они больше всего нужны. Будь то разовое пожертвование или ежемесячный взнос, вы покроете ветеринарные расходы, вакцинацию, корм и содержание животных в приемных семьях."
  ],
  "Eine Sammelbox aufstellen": [
   "Set up a collection box",
@@ -146,11 +146,46 @@
   "Potwierdzenie darowizny dostępne na życzenie.",
   "Квитанция о пожертвовании предоставляется по запросу."
  ],
+ "Krankenhaus, Urlaub, Spätschicht oder einfach mal Hilfe beim Gassigehen: Hier helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.": [
+  "Hospital, vacation, late shift or simply help with dog walking: Here, local dog owners help each other without payment.",
+  "Hastane, tatil, gece vardiyası veya sadece köpek gezdirme konusunda yardım: Burada, yerel köpek sahipleri birbirlerine karşılıksız olarak yardımcı oluyorlar.",
+  "سواءً كان ذلك بسبب المستشفى، أو الإجازة، أو العمل في نوبة متأخرة، أو ببساطة المساعدة في تمشية الكلاب: هنا، يساعد أصحاب الكلاب المحليون بعضهم بعضاً دون مقابل.",
+  "Szpital, wakacje, nocna zmiana lub po prostu pomoc w wyprowadzaniu psa: tutaj lokalni właściciele psów pomagają sobie nawzajem bez wynagrodzenia.",
+  "Больница, отпуск, ночная смена или просто помощь с выгулом собаки: здесь местные владельцы собак помогают друг другу бесплатно."
+ ],
+ "Hier wird geholfen, nicht verdient": [
+  "Here, help is given, not money is earned.",
+  "Burada para kazanılmıyor, yardım ediliyor.",
+  "هنا، تُقدّم المساعدة، لا يُكتسب المال.",
+  "Tutaj udziela się pomocy, a nie zarabia pieniądze.",
+  "Здесь оказывают помощь, а не зарабатывают деньги."
+ ],
+ "Hundehalter helfen sich gegenseitig, ohne Bezahlung. Angebote gegen Geld, Hundepensionen und Gassi-Services veröffentlichen wir nicht.": [
+  "Dog owners help each other without payment. We do not publish offers for money, dog boarding facilities, or dog walking services.",
+  "Köpek sahipleri birbirlerine karşılıksız olarak yardımcı olurlar. Para karşılığı hizmet, köpek pansiyonu veya köpek gezdirme hizmeti teklifleri yayınlamıyoruz.",
+  "يتعاون أصحاب الكلاب فيما بينهم دون مقابل. لا ننشر عروضاً مدفوعة الأجر، أو خدمات إيواء الكلاب، أو خدمات تمشية الكلاب.",
+  "Właściciele psów pomagają sobie nawzajem bez wynagrodzenia. Nie publikujemy ofert za pieniądze, usług związanych z hotelarstwem dla psów ani usług wyprowadzania psów na spacery.",
+  "Владельцы собак помогают друг другу бесплатно. Мы не публикуем предложения о денежной оплате, услуги по передержке собак или выгулу собак."
+ ],
+ "Heute hilfst du mir, morgen helfe ich dir. Unsere Tierschutzhunde werden hier nicht vermittelt. Der Verein prüft nicht, wer hinter einem Eintrag steht. Lernt euch vorher in Ruhe kennen und klärt, wer im Schadensfall haftet.": [
+  "Today you help me, tomorrow I'll help you. Our rescue dogs are not rehomed through this platform. The organization does not verify the identity of the person behind each listing. Please get to know each other beforehand and clarify who is liable in case of damage.",
+  "Bugün sen bana yardım et, yarın ben sana yardım ederim. Kurtardığımız köpekler bu platform üzerinden sahiplendirilmiyor. Kuruluş, her ilanın arkasındaki kişinin kimliğini doğrulamıyor. Lütfen önceden birbirinizi tanıyın ve hasar durumunda kimin sorumlu olduğunu netleştirin.",
+  "اليوم تساعدني، وغدًا أساعدك. لا يتم إعادة إيواء كلابنا التي ننقذها عبر هذه المنصة. لا تتحقق المنظمة من هوية الشخص الذي يقف وراء كل إعلان. يُرجى التعارف مسبقًا وتحديد المسؤولية في حال حدوث أي ضرر.",
+  "Dzisiaj ty pomożesz mi, jutro ja pomogę tobie. Nasze psy ze schroniska nie są znajdowane za pośrednictwem tej platformy. Organizacja nie weryfikuje tożsamości osób, które stoją za każdym ogłoszeniem. Prosimy o wcześniejsze poznanie się i ustalenie, kto ponosi odpowiedzialność w przypadku szkody.",
+  "Сегодня вы помогаете мне, завтра я помогу вам. Наши спасенные собаки не находят новые дома через эту платформу. Организация не проверяет личность человека, разместившего объявление. Пожалуйста, познакомьтесь друг с другом заранее и выясните, кто несет ответственность в случае причинения ущерба."
+ ],
  "Woofi Translator": [
   "Woofi Translator",
   "Woofi Çevirmen",
   "مترجم ووفي",
   "Tłumacz Woofi",
   "Woofi Translator"
+ ],
+ "Ich arbeite zu Hause und nehme deinen Hund gern mit auf unsere Runde. Vielleicht passt du dafür im Urlaub auf meinen auf.": [
+  "I work from home and would be happy to take your dog with me on our walk. Perhaps you could look after mine while I'm on holiday.",
+  "Evden çalışıyorum ve köpeğinizi yürüyüşe benimle birlikte getirmekten mutluluk duyarım. Belki siz de ben tatildeyken benim köpeğime bakabilirsiniz.",
+  "أعمل من المنزل، ويسعدني اصطحاب كلبك معي في نزهتنا. ربما يمكنك الاعتناء بكلبي أثناء إجازتي.",
+  "Pracuję w domu i chętnie zabiorę Twojego psa na spacer. Może mógłbyś zaopiekować się moim, kiedy będę na wakacjach.",
+  "Я работаю из дома и с удовольствием возьму вашу собаку с собой на прогулку. Возможно, вы могли бы присмотреть за моей собакой, пока я в отпуске."
  ]
 }
