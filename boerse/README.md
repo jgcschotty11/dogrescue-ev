@@ -1,16 +1,16 @@
 # Hilfe-Börse: schreiben, ohne Nummer und E-Mail-Adresse zu zeigen
 
-Stand: Testversion. `test.html` läuft nur im Browser und verschickt nichts. Auf der Website ist sie nicht verlinkt.
+Stand: Testbetrieb, auf der Website nicht verlinkt.
 
-- `kern.js`: alle Regeln. Dieselbe Datei läuft im Test und später bei Google.
-- `ansicht.js`: Liste, Formulare und Gespräch.
-- `google.js`: verbindet die Regeln mit einem privaten Google Sheet und Gmail. Noch nicht eingerichtet.
-- `test.html`: Anna, Ben und der Verein zum Durchspielen.
+- `kern.js`: alle Regeln. Dieselbe Datei läuft im Test und bei Google.
+- `google.js`: verbindet die Regeln mit einem privaten Google Sheet und Gmail.
+- `alles-google.txt`: beide zusammen zum Einfügen in Apps Script. Nach jeder Änderung `python3 boerse/bauen.py` ausführen, neu einfügen und unter „Bereitstellungen verwalten“ eine neue Version bereitstellen. Die Adresse bleibt dann gleich.
+- `einrichten.html`: Anleitung Schritt für Schritt.
+- `adresse.js`: Webadresse des Skripts. Leer = nicht verbunden.
+- `index.html`: die echte Seite, zu der die Links in den E-Mails führen.
+- `test.html`: Anna, Ben und der Verein zum Durchspielen, nur im Browser.
+- `ansicht.js`, `stil.css`: Ansichten und Aussehen.
 
-## Später einrichten, im eigenen Google-Konto des Vereins
-1. Neues, leeres Google Sheet anlegen. **Nie freigeben**, auch nicht über einen Link. Es enthält Namen, Adressen und Nachrichten.
-2. Erweiterungen, Apps Script: `kern.js` und `google.js` als zwei Dateien einfügen, oben `VEREIN` eintragen.
-3. `einrichten` einmal ausführen und die Erlaubnis geben.
-4. Bereitstellen als Web-App: ausführen als „Ich“, Zugriff „Jeder“.
+Freigeben: im privaten Sheet, Tab Eintraege, Spalte status auf `frei` oder `abgelehnt` stellen. Wirkt nach höchstens zehn Minuten oder sofort über das Menü Hilfe-Börse.
 
-Gelöscht wird von selbst: Unbestätigtes nach 2 Tagen, Gespräche 30 Tage nach der letzten Nachricht, Einträge nach 90 Tagen. Vor dem Start braucht es einen Abschnitt in der Datenschutzerklärung.
+Gelöscht wird von selbst: Unbestätigtes nach 2 Tagen, Gespräche 30 Tage nach der letzten Nachricht, Einträge nach 90 Tagen. Vor dem echten Start braucht es einen Abschnitt in der Datenschutzerklärung.

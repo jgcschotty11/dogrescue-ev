@@ -25,6 +25,9 @@ function boerseKontakt(t) {
   return false;
 }
 
+/* Beschriftung des Knopfs in der E-Mail, je nach Link */
+function boerseKnopf(art) { return { eintrag: 'Meinen Eintrag ansehen', bestaetigen: 'Nachricht bestätigen', gespraech: 'Nachricht lesen und antworten' }[art] || 'Öffnen'; }
+
 function boerse(h) {
   var db = h.db, FUSS = '\n\nBitte nicht auf diese E-Mail antworten. Antworten kommen beim Verein an, nicht bei der anderen Person.\n\nDog Rescue Hilfe-Börse: gegenseitige Hilfe, ohne Bezahlung.';
   var link = function (art, k) { return h.seite + '#' + art + '=' + k; };
@@ -71,9 +74,9 @@ function boerse(h) {
   function beideDa(g) { var p = posts(g); return ['a', 'b'].every(function (s) { return p.some(function (n) { return n.von === s; }); }); }
   /* Eine E-Mail je Seite, bis sie das Gespräch wieder geöffnet hat */
   function sagBescheid(f, betreff, t, immer) {
-    if (!immer && f.g[f.du + 'Mail'] === 'ja') return;
+    if (!immer && f.g[f.du + 'Mail']) return;
     mail(f.g[f.du + 'Email'], betreff, 'Hallo ' + f.g[f.du + 'Name'] + ',\n\n' + t + '\n\n' + link('gespraech', f.g[f.du + 'Link']));
-    var p = {}; p[f.du + 'Mail'] = 'ja'; db.aendern('Gespraeche', f.g.id, p);
+    var p = {}; p[f.du + 'Mail'] = 'ja'; p[f.du + 'Seit'] = h.jetzt(); db.aendern('Gespraeche', f.g.id, p);
   }
 
   var A = {
@@ -225,6 +228,17 @@ function boerse(h) {
         }
       });
     },
+    /* Eine einzige Erinnerung, wenn eine Nachricht zwei Tage ungelesen ist */
+    erinnern: function () {
+      var t = h.jetzt();
+      db.alle('Gespraeche').forEach(function (g) {
+        if (g.status === 'offen') ['a', 'b'].forEach(function (s) {
+          if (g[s + 'Mail'] !== 'ja' || t - g[s + 'Seit'] < 2 * BOERSE_TAG) return;
+          var p = {}; p[s + 'Mail'] = 'erinnert'; db.aendern('Gespraeche', g.id, p);
+          mail(g[s + 'Email'], g[(s === 'a' ? 'b' : 'a') + 'Name'] + ' wartet auf deine Antwort', 'Hallo ' + g[s + 'Name'] + ',\n\nin der Hilfe-Börse wartet seit zwei Tagen eine Nachricht auf dich. Passt es nicht? Dann kannst du dort das Gespräch beenden. Wir erinnern dich nur dieses eine Mal.\n\n' + link('gespraech', g[s + 'Link']));
+        });
+      });
+    },
     /* Einmal am Tag: löscht, was nicht mehr gebraucht wird */
     aufraeumen: function () {
       var t = h.jetzt(), n = 0;
@@ -239,4 +253,4 @@ function boerse(h) {
     }
   };
 }
-if (typeof module !== 'undefined') module.exports = { boerse: boerse, boerseKontakt: boerseKontakt };
+if (typeof module !== 'undefined') module.exports = { boerse: boerse, boerseKontakt: boerseKontakt, boerseKnopf: boerseKnopf };

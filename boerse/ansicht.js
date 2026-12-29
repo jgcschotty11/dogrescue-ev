@@ -1,8 +1,8 @@
 /* Hilfe-Börse, Ansichten: Liste, Eintrag, Antwort, Gespräch. rufen(d) spricht mit kern.js, direkt oder über Google.
    vor = Vorschlagswerte für die Formulare (nur Testseite). */
-function boerseAnsicht(el, rufen, vor) {
+function boerseAnsicht(el, rufen, vor, start) {
   vor = vor || {};
-  var nr = 0, id = 'bo' + Math.random().toString(36).slice(2, 7), jetzt = ['liste'];
+  var id = 'bo' + Math.random().toString(36).slice(2, 7), jetzt = ['liste'];
   var e = function (t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
   var feld = function (n, t, x) { var i = id + n; x = x || {}; return '<label for="' + i + '">' + t + (x.gross ? '<textarea id="' + i + '" name="' + n + '" rows="3" maxlength="' + x.gross + '" required>' + e(x.wert) + '</textarea>' : '<input id="' + i + '" name="' + n + '" type="' + (x.typ || 'text') + '" value="' + e(x.wert) + '" ' + (x.mehr || '') + ' required>') + (x.hilfe ? '<small>' + x.hilfe + '</small>' : '') + '</label>'; };
   var haken = function (t) { return [['ohneGeld', t], ['selbst', 'Ich habe verstanden: Der Verein überprüft niemanden und ist nicht verantwortlich. Ich schütze mich und meine Daten selbst.']].map(function (x) { return '<label class="hk"><input type="checkbox" name="' + x[0] + '" required><span>' + x[1] + '</span></label>'; }).join(''); };
@@ -10,11 +10,12 @@ function boerseAnsicht(el, rufen, vor) {
   var fehler = '<p class="fe" role="alert" hidden></p>', OG = 'Ja, ich helfe oder suche Hilfe ohne Bezahlung. Ich biete keine bezahlte Betreuung an.';
   var karte = function (x) { return '<span class="art ' + (x.art === 'Suche' ? 'su' : '') + '">' + (x.art === 'Suche' ? 'Sucht Hilfe' : 'Bietet Hilfe') + '</span><h3>' + e(x.hund) + '</h3><p class="wo">' + e(x.plz + ' ' + x.ort) + ', ' + e(x.zeitraum) + '</p><p>' + e(x.text) + '</p>'; };
   var fertig = function (h, t) { el.innerHTML = '<div class="gut"><h2 tabindex="-1">' + h + '</h2><p>' + t + '</p><button class="kn" data-geh="liste">Zur Börse</button></div>'; el.querySelector('h2').focus({ preventScroll: true }); };
-  var weg = function () { el.innerHTML = '<div class="gut"><h2>Nicht mehr da</h2><p>Dieser Link gilt nicht mehr.</p><button class="kn" data-geh="liste">Zur Börse</button></div>'; };
+  var weg = function (r) { el.innerHTML = '<div class="gut"><h2>' + (r && r.netz ? 'Keine Verbindung' : 'Nicht mehr da') + '</h2><p>' + (r && r.netz ? e(r.fehler) : 'Dieser Link gilt nicht mehr.') + '</p><button class="kn" data-geh="liste">Zur Börse</button></div>'; };
 
   var zeig = {
     liste: function () {
       return rufen({ tu: 'liste' }).then(function (r) {
+        if (r.netz) return weg(r);
         el.innerHTML = '<div class="regel"><h2>Hier wird geholfen, nicht verdient</h2><p>Deine Nummer und deine E-Mail-Adresse werden nicht veröffentlicht.</p></div>' + SCHUTZ + '<button class="kn" data-geh="neu">Eintrag aufgeben</button>' +
           ((r.daten || []).map(function (x) { return '<article class="ein">' + karte(x) + '<button class="kn hell" data-geh="antwort" data-k="' + e(x.id) + '">Antworten</button></article>'; }).join('') || '<p class="leer">Gerade gibt es keine Einträge.</p>');
       });
@@ -33,12 +34,12 @@ function boerseAnsicht(el, rufen, vor) {
     bestaetigen: function (k) { el.innerHTML = '<div class="gut"><h2>Nachricht abschicken?</h2><p>Mit dem Knopf bestätigst du deine E-Mail-Adresse. Dann geht deine Nachricht hinaus.</p>' + fehler + '<button class="kn p" data-tu="antwortOk" data-k="' + e(k) + '">Ja, abschicken</button></div>'; },
     eintrag: function (k) {
       return rufen({ tu: 'eintragSehen', k: k }).then(function (r) {
-        if (!r.ok) return weg(); var x = r.daten, s = x.status;
+        if (!r.ok) return weg(r); var x = r.daten, s = x.status;
         el.innerHTML = '<h2>Dein Eintrag</h2><div class="ein">' + karte(x) + '</div>' + (s === 'unbestaetigt' ? '<p>Mit dem Knopf bestätigst du deine E-Mail-Adresse. Danach liest der Verein deinen Eintrag und gibt ihn frei.</p>' : s === 'wartet' ? '<p><b>Bestätigt.</b> Der Verein liest deinen Eintrag jetzt. Du bekommst eine E-Mail, sobald er online ist.</p>' : '<p><b>Dein Eintrag ist online.</b></p>') + fehler +
           (s === 'unbestaetigt' ? '<button class="kn p" data-tu="eintragOk" data-k="' + e(k) + '">Eintrag bestätigen</button> ' : '') + '<button class="kn hell" data-tu="eintragWeg" data-k="' + e(k) + '" data-frage="Eintrag wirklich löschen?">Eintrag löschen</button>';
       });
     },
-    gespraech: function (k) { return rufen({ tu: 'lesen', k: k }).then(function (r) { return r.ok ? chat(k, r.daten) : weg(); }); }
+    gespraech: function (k) { return rufen({ tu: 'lesen', k: k }).then(function (r) { return r.ok ? chat(k, r.daten) : weg(r); }); }
   };
 
   function chat(k, d) {
@@ -55,12 +56,13 @@ function boerseAnsicht(el, rufen, vor) {
       (d.status === 'offen' ? '<form data-f="schreiben"' + K + '>' + feld('text', 'Nachricht an ' + du, { gross: 1000 }) + fehler + '<button class="kn p">Senden</button></form><p class="tip"><b>Unser Tipp:</b> Trefft euch zuerst mit den Hunden, zum Beispiel beim Freilauf in Haimar. Nimm jemanden mit.</p>' + SCHUTZ + '<div class="en"><button class="kn hell" data-tu="beenden"' + K + ' data-frage="Gespräch wirklich beenden?">Gespräch beenden</button> <button class="kn hell" data-meld>Melden</button></div><form data-f="melden"' + K + ' hidden>' + feld('grund', 'Was ist passiert?', { gross: 500, hilfe: 'Der Verein liest dann dieses Gespräch. Es wird sofort gestoppt.' }) + fehler + '<button class="kn">Dem Verein melden</button></form>' : '') + '</div>';
     var t = el.querySelector('.tx'), f = el.querySelector('[data-f=schreiben] textarea'); t.scrollTop = t.scrollHeight; if (f) f.value = entwurf;
   }
-  function geh(art, k) { jetzt = [zeig[art] ? art : 'liste', k]; el.innerHTML = ''; return Promise.resolve(zeig[jetzt[0]](k)); }
+  function geh(art, k) { jetzt = [zeig[art] ? art : 'liste', k]; el.innerHTML = '<p class="laedt" role="status">Einen Moment …</p>'; if (vor.gegangen) vor.gegangen(jetzt[0], k); return Promise.resolve(zeig[jetzt[0]](k)); }
   function meckern(w, t) { var f = w && w.querySelector('.fe'); if (f) { f.textContent = t; f.hidden = false; } }
   function tu(d, w) {
-    var n = ++nr;
+    if (el.getAttribute('aria-busy') === 'true') return;
+    el.setAttribute('aria-busy', 'true');
     return rufen(d).then(function (r) {
-      if (n !== nr) return;
+      el.removeAttribute('aria-busy');
       if (!r.ok) return meckern(w, r.fehler);
       if (d.tu === 'eintragNeu') return fertig('Fast geschafft', 'Schau in dein Postfach und bestätige deinen Eintrag.');
       if (d.tu === 'antwort') return fertig('Fast geschafft', 'Schau in dein Postfach und bestätige deine Nachricht. Erst dann geht sie hinaus.');
@@ -85,6 +87,6 @@ function boerseAnsicht(el, rufen, vor) {
     if (d.tu === 'antwort') d.eintrag = f.dataset.k; else if (f.dataset.k) d.k = f.dataset.k;
     f.querySelector('.fe').hidden = true; tu(d, f);
   });
-  geh('liste');
+  geh.apply(null, start || ['liste']);
   return { geh: geh, neu: function () { var a = document.activeElement; if (jetzt[0] === 'liste' || (jetzt[0] === 'gespraech' && !(a && el.contains(a) && /INPUT|TEXTAREA/.test(a.tagName) && a.value))) return zeig[jetzt[0]](jetzt[1]); }, wo: function () { return jetzt; } };
 }

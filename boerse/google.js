@@ -1,10 +1,10 @@
-/* Verbindet kern.js mit Google: privates Sheet, Gmail, Webadresse. Noch nicht in Betrieb.
-   Einrichten: README.md in diesem Ordner. Das Sheet darf nie freigegeben werden. */
+/* Verbindet kern.js mit Google: privates Sheet, Gmail, Webadresse. Einrichten: einrichten.html.
+   Das Sheet darf nie freigegeben werden. */
 var SEITE = 'https://jgcschotty11.github.io/dogrescue-ev/boerse/';
 var VEREIN = ''; /* Adresse, an die Hinweise für den Verein gehen */
 var SPALTEN = {
   Eintraege: ['id', 'status', 'art', 'plz', 'ort', 'zeitraum', 'hund', 'text', 'name', 'email', 'erstellt', 'gemeldet', 'link'],
-  Gespraeche: ['id', 'status', 'grund', 'thema', 'aName', 'bName', 'aEmail', 'bEmail', 'aNummer', 'bNummer', 'aNein', 'bNein', 'aMail', 'bMail', 'eintrag', 'erstellt', 'zuletzt', 'aLink', 'bLink'],
+  Gespraeche: ['id', 'status', 'grund', 'thema', 'aName', 'bName', 'aEmail', 'bEmail', 'aNummer', 'bNummer', 'aNein', 'bNein', 'aMail', 'bMail', 'aSeit', 'bSeit', 'eintrag', 'erstellt', 'zuletzt', 'aLink', 'bLink'],
   Nachrichten: ['id', 'gespraech', 'von', 'text', 'zeit']
 };
 function blatt(tab) {
@@ -18,7 +18,7 @@ var DB = {
   alle: function (tab) {
     var w = blatt(tab).getDataRange().getValues(), k = w.shift();
     return w.filter(function (z) { return z[0] !== ''; }).map(function (z) {
-      var o = {}; k.forEach(function (n, i) { o[n] = /^(erstellt|zuletzt|zeit)$/.test(n) ? Number(z[i]) : String(z[i]); }); return o;
+      var o = {}; k.forEach(function (n, i) { o[n] = /^(erstellt|zuletzt|zeit|aSeit|bSeit)$/.test(n) ? Number(z[i]) : String(z[i]); }); return o;
     });
   },
   zeile: function (tab, id) {
@@ -38,11 +38,20 @@ var DB = {
   },
   weg: function (tab, id) { var z = DB.zeile(tab, id); if (z) blatt(tab).deleteRow(z); }
 };
+/* E-Mail mit großem Knopf. Der Text bleibt für einfache Mailprogramme dabei. */
+function schoen(t) {
+  var s = function (x) { return x.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+  return '<div style="font:17px/1.55 Arial,sans-serif;color:#0d0d12;max-width:560px">' + t.split('\n\n').map(function (a) {
+    var m = a.indexOf(SEITE + '#') === 0 && /#(\w+)=/.exec(a);
+    return m ? '<p style="margin:26px 0"><a href="' + s(a) + '" style="background:#d9105f;color:#ffffff;font-weight:bold;text-decoration:none;padding:15px 26px;border-radius:30px;display:inline-block">' + boerseKnopf(m[1]) + '</a></p>'
+      : '<p>' + s(a).replace(/\n/g, '<br>') + '</p>';
+  }).join('') + '</div>';
+}
 function laden() {
   if (!VEREIN) throw new Error('Bitte oben bei VEREIN eine E-Mail-Adresse eintragen.');
   return boerse({
     db: DB, seite: SEITE, verein: VEREIN,
-    mail: function (an, b, t) { MailApp.sendEmail({ to: an, subject: b, body: t, name: 'Dog Rescue Hilfe-Börse' }); },
+    mail: function (an, b, t) { MailApp.sendEmail({ to: an, subject: b, body: t, htmlBody: schoen(t), name: 'Dog Rescue Hilfe-Börse' }); },
     id: function () { return Utilities.getUuid(); },
     jetzt: function () { return Date.now(); },
     protokoll: function (e) { console.error(e); }
@@ -58,15 +67,17 @@ function doPost(e) {
   catch (x) { console.error(x); r = { ok: false, fehler: 'Das hat gerade nicht geklappt. Bitte versuch es später noch einmal.' }; }
   return ContentService.createTextOutput(JSON.stringify(r)).setMimeType(ContentService.MimeType.JSON);
 }
-/* Von selbst: alle 10 Minuten Freigaben prüfen, einmal am Tag aufräumen */
-function pruefen() { allein(function (b) { b.pruefen(); }); }
+/* Von selbst: alle 10 Minuten Freigaben prüfen und tagsüber erinnern, einmal am Tag aufräumen */
+function pruefen() { allein(function (b) { b.pruefen(); var s = new Date().getHours(); if (s >= 9 && s < 20) b.erinnern(); }); }
+function onOpen() { SpreadsheetApp.getUi().createMenu('Hilfe-Börse').addItem('Freigaben jetzt übernehmen', 'pruefen').addToUi(); }
 function aufraeumen() { allein(function (b) { b.aufraeumen(); }); }
 function einrichten() {
+  laden();
   Object.keys(SPALTEN).forEach(blatt);
   blatt('Eintraege').getRange('B2:B').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(['unbestaetigt', 'wartet', 'frei', 'abgelehnt'], true).build());
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
   ScriptApp.newTrigger('pruefen').timeBased().everyMinutes(10).create();
   ScriptApp.newTrigger('aufraeumen').timeBased().everyDays(1).atHour(4).create();
-  laden();
+  MailApp.sendEmail({ to: VEREIN, subject: 'Die Hilfe-Börse ist eingerichtet', body: 'Das Skript läuft. Hinweise für den Verein kommen an diese Adresse.', name: 'Dog Rescue Hilfe-Börse' });
 }
 if (typeof module !== 'undefined') module.exports = { DB: DB, SPALTEN: SPALTEN };
