@@ -1651,12 +1651,12 @@
   "Tak, jako Miłośnik Psów. Na stronie darowizn wybierz opcję Miesięczna lub Roczna i ustaw zlecenie stałe w swoim banku.",
   "Да, как любитель собак. На странице пожертвований выберите «Ежемесячно» или «Ежегодно» и настройте автоматическое перечисление средств через свой банк."
  ],
- "monatlich, jährlich, Dauerauftrag, regelmäßig": [
-  "monthly, annually, standing order, regularly",
-  "aylık, yıllık, otomatik ödeme talimatı, düzenli olarak",
-  "شهريًا، سنويًا، أمر دفع دائم، بانتظام",
-  "miesięcznie, rocznie, zlecenie stałe, regularnie",
-  "ежемесячно, ежегодно, постоянное платежное поручение, регулярно"
+ "monatlich, jährlich, jeden Monat, jedes Jahr, Dauerauftrag, regelmäßig": [
+  "monthly, annually, every month, every year, standing order, regularly",
+  "aylık, yıllık, her ay, her yıl, otomatik ödeme talimatı, düzenli olarak",
+  "شهريًا، سنويًا، كل شهر، كل عام، أمر دفع دائم، بانتظام",
+  "miesięcznie, rocznie, co miesiąc, co rok, zlecenie stałe, regularnie",
+  "ежемесячно, ежегодно, ежемесячно, ежегодно, постоянное платежное поручение, регулярно"
  ],
  "Wie spende ich mit PayPal?": [
   "How do I donate with PayPal?",
