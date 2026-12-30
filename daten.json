@@ -48,7 +48,7 @@
   {
    "Feld": "Börse zeigen",
    "Wert": "ja",
-   "Erklärung": "ja = Die Hilfe-Börse ist offen und ihr Knopf steht auf der Website. nein = Der Knopf verschwindet und die Börse nimmt nichts Neues an. Laufende Gespräche gehen weiter."
+   "Erklärung": "ja = Die Nachbarschaftshilfe ist offen und ihr Knopf steht auf der Website. nein = Der Knopf verschwindet und die Seite nimmt nichts Neues an. Laufende Gespräche gehen weiter."
   },
   {
    "Feld": "Geschichten zeigen",
@@ -68,7 +68,7 @@
   {
    "Feld": "Börse Link zur Website",
    "Wert": "https://jgcschotty11.github.io/dogrescue-ev/",
-   "Erklärung": "Wohin der Knopf „Zur Website“ in der Hilfe-Börse führt. Bleibt der Verein bei der bisherigen Website: https://www.dogrescue.de/ eintragen."
+   "Erklärung": "Wohin der Knopf „Zur Website“ in der Nachbarschaftshilfe führt. Bleibt der Verein bei der bisherigen Website: https://www.dogrescue.de/ eintragen."
   },
   {
    "Feld": "Laufender Hund zeigen",
@@ -745,56 +745,56 @@
   },
   {
    "Stelle": "Börse Überschrift",
-   "Text": "Hilfe-Börse",
-   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Text": "Nachbarschaftshilfe",
+   "Seite": "Für Hundehalter: Nachbarschaftshilfe",
    "Wo": "Ganz oben, Überschrift"
   },
   {
    "Stelle": "Börse Text",
-   "Text": "Krankenhaus, Urlaub, Spätschicht oder einfach mal Hilfe beim Gassigehen: Hier helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.",
-   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Text": "Ein Netzwerk für Hundehalter, ganz ohne Bezahlung. Krankenhaus, Urlaub, Spätschicht oder einfach mal Gassigehen: Wer in der Nähe wohnt, hilft gern aus.",
+   "Seite": "Für Hundehalter: Nachbarschaftshilfe",
    "Wo": "Ganz oben, Text über der Suche"
   },
   {
    "Stelle": "Börse Regel Titel",
    "Text": "Hier wird geholfen, nicht verdient",
-   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Seite": "Für Hundehalter: Nachbarschaftshilfe",
    "Wo": "Auffälliger Kasten unter der Karte, Überschrift"
   },
   {
    "Stelle": "Börse Regel Text",
    "Text": "Hundehalter helfen sich gegenseitig, ohne Bezahlung. Angebote gegen Geld, Hundepensionen und Gassi-Services veröffentlichen wir nicht.",
-   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Seite": "Für Hundehalter: Nachbarschaftshilfe",
    "Wo": "Auffälliger Kasten unter der Karte, Text"
   },
   {
    "Stelle": "Börse Sicherheit Titel",
    "Text": "Nutzung auf eigene Gefahr",
-   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Seite": "Für Hundehalter: Nachbarschaftshilfe",
    "Wo": "Kasten Sicherheit, Überschrift"
   },
   {
    "Stelle": "Börse Sicherheit Text",
-   "Text": "Du nutzt die Hilfe-Börse auf eigene Gefahr. Der Verein stellt nur die Seite bereit. Wir überprüfen niemanden und übernehmen keine Verantwortung für das, was ihr vereinbart. Triff Vorsichtsmaßnahmen und nutze deinen gesunden Menschenverstand:",
-   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Text": "Du nutzt die Nachbarschaftshilfe auf eigene Gefahr. Der Verein stellt nur die Seite bereit. Wir überprüfen niemanden und übernehmen keine Verantwortung für das, was ihr vereinbart. Triff Vorsichtsmaßnahmen und nutze deinen gesunden Menschenverstand:",
+   "Seite": "Für Hundehalter: Nachbarschaftshilfe",
    "Wo": "Kasten Sicherheit, Text"
   },
   {
    "Stelle": "Börse Sicherheit Punkte",
    "Text": "Gib Adresse und Telefonnummer erst weiter, wenn du der Person vertraust; Schreib nie öffentlich, wann dein Zuhause leer steht; Trefft euch zuerst draußen an einem belebten Ort und nimm jemanden mit; Klärt vorher, wer bei Krankheit oder Schaden zahlt; Fühlt sich etwas falsch an, brich den Kontakt ab und sag uns Bescheid",
-   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Seite": "Für Hundehalter: Nachbarschaftshilfe",
    "Wo": "Kasten Sicherheit, Punkte. Mit Strichpunkt trennen"
   },
   {
    "Stelle": "Börse Hinweis",
    "Text": "Heute hilfst du mir, morgen helfe ich dir. Unsere Tierschutzhunde werden hier nicht vermittelt.",
-   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Seite": "Für Hundehalter: Nachbarschaftshilfe",
    "Wo": "Unter den Kästen, nach „Wofür ist das?“"
   },
   {
    "Stelle": "Börse Fußnote",
    "Text": "Der Verein liest jeden Eintrag, bevor er hier erscheint. Deine E-Mail-Adresse und deine Nummer stehen nie auf dieser Seite.",
-   "Seite": "Für Hundehalter: Hilfe-Börse",
+   "Seite": "Für Hundehalter: Nachbarschaftshilfe",
    "Wo": "Ganz unten, kleine Schrift unter den Einträgen"
   },
   {
@@ -5138,9 +5138,9 @@
   },
   {
    "Frage": "Wer passt auf meinen Hund auf?",
-   "Antwort": "In der Hilfe-Börse helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.",
+   "Antwort": "In der Nachbarschaftshilfe helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.",
    "Stichwörter": "Urlaub, Krankenhaus, Gassi, Betreuung, Hundesitter, Börse",
-   "Knopf führt zu": "Hilfe-Börse",
+   "Knopf führt zu": "Nachbarschaftshilfe",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "ja",
    "Sichtbar": "ja"
@@ -5713,37 +5713,37 @@
    "Sichtbar": "ja"
   },
   {
-   "Frage": "Was ist die Hilfe-Börse?",
-   "Antwort": "Eine eigene Seite, auf der sich Hundehalter gegenseitig helfen: im Urlaub, bei Krankheit oder beim Gassigehen. Ohne Bezahlung. Heute hilfst du jemandem, morgen hilft dir jemand.",
-   "Stichwörter": "Hilfe-Börse, Börse, wie funktioniert die Börse",
-   "Knopf führt zu": "Hilfe-Börse",
+   "Frage": "Was ist die Nachbarschaftshilfe?",
+   "Antwort": "Ein Netzwerk, in dem sich Hundehalter gegenseitig helfen: im Urlaub, bei Krankheit oder beim Gassigehen. Ohne Bezahlung. Heute hilfst du jemandem, morgen hilft dir jemand.",
+   "Stichwörter": "Nachbarschaftshilfe, Netzwerk, Hilfe-Börse, Börse, wie funktioniert die Nachbarschaftshilfe",
+   "Knopf führt zu": "Nachbarschaftshilfe",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"
   },
   {
-   "Frage": "Ist die Hilfe-Börse sicher?",
+   "Frage": "Ist die Nachbarschaftshilfe sicher?",
    "Antwort": "Du nutzt sie auf eigene Gefahr. Der Verein überprüft niemanden. Trefft euch zuerst draußen an einem belebten Ort, nimm jemanden mit und klärt vorher, wer bei Krankheit oder Schaden zahlt.",
    "Stichwörter": "Börse Vertrauen, Börse Haftung, Risiko, Börse sicher",
-   "Knopf führt zu": "Hilfe-Börse",
+   "Knopf führt zu": "Nachbarschaftshilfe",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"
   },
   {
-   "Frage": "Sieht jemand meine Telefonnummer in der Hilfe-Börse?",
+   "Frage": "Sieht jemand meine Telefonnummer in der Nachbarschaftshilfe?",
    "Antwort": "Nein, sie steht nie auf der Seite. Ihr schreibt euch zuerst dort. Nummern seht ihr erst, wenn ihr beide zustimmt.",
    "Stichwörter": "Börse Nummer, Börse Datenschutz, Börse E-Mail",
-   "Knopf führt zu": "Hilfe-Börse",
+   "Knopf führt zu": "Nachbarschaftshilfe",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"
   },
   {
-   "Frage": "Kann ich in der Hilfe-Börse Geld verlangen?",
+   "Frage": "Kann ich in der Nachbarschaftshilfe Geld verlangen?",
    "Antwort": "Nein. Dort helfen sich Hundehalter ohne Bezahlung. Angebote gegen Geld veröffentlichen wir nicht.",
    "Stichwörter": "Börse bezahlt, Hundesitter Job, Geld verdienen, Hundepension",
-   "Knopf führt zu": "Hilfe-Börse",
+   "Knopf führt zu": "Nachbarschaftshilfe",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"

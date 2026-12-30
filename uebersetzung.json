@@ -153,12 +153,12 @@
   "Potwierdzenie darowizny dostępne na życzenie.",
   "Квитанция о пожертвовании предоставляется по запросу."
  ],
- "Krankenhaus, Urlaub, Spätschicht oder einfach mal Hilfe beim Gassigehen: Hier helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.": [
-  "Hospital, vacation, late shift or simply help with dog walking: Here, local dog owners help each other without payment.",
-  "Hastane, tatil, gece vardiyası veya sadece köpek gezdirme konusunda yardım: Burada, yerel köpek sahipleri birbirlerine karşılıksız olarak yardımcı oluyorlar.",
-  "سواءً كان ذلك بسبب المستشفى، أو الإجازة، أو العمل في نوبة متأخرة، أو ببساطة المساعدة في تمشية الكلاب: هنا، يساعد أصحاب الكلاب المحليون بعضهم بعضاً دون مقابل.",
-  "Szpital, wakacje, nocna zmiana lub po prostu pomoc w wyprowadzaniu psa: tutaj lokalni właściciele psów pomagają sobie nawzajem bez wynagrodzenia.",
-  "Больница, отпуск, ночная смена или просто помощь с выгулом собаки: здесь местные владельцы собак помогают друг другу бесплатно."
+ "Ein Netzwerk für Hundehalter, ganz ohne Bezahlung. Krankenhaus, Urlaub, Spätschicht oder einfach mal Gassigehen: Wer in der Nähe wohnt, hilft gern aus.": [
+  "A network for dog owners, completely free of charge. Whether it's hospital, vacation, late shift, or simply walking the dog: anyone who lives nearby is happy to help out.",
+  "Köpek sahipleri için tamamen ücretsiz bir ağ. Hastane, tatil, gece vardiyası veya sadece köpeği gezdirmek gibi durumlarda, yakınlarda yaşayan herkes yardımcı olmaktan mutluluk duyar.",
+  "شبكة لأصحاب الكلاب، مجانية تمامًا. سواءً كان الأمر يتعلق بالمستشفى، أو الإجازة، أو العمل في نوبة ليلية، أو مجرد تمشية الكلب: يسعد أي شخص يسكن في الجوار بتقديم المساعدة.",
+  "Sieć dla właścicieli psów, całkowicie bezpłatna. Niezależnie od tego, czy to szpital, wakacje, nocna zmiana, czy po prostu spacer z psem: każdy, kto mieszka w pobliżu, chętnie pomoże.",
+  "Совершенно бесплатная сеть для владельцев собак. Будь то поездка в больницу, отпуск, ночная смена или просто прогулка с собакой: любой, кто живет поблизости, с радостью поможет."
  ],
  "Hier wird geholfen, nicht verdient": [
   "Here, help is given, not money is earned.",
@@ -181,12 +181,12 @@
   "Używaj na własne ryzyko",
   "Используйте на свой страх и риск."
  ],
- "Du nutzt die Hilfe-Börse auf eigene Gefahr. Der Verein stellt nur die Seite bereit. Wir überprüfen niemanden und übernehmen keine Verantwortung für das, was ihr vereinbart. Triff Vorsichtsmaßnahmen und nutze deinen gesunden Menschenverstand:": [
-  "You use this help platform at your own risk. The organization only provides the website. We do not vet anyone and assume no responsibility for any agreements you make. Take precautions and use your common sense.",
-  "Bu yardım platformunu kendi sorumluluğunuzda kullanıyorsunuz. Kuruluş yalnızca web sitesini sağlamaktadır. Hiç kimseyi denetlemiyoruz ve yaptığınız herhangi bir anlaşmadan sorumlu değiliz. Önlemlerinizi alın ve sağduyunuzu kullanın.",
-  "استخدامك لمنصة المساعدة هذه على مسؤوليتك الشخصية. المنظمة لا توفر سوى الموقع الإلكتروني. نحن لا نتحقق من هوية أي شخص ولا نتحمل أي مسؤولية عن أي اتفاقيات تُبرمها. لذا، توخَّ الحذر واستخدم عقلك.",
-  "Korzystasz z tej platformy pomocy na własne ryzyko. Organizacja udostępnia jedynie stronę internetową. Nie weryfikujemy nikogo i nie ponosimy odpowiedzialności za żadne zawierane przez Ciebie umowy. Zachowaj ostrożność i kieruj się zdrowym rozsądkiem.",
-  "Вы используете эту платформу помощи на свой страх и риск. Организация предоставляет только веб-сайт. Мы никого не проверяем и не несем ответственности за любые заключенные вами соглашения. Принимайте меры предосторожности и руководствуйтесь здравым смыслом."
+ "Du nutzt die Nachbarschaftshilfe auf eigene Gefahr. Der Verein stellt nur die Seite bereit. Wir überprüfen niemanden und übernehmen keine Verantwortung für das, was ihr vereinbart. Triff Vorsichtsmaßnahmen und nutze deinen gesunden Menschenverstand:": [
+  "You use this neighborhood help service at your own risk. The organization only provides the platform. We don't vet anyone and take no responsibility for what you agree to. Take precautions and use common sense.",
+  "Bu mahalle yardım hizmetini kendi sorumluluğunuzda kullanıyorsunuz. Kuruluş sadece platformu sağlıyor. Kimseyi denetlemiyoruz ve kabul ettiğiniz şeylerden sorumlu değiliz. Önlemlerinizi alın ve sağduyunuzu kullanın.",
+  "استخدامك لخدمة المساعدة هذه في الحيّ يتم على مسؤوليتك الشخصية. المنظمة لا توفر سوى المنصة. نحن لا نتحقق من هوية أي شخص ولا نتحمل أي مسؤولية عما توافق عليه. لذا، توخَّ الحذر واستخدم المنطق السليم.",
+  "Korzystasz z tej usługi pomocy sąsiedzkiej na własne ryzyko. Organizacja udostępnia jedynie platformę. Nie weryfikujemy nikogo i nie ponosimy odpowiedzialności za to, na co wyrażasz zgodę. Zachowaj ostrożność i kieruj się zdrowym rozsądkiem.",
+  "Вы пользуетесь этой службой взаимопомощи на свой страх и риск. Организация предоставляет только платформу. Мы никого не проверяем и не несем ответственности за то, на что вы соглашаетесь. Принимайте меры предосторожности и руководствуйтесь здравым смыслом."
  ],
  "Gib Adresse und Telefonnummer erst weiter, wenn du der Person vertraust; Schreib nie öffentlich, wann dein Zuhause leer steht; Trefft euch zuerst draußen an einem belebten Ort und nimm jemanden mit; Klärt vorher, wer bei Krankheit oder Schaden zahlt; Fühlt sich etwas falsch an, brich den Kontakt ab und sag uns Bescheid": [
   "Only give out your address and phone number if you trust the person; never post publicly when your home will be empty; meet outside in a busy place first and bring someone with you; clarify beforehand who will pay in case of illness or damage; if something feels wrong, break off contact and let us know.",
@@ -643,12 +643,12 @@
   "Kto zaopiekuje się moim psem?",
   "Кто позаботится о моей собаке?"
  ],
- "In der Hilfe-Börse helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.": [
-  "In the help exchange, local dog owners help each other without payment.",
-  "Yardımlaşma platformunda, yerel köpek sahipleri birbirlerine karşılıksız olarak yardımcı oluyorlar.",
-  "في عملية تبادل المساعدة، يساعد أصحاب الكلاب المحليون بعضهم بعضاً دون مقابل.",
-  "W ramach wymiany pomocy lokalni właściciele psów pomagają sobie nawzajem bez wynagrodzenia.",
-  "В рамках программы обмена помощью местные владельцы собак помогают друг другу бесплатно."
+ "In der Nachbarschaftshilfe helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.": [
+  "In neighborhood assistance programs, dog owners from the local area help each other without payment.",
+  "Mahalle yardımlaşma programlarında, yerel bölgedeki köpek sahipleri birbirlerine karşılıksız olarak yardımcı olurlar.",
+  "في برامج المساعدة المجتمعية، يساعد أصحاب الكلاب من المنطقة المحلية بعضهم بعضاً دون مقابل.",
+  "W programach pomocy sąsiedzkiej właściciele psów z okolicy pomagają sobie nawzajem bez wynagrodzenia.",
+  "В рамках программ помощи соседям владельцы собак из окрестностей помогают друг другу бесплатно."
  ],
  "Urlaub, Krankenhaus, Gassi, Betreuung, Hundesitter, Börse": [
   "Vacation, hospital, dog walking, care, dog sitter, stock exchange",
@@ -1973,33 +1973,33 @@
   "Deszcz, śnieg, pogoda, odwołane, wakacje",
   "Дождь, снег, непогода, отменено, праздник"
  ],
- "Was ist die Hilfe-Börse?": [
-  "What is the help exchange?",
-  "Yardım alışverişi nedir?",
-  "ما هو تبادل المساعدة؟",
-  "Czym jest wymiana pomocy?",
-  "Что такое обмен помощью?"
+ "Was ist die Nachbarschaftshilfe?": [
+  "What is neighborhood help?",
+  "Mahalle yardımı nedir?",
+  "ما هي المساعدة المقدمة من الجيران؟",
+  "Czym jest pomoc sąsiedzka?",
+  "Что такое помощь соседям?"
  ],
- "Eine eigene Seite, auf der sich Hundehalter gegenseitig helfen: im Urlaub, bei Krankheit oder beim Gassigehen. Ohne Bezahlung. Heute hilfst du jemandem, morgen hilft dir jemand.": [
-  "A dedicated website where dog owners help each other: on vacation, during illness, or when walking their dogs. No payment required. Today you help someone, tomorrow someone will help you.",
-  "Köpek sahiplerinin birbirlerine yardım ettiği özel bir web sitesi: tatilde, hastalık sırasında veya köpeklerini gezdirirken. Herhangi bir ücret gerekmiyor. Bugün birine yardım ediyorsunuz, yarın birileri size yardım edecek.",
-  "موقع إلكتروني مخصص لمساعدة أصحاب الكلاب بعضهم بعضًا: في الإجازات، أو أثناء المرض، أو حتى عند اصطحاب كلابهم في نزهة. الخدمة مجانية. اليوم تساعد شخصًا، وغدًا سيساعدك شخص آخر.",
-  "Dedykowana strona internetowa, na której właściciele psów pomagają sobie nawzajem: na wakacjach, podczas choroby czy na spacerach. Bez opłat. Dziś pomagasz komuś, jutro ktoś pomoże Tobie.",
-  "Специальный сайт, где владельцы собак помогают друг другу: в отпуске, во время болезни или во время прогулок с питомцами. Плата не требуется. Сегодня вы помогаете кому-то, завтра кто-то поможет вам."
+ "Ein Netzwerk, in dem sich Hundehalter gegenseitig helfen: im Urlaub, bei Krankheit oder beim Gassigehen. Ohne Bezahlung. Heute hilfst du jemandem, morgen hilft dir jemand.": [
+  "A network where dog owners help each other: on vacation, during illness, or when walking their dogs. No payment required. Today you help someone, tomorrow someone will help you.",
+  "Köpek sahiplerinin birbirlerine yardım ettiği bir ağ: tatilde, hastalık sırasında veya köpeklerini gezdirirken. Herhangi bir ücret gerekmiyor. Bugün birine yardım ediyorsunuz, yarın birileri size yardım edecek.",
+  "شبكةٌ يتبادل فيها أصحاب الكلاب المساعدة فيما بينهم: في الإجازات، وأثناء المرض، أو حتى عند اصطحاب كلابهم في نزهة. لا يتطلب الأمر أي مقابل. اليوم تساعد شخصًا ما، وغدًا سيساعدك شخصٌ ما.",
+  "Sieć, w której właściciele psów pomagają sobie nawzajem: na wakacjach, podczas choroby czy na spacerach. Bez opłat. Dziś pomagasz komuś, jutro ktoś pomoże Tobie.",
+  "Сеть, где владельцы собак помогают друг другу: в отпуске, во время болезни или во время прогулки со своими питомцами. Оплата не требуется. Сегодня вы помогаете кому-то, завтра кто-то поможет вам."
  ],
- "Hilfe-Börse, Börse, wie funktioniert die Börse": [
-  "Help - Exchange, Exchange, how does the stock exchange work",
-  "Yardım - Borsa, Borsa, borsa nasıl çalışır?",
-  "مساعدة - كيف يعمل سوق الأوراق المالية؟",
-  "Pomoc - Giełda, Giełda, jak działa giełda papierów wartościowych",
-  "Помощь - Биржа, Биржа, как работает фондовая биржа"
+ "Nachbarschaftshilfe, Netzwerk, Hilfe-Börse, Börse, wie funktioniert die Nachbarschaftshilfe": [
+  "Neighborhood help, network, help exchange, exchange, how does neighborhood help work",
+  "Mahalle yardımı, ağ oluşturma, yardım alışverişi, değişim, mahalle yardımı nasıl işler?",
+  "المساعدة المجتمعية، والشبكة، وتبادل المساعدة، والتبادل، كيف تعمل المساعدة المجتمعية؟",
+  "Pomoc sąsiedzka, sieć, wymiana pomocy, wymiana, jak działa pomoc sąsiedzka",
+  "Помощь соседям, сеть, обмен помощью, обмен, как работает помощь соседям"
  ],
- "Ist die Hilfe-Börse sicher?": [
-  "Is the help exchange safe?",
-  "Yardım alışverişi güvenli mi?",
-  "هل تبادل المساعدة آمن؟",
-  "Czy wymiana pomocy jest bezpieczna?",
-  "Безопасна ли система обмена помощью?"
+ "Ist die Nachbarschaftshilfe sicher?": [
+  "Is neighborly assistance safe?",
+  "Komşuluk ilişkileri güvenli midir?",
+  "هل المساعدة المتبادلة بين الجيران آمنة؟",
+  "Czy pomoc sąsiedzka jest bezpieczna?",
+  "Безопасна ли помощь соседей?"
  ],
  "Du nutzt sie auf eigene Gefahr. Der Verein überprüft niemanden. Trefft euch zuerst draußen an einem belebten Ort, nimm jemanden mit und klärt vorher, wer bei Krankheit oder Schaden zahlt.": [
   "You use them at your own risk. The club doesn't check anyone. Meet outside in a busy place first, bring someone with you, and clarify beforehand who pays in case of illness or damage.",
@@ -2015,12 +2015,12 @@
   "Zaufanie do rynku akcji, odpowiedzialność na rynku akcji, ryzyko, bezpieczeństwo na rynku akcji",
   "Доверие фондового рынка, ответственность фондового рынка, риск, ценные бумаги фондового рынка"
  ],
- "Sieht jemand meine Telefonnummer in der Hilfe-Börse?": [
-  "Does anyone see my phone number in the help section?",
-  "Yardım bölümünde telefon numaramı gören var mı?",
-  "هل يرى أحد رقم هاتفي في قسم المساعدة؟",
-  "Czy ktoś widzi mój numer telefonu w sekcji pomocy?",
-  "Кто-нибудь видит мой номер телефона в разделе помощи?"
+ "Sieht jemand meine Telefonnummer in der Nachbarschaftshilfe?": [
+  "Will anyone see my phone number in the neighborhood help section?",
+  "Mahalle yardım bölümünde telefon numaramı görebilecek biri olacak mı?",
+  "هل سيرى أحد رقم هاتفي في قسم المساعدة في الحي؟",
+  "Czy ktoś zobaczy mój numer telefonu w dziale pomocy sąsiedzkiej?",
+  "Увидит ли кто-нибудь мой номер телефона в разделе помощи соседям?"
  ],
  "Nein, sie steht nie auf der Seite. Ihr schreibt euch zuerst dort. Nummern seht ihr erst, wenn ihr beide zustimmt.": [
   "No, it's never on the site. You message each other there first. You only see each other's numbers once you both agree.",
@@ -2036,12 +2036,12 @@
   "Numer giełdy papierów wartościowych, polityka prywatności giełdy papierów wartościowych, adres e-mail giełdy papierów wartościowych",
   "Номер биржи, политика конфиденциальности биржи, электронная почта биржи"
  ],
- "Kann ich in der Hilfe-Börse Geld verlangen?": [
-  "Can I request money from the help exchange?",
-  "Yardım kuruluşundan para talep edebilir miyim?",
-  "هل يمكنني طلب المال من منصة تبادل المساعدات؟",
-  "Czy mogę prosić o pieniądze z giełdy pomocy?",
-  "Могу ли я запросить деньги через систему обмена помощью?"
+ "Kann ich in der Nachbarschaftshilfe Geld verlangen?": [
+  "Can I charge money for helping my neighbors?",
+  "Komşularıma yardım ettiğim için para talep edebilir miyim?",
+  "هل يجوز لي أن أتقاضى مالاً مقابل مساعدة جيراني؟",
+  "Czy mogę pobierać opłaty za pomoc sąsiadom?",
+  "Могу ли я брать деньги за помощь своим соседям?"
  ],
  "Nein. Dort helfen sich Hundehalter ohne Bezahlung. Angebote gegen Geld veröffentlichen wir nicht.": [
   "No. Dog owners help each other there without payment. We do not publish offers for money.",
