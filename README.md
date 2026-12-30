@@ -43,3 +43,7 @@ Alle Texte stehen im Google Sheet, Tab „Texte“: Seite, genaue Stelle, Text. 
 `helfer.js` beantwortet Fragen ohne KI, ohne fremden Dienst und ohne Kosten. Alles läuft im Gerät des Besuchers. Die Antworten stehen
 im Google Sheet, Tab „Helfer“. Dazu nutzt er die Tabs Fragen, Hunde, Freilauf, Termine und Wunschliste. Ein und aus:
 Einstellungen, „Helfer zeigen“.
+
+## Pfotenfreund
+
+Regelmäßig spenden (monatlich oder jährlich) ohne Mitgliedschaft. Solange im Tab Einstellungen "Mitgliedschaft zeigen" auf nein steht, zeigt die Seite Helfen die Kachel Pfotenfreund, und Woofi antwortet auf Fragen zur Mitgliedschaft mit dem Pfotenfreund. Name und Texte: Tab Texte (Hilfe 7, Spenden Pfotenfreund) und Tab Helfer.

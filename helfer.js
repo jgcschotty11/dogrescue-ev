@@ -84,8 +84,8 @@ window.helfer = H => {
     /* Tippfehler: unbekanntes Wort durch das ähnlichste bekannte ergänzen */
     for (const x of [...w]) if (x.length > 5 && !treffer(x).length && !alle.some(y => gleich(x, y))) { const n = alle.filter(y => y.length > 5 && y[0] === x[0]).map(y => [abstand(x, y), y]).sort((a, b) => a[0] - b[0])[0]; if (n && n[0] <= (x.length > 7 ? 2 : 1)) { t += ' ' + n[1]; w.push(n[1]); } }
     const b = treffer(t);
-    /* Mitgliedschaft ist im Sheet ausgeschaltet: lieber an den Verein verweisen als etwas Falsches zeigen */
-    if (b.includes('mitglied') && !ziel('Mitglied werden')) return [];
+    /* Mitgliedschaft ist im Sheet ausgeschaltet: dann nur Antworten, die das Wort als Stichwort haben (Pfotenfreund) */
+    if (b.includes('mitglied') && !ziel('Mitglied werden')) return Z.filter(z => z.b.includes('mitglied')).map(z => ({ ...z, p: 9 }));
     return Z.map(z => {
       let p = 0;
       for (const k of b) if (z.b.includes(k)) p += B[k][0] * (z.bf.includes(k) ? 1 : .85);
