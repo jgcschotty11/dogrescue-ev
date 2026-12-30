@@ -1,16 +1,16 @@
-/* Hilfe-Börse als eigene Website. Sie braucht nur diesen Ordner und das Google-Skript (adresse.js).
+/* Nachbarschaftshilfe als eigene Website. Sie braucht nur diesen Ordner und das Google-Skript (adresse.js).
    Texte, Design und der Schalter „Börse zeigen“ kommen aus dem Website-Sheet, wenn BOERSE_DATEN erreichbar ist. */
 (function () {
   const $ = i => document.getElementById(i), M = $('inhalt'), e = t => String(t ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt() + ';');
   const STD = {
-    'Börse Überschrift': 'Hilfe-Börse', 'Börse Text': 'Krankenhaus, Urlaub, Spätschicht oder einfach mal Hilfe beim Gassigehen: Hier helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.',
+    'Börse Überschrift': 'Nachbarschaftshilfe', 'Börse Text': 'Ein Netzwerk für Hundehalter, ganz ohne Bezahlung. Krankenhaus, Urlaub, Spätschicht oder einfach mal Gassigehen: Wer in der Nähe wohnt, hilft gern aus.',
     'Börse Regel Titel': 'Hier wird geholfen, nicht verdient', 'Börse Regel Text': 'Hundehalter helfen sich gegenseitig, ohne Bezahlung. Angebote gegen Geld, Hundepensionen und Gassi-Services veröffentlichen wir nicht.',
-    'Börse Sicherheit Titel': 'Nutzung auf eigene Gefahr', 'Börse Sicherheit Text': 'Du nutzt die Hilfe-Börse auf eigene Gefahr. Der Verein stellt nur die Seite bereit. Wir überprüfen niemanden und übernehmen keine Verantwortung für das, was ihr vereinbart. Triff Vorsichtsmaßnahmen und nutze deinen gesunden Menschenverstand:',
+    'Börse Sicherheit Titel': 'Nutzung auf eigene Gefahr', 'Börse Sicherheit Text': 'Du nutzt die Nachbarschaftshilfe auf eigene Gefahr. Der Verein stellt nur die Seite bereit. Wir überprüfen niemanden und übernehmen keine Verantwortung für das, was ihr vereinbart. Triff Vorsichtsmaßnahmen und nutze deinen gesunden Menschenverstand:',
     'Börse Sicherheit Punkte': 'Gib Adresse und Telefonnummer erst weiter, wenn du der Person vertraust; Schreib nie öffentlich, wann dein Zuhause leer steht; Trefft euch zuerst draußen an einem belebten Ort und nimm jemanden mit; Klärt vorher, wer bei Krankheit oder Schaden zahlt; Fühlt sich etwas falsch an, brich den Kontakt ab und sag uns Bescheid',
     'Börse Hinweis': 'Heute hilfst du mir, morgen helfe ich dir. Unsere Tierschutzhunde werden hier nicht vermittelt.', 'Börse Fußnote': 'Der Verein liest jeden Eintrag, bevor er hier erscheint. Deine E-Mail-Adresse und deine Nummer stehen nie auf dieser Seite.',
     'Impressum Name': 'Tierschutzverein Dog Rescue e.V.', 'Impressum Adresse': 'Gretenberger Str. 65, 31319 Sehnde'
   };
-  let D = {}, Z = [], L = null, art = 'Alle', wort = '', geo = { q: '', km: 10, c: null }, vor = [], V = null, vw = null, raf = 0;
+  let D = {}, ortDa = false, Z = [], L = null, art = 'Alle', wort = '', geo = { q: '', km: 10, c: null }, vor = [], V = null, vw = null, raf = 0;
   const S = k => String((D.Einstellungen || []).find(r => r.Feld === k)?.Wert || '').trim(), T = k => e(String((D.Texte || []).find(r => r.Stelle === k)?.Text || STD[k] || '').trim());
   const an = () => S('Börse zeigen').toLowerCase() !== 'nein', web = () => /^https:\/\//.test(S('Börse Link zur Website')) ? S('Börse Link zur Website') : BOERSE_WEBSITE;
   const rufen = d => fetch(BOERSE_ADRESSE, { method: 'POST', body: JSON.stringify(d) }).then(r => r.json()).catch(() => ({ ok: false, netz: true, fehler: 'Das hat nicht geklappt. Bitte prüf deine Internetverbindung und versuch es noch einmal.' }));
@@ -27,10 +27,10 @@
     return o;
   }
   const gefiltert = () => (L || []).filter(x => (art === 'Alle' || x.art === art) && (!wort || [x.plz, x.ort, x.hund, x.text, x.zeitraum].join(' ').toLowerCase().includes(wort.toLowerCase())));
-  const karte = x => { const k = km(x); return `<article class="ein"><p><span class="art ${x.art === 'Suche' ? 'su' : ''}">${x.art === 'Suche' ? 'Sucht Hilfe' : 'Bietet Hilfe'}</span></p><h3>${e(x.hund)}</h3><p class="wo">${e(x.plz)} ${e(x.ort)}, ${e(x.zeitraum)}${geo.c && k < 1e9 ? ', ' + (k < 1.5 ? 'in deiner Nähe' : 'ca. ' + Math.round(k) + ' km entfernt') : ''}</p><p>${e(x.text)}</p><a class="b o" href="#antwort=${e(x.id)}" aria-label="Antworten auf ${e(x.hund)}, ${e(x.ort)}">Antworten</a></article>`; };
+  const karte = x => { const k = km(x); return `<article class="ein"><p><span class="art ${x.art === 'Suche' ? 'su' : ''}">${x.art === 'Suche' ? 'Sucht Hilfe' : 'Bietet Hilfe'}</span></p><h3 data-nt translate="no" dir="auto">${e(x.hund)}</h3><p class="wo"><span data-nt translate="no" dir="auto">${e(x.plz)} ${e(x.ort)}, ${e(x.zeitraum)}</span>${geo.c && k < 1e9 ? ', ' + (k < 1.5 ? 'in deiner Nähe' : 'ca. ' + Math.round(k) + ' km entfernt') : ''}</p><p data-nt translate="no" dir="auto">${e(x.text)}</p><a class="b o" href="#antwort=${e(x.id)}" aria-label="Antworten auf ${e(x.hund)}, ${e(x.ort)}">Antworten</a></article>`; };
   function liste() {
     const r = $('liste'); if (!r) return; const s = $('summe');
-    if (L === null) { r.innerHTML = '<p role="status">Einen Moment …</p>'; s.textContent = ''; return; }
+    if (L === null || !Z.length && !ortDa) { r.innerHTML = '<p role="status">Einen Moment …</p>'; s.textContent = ''; return; }
     if (L === false) { r.innerHTML = '<p role="status">Die Einträge konnten gerade nicht geladen werden.</p><button class="b" data-neuladen>Noch einmal versuchen</button>'; s.textContent = ''; return; }
     const l = gefiltert().sort((a, b) => km(a) - km(b)), nah = l.filter(x => km(x) <= geo.km), fern = l.filter(x => km(x) > geo.km), n = nah.length;
     s.innerHTML = (n ? `<b>${n} ${n === 1 ? 'Eintrag' : 'Einträge'}</b>` : 'Kein Eintrag') + ` im Umkreis von ${geo.km} km um ${e(mitte().n)}.`;
@@ -70,7 +70,7 @@
     const h = location.hash.slice(1), m = /^(neu|antwort|eintrag|bestaetigen|gespraech)(?:=([\w-]+))?$/.exec(h); V = null; cancelAnimationFrame(raf);
     if (h === 'impressum') M.innerHTML = impressum();
     /* Ausgeschaltet: nichts Neues mehr, laufende Gespräche gehen weiter */
-    else if (!an() && !(m && /^(eintrag|bestaetigen|gespraech)$/.test(m[1]))) M.innerHTML = kopf(T('Börse Überschrift')) + `<section class="w"><h2>Die Hilfe-Börse macht gerade Pause</h2><p class="gross">Im Moment nehmen wir keine Einträge an. Laufende Gespräche erreichst du weiter über den Link in deiner E-Mail.</p><p><a class="b" href="${e(web())}">Zur Website</a></p></section>`;
+    else if (!an() && !(m && /^(eintrag|bestaetigen|gespraech)$/.test(m[1]))) M.innerHTML = kopf(T('Börse Überschrift')) + `<section class="w"><h2>Die Nachbarschaftshilfe macht gerade Pause</h2><p class="gross">Im Moment nehmen wir keine Einträge an. Laufende Gespräche erreichst du weiter über den Link in deiner E-Mail.</p><p><a class="b" href="${e(web())}">Zur Website</a></p></section>`;
     else if (m) {
       M.innerHTML = kopf(T('Börse Überschrift')) + '<section class="w"><div id="bo"></div></section>'; let da = false;
       V = boerseAnsicht($('bo'), rufen, { liste: () => { location.hash = ''; }, gegangen: (a, k) => { const n = '#' + a + (k ? '=' + k : ''); if (da && location.hash !== n) { history.pushState(null, '', n); scrollTo(0, 0); } } }, [m[1], m[2]]); da = true;
@@ -94,12 +94,17 @@
   let br = innerWidth; addEventListener('resize', () => { if (innerWidth !== br) { br = innerWidth; zeichne(); } });
   /* Neue Nachrichten holen, solange ein Gespräch offen vor einem liegt */
   setInterval(() => { const b = $('bo'), a = document.activeElement; if (b && V && !document.hidden && V.wo()[0] === 'gespraech' && b.getAttribute('aria-busy') !== 'true' && !(b.contains(a) && /INPUT|TEXTAREA/.test(a.tagName)) && !b.querySelector('form:not([hidden])[data-f=melden]')) V.neu(); }, 30000);
-  const frisch = Math.floor(Date.now() / 3e5);
-  Promise.all([fetch(BOERSE_DATEN + '?' + frisch, { cache: 'no-cache' }).then(r => r.json()).catch(() => ({})), fetch('orte.csv').then(r => r.text()).catch(() => '')]).then(([d, t]) => {
-    D = d; Z = t.trim().split('\n').slice(1).map(l => { const p = l.split(','); return [p[0], +p[1], +p[2], p[3].split('|')]; });
+  /* Bleibt eine Anfrage stecken, startet nach 5 und 12 Sekunden eine neue */
+  const hol = (u, art) => new Promise((ok, no) => { let n = 0, weg = 0; const los = () => { const k = n++; fetch(u + (k ? (u.includes('?') ? '&' : '?') + 'n=' + k : ''), { cache: u.includes('?') ? 'no-cache' : 'default' }).then(r => { if (!r.ok) throw Error(r.status); return r[art](); }).then(ok, x => { if (++weg > 2 || x.message === '404') no(x); }); }; los(); setTimeout(los, 5e3); setTimeout(los, 12e3); setTimeout(no, 3e4); });
+  const frisch = '?' + Math.floor(Date.now() / 3e5);
+  /* Sprache: dieselbe Wahl wie auf der Website (dogsprache). Neu zeichnen, wenn sie gewechselt wird. */
+  const fuss = () => { $('fuss').innerHTML = `<p><b>${T('Impressum Name')}</b><br>${T('Impressum Adresse')}</p><p><a href="${e(web())}">Zur Website</a><a href="#impressum">Impressum</a><a href="https://www.dogrescue.de/datenschutzverordnung">Datenschutz</a><a href="mailto:${e(S('E-Mail') || 'info@dogrescue.de')}">E-Mail schreiben</a></p>`; };
+  const spr = boerseSprache(l => hol('sprache/' + l + '.json' + frisch, 'json'));
+  hol('orte.csv', 'text').catch(() => '').then(t => { Z = t.trim().split('\n').slice(1).map(l => { const p = l.split(','); return [p[0], +p[1], +p[2], p[3].split('|')]; }); ortDa = true; if ($('liste')) { liste(); zeichne(); } });
+  Promise.all([hol(BOERSE_DATEN + frisch, 'json').catch(() => ({})), Promise.race([spr, new Promise(k => setTimeout(k, 7000))])]).then(([d]) => {
+    D = d;
     document.documentElement.dataset.design = (/[?&]design=(\w+)/.exec(location.search)?.[1] || S('Design')).toLowerCase();
     document.querySelector('[data-web]').href = web();
-    $('fuss').innerHTML = `<p><b>${T('Impressum Name')}</b><br>${T('Impressum Adresse')}</p><p><a href="${e(web())}">Zur Website</a><a href="#impressum">Impressum</a><a href="https://www.dogrescue.de/datenschutzverordnung">Datenschutz</a><a href="mailto:${e(S('E-Mail') || 'info@dogrescue.de')}">E-Mail schreiben</a></p>`;
-    seite();
+    fuss(); seite();
   });
 })();

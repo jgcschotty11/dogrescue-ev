@@ -1,16 +1,19 @@
-/* Hilfe-Börse, Ansichten: Liste, Eintrag, Antwort, Gespräch. rufen(d) spricht mit kern.js, direkt oder über Google.
+/* Nachbarschaftshilfe, Ansichten: Liste, Eintrag, Antwort, Gespräch. rufen(d) spricht mit kern.js, direkt oder über Google.
    vor = Vorschlagswerte für die Formulare (nur Testseite), vor.liste = eigene Liste der Website, vor.gegangen = meldet den Wechsel der Ansicht. */
 function boerseAnsicht(el, rufen, vor, start) {
   vor = vor || {};
   var id = 'bo' + Math.random().toString(36).slice(2, 7), jetzt = ['liste'];
   var e = function (t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
   var feld = function (n, t, x) { var i = id + n; x = x || {}; return '<label for="' + i + '">' + t + (x.gross ? '<textarea id="' + i + '" name="' + n + '" rows="3" maxlength="' + x.gross + '" required>' + e(x.wert) + '</textarea>' : '<input id="' + i + '" name="' + n + '" type="' + (x.typ || 'text') + '" value="' + e(x.wert) + '" ' + (x.mehr || '') + ' required>') + (x.hilfe ? '<small>' + x.hilfe + '</small>' : '') + '</label>'; };
-  var haken = function (t) { return [['ohneGeld', t], ['selbst', 'Ich nutze die Hilfe-Börse auf eigene Gefahr, treffe Vorsichtsmaßnahmen und nutze meinen gesunden Menschenverstand. Der Verein überprüft niemanden und ist nicht verantwortlich.']].map(function (x) { return '<label class="hk"><input type="checkbox" name="' + x[0] + '" required><span>' + x[1] + '</span></label>'; }).join(''); };
-  var SCHUTZ = '<div class="sich"><h3>Nutzung auf eigene Gefahr</h3><p>Du nutzt die Hilfe-Börse auf eigene Gefahr. Der Verein stellt nur die Seite bereit. Wir überprüfen niemanden und übernehmen keine Verantwortung für das, was ihr vereinbart. Triff Vorsichtsmaßnahmen und nutze deinen gesunden Menschenverstand:</p><ul><li>Gib Adresse und Nummer erst weiter, wenn du der Person vertraust.</li><li>Schreib nie öffentlich, wann dein Zuhause leer steht.</li><li>Trefft euch zuerst draußen an einem belebten Ort und nimm jemanden mit.</li><li>Klärt vorher, wer bei Krankheit oder Schaden zahlt.</li><li>Fühlt sich etwas falsch an, beende das Gespräch und melde es.</li></ul></div>';
+  var haken = function (t) { return [['ohneGeld', t], ['selbst', 'Ich nutze die Nachbarschaftshilfe auf eigene Gefahr, treffe Vorsichtsmaßnahmen und nutze meinen gesunden Menschenverstand. Der Verein überprüft niemanden und ist nicht verantwortlich.']].map(function (x) { return '<label class="hk"><input type="checkbox" name="' + x[0] + '" required><span>' + x[1] + '</span></label>'; }).join(''); };
+  var SCHUTZ = '<div class="sich"><h3>Nutzung auf eigene Gefahr</h3><p>Du nutzt die Nachbarschaftshilfe auf eigene Gefahr. Der Verein stellt nur die Seite bereit. Wir überprüfen niemanden und übernehmen keine Verantwortung für das, was ihr vereinbart. Triff Vorsichtsmaßnahmen und nutze deinen gesunden Menschenverstand:</p><ul><li>Gib Adresse und Nummer erst weiter, wenn du der Person vertraust.</li><li>Schreib nie öffentlich, wann dein Zuhause leer steht.</li><li>Trefft euch zuerst draußen an einem belebten Ort und nimm jemanden mit.</li><li>Klärt vorher, wer bei Krankheit oder Schaden zahlt.</li><li>Fühlt sich etwas falsch an, beende das Gespräch und melde es.</li></ul></div>';
   var fehler = '<p class="fe" role="alert" hidden></p>', OG = 'Ja, ich helfe oder suche Hilfe ohne Bezahlung. Ich biete keine bezahlte Betreuung an.';
-  var karte = function (x) { return '<span class="art ' + (x.art === 'Suche' ? 'su' : '') + '">' + (x.art === 'Suche' ? 'Sucht Hilfe' : 'Bietet Hilfe') + '</span><h3>' + e(x.hund) + '</h3><p class="wo">' + e(x.plz + ' ' + x.ort) + ', ' + e(x.zeitraum) + '</p><p>' + e(x.text) + '</p>'; };
-  var fertig = function (h, t) { el.innerHTML = '<div class="gut"><h2 tabindex="-1">' + h + '</h2><p>' + t + '</p><button class="kn b" data-geh="liste">Zur Börse</button></div>'; el.querySelector('h2').focus({ preventScroll: true }); };
-  var weg = function (r) { el.innerHTML = '<div class="gut"><h2>' + (r && r.netz ? 'Keine Verbindung' : 'Nicht mehr da') + '</h2><p>' + (r && r.netz ? e(r.fehler) : 'Dieser Link gilt nicht mehr.') + '</p><button class="kn b" data-geh="liste">Zur Börse</button></div>'; };
+  var karte = function (x) { return '<span class="art ' + (x.art === 'Suche' ? 'su' : '') + '">' + (x.art === 'Suche' ? 'Sucht Hilfe' : 'Bietet Hilfe') + '</span><h3 data-nt translate="no" dir="auto">' + e(x.hund) + '</h3><p class="wo" data-nt translate="no" dir="auto">' + e(x.plz + ' ' + x.ort) + ', ' + e(x.zeitraum) + '</p><p data-nt translate="no" dir="auto">' + e(x.text) + '</p>'; };
+  var fertig = function (h, t) { el.innerHTML = '<div class="gut"><h2 tabindex="-1">' + h + '</h2><p>' + t + '</p><button class="kn b" data-geh="liste">Zu den Einträgen</button></div>'; el.querySelector('h2').focus({ preventScroll: true }); };
+  var weg = function (r) { el.innerHTML = '<div class="gut"><h2>' + (r && r.netz ? 'Keine Verbindung' : 'Nicht mehr da') + '</h2><p>' + (r && r.netz ? e(r.fehler) : 'Dieser Link gilt nicht mehr.') + '</p><button class="kn b" data-geh="liste">Zu den Einträgen</button></div>'; };
+
+  /* Die E-Mails sind deutsch. Wer die Seite in einer anderen Sprache liest, erfährt das hier. */
+  var mailDe = function () { return document.documentElement.lang === 'de' ? '' : '<br>Die E-Mail kommt auf Deutsch.'; };
 
   var zeig = {
     liste: function () {
@@ -51,9 +54,9 @@ function boerseAnsicht(el, rufen, vor, start) {
     if (d.nummer === 'beide') n = '<h3>Ihr habt beide Ja gesagt</h3><p>Die Nummer von ' + du + ':</p><a class="nr" href="tel:' + e(d.seineNummer.replace(/[^\d+]/g, '')) + '">' + e(d.seineNummer) + '</a>';
     if (d.nummer === 'gesperrt') n = '<h3>Nummerntausch gesperrt</h3><p>Der Verein hat den Austausch von Nummern in diesem Gespräch gesperrt. Schreiben könnt ihr hier weiter.</p>';
     if (d.nummer === 'zu') n = '<h3>' + (d.status === 'gemeldet' ? 'Dieses Gespräch wurde gemeldet' : 'Dieses Gespräch ist beendet') + '</h3><p>' + (d.status === 'gemeldet' ? 'Der Verein schaut es sich an. ' : '') + 'Hier kann niemand mehr schreiben. Es wird automatisch gelöscht.</p>';
-    el.innerHTML = '<div class="chat"><div class="ck"><h2>Gespräch mit ' + du + '</h2><p>' + e(d.thema) + '</p></div><div class="nb">' + n +
+    el.innerHTML = '<div class="chat"><div class="ck"><h2>Gespräch mit ' + du + '</h2><p data-nt translate="no" dir="auto">' + e(d.thema) + '</p></div><div class="nb">' + n +
       '<form data-f="nummerJa"' + K + ' hidden><p class="ach"><b>Vertraust du ' + du + '?</b> Der Verein hat ' + du + ' nicht überprüft. Wer deine Nummer einmal hat, behält sie.</p>' + feld('nummer', 'Deine Telefonnummer', { typ: 'tel', wert: vor.nummer, mehr: 'autocomplete="tel"', hilfe: 'Der Verein kann deine Nummer sehen und bei Missbrauch sperren.' }) + fehler + '<button class="kn b p">' + (d.nummer === 'gefragt' ? 'Ja, jetzt austauschen' : 'Teilen, wenn ' + du + ' auch Ja sagt') + '</button></form></div>' +
-      '<div class="tx" data-nt tabindex="0" role="log" aria-label="Nachrichten">' + d.texte.map(function (t) { return '<p class="' + (t.ich ? 'ich' : '') + '"><b class="vs">' + (t.ich ? 'Du' : du) + ': </b>' + e(t.text) + '<small>' + new Date(t.zeit).toLocaleString('de-DE', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) + '</small></p>'; }).join('') + '</div>' +
+      '<div class="tx" tabindex="0" role="log" aria-label="Nachrichten">' + d.texte.map(function (t) { return '<p class="' + (t.ich ? 'ich' : '') + '"><b class="vs">' + (t.ich ? 'Du' : du) + ': </b><span data-nt translate="no" dir="auto">' + e(t.text) + '</span><small data-nt>' + new Date(t.zeit).toLocaleString('de-DE', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) + '</small></p>'; }).join('') + '</div>' +
       (d.status === 'offen' ? '<form data-f="schreiben"' + K + '>' + feld('text', 'Nachricht an ' + du, { gross: 1000 }) + fehler + '<button class="kn b p">Senden</button></form><p class="tip"><b>Unser Tipp:</b> Trefft euch zuerst mit den Hunden, zum Beispiel beim Freilauf in Haimar. Nimm jemanden mit.</p>' + SCHUTZ + '<div class="en"><button class="kn hell b o" data-tu="beenden"' + K + ' data-frage="Gespräch wirklich beenden?">Gespräch beenden</button> <button class="kn hell b o" data-meld>Melden</button></div><form data-f="melden"' + K + ' hidden>' + feld('grund', 'Was ist passiert?', { gross: 500, hilfe: 'Der Verein liest dann dieses Gespräch. Es wird sofort gestoppt.' }) + fehler + '<button class="kn b">Dem Verein melden</button></form>' : '') + '</div>';
     var t = el.querySelector('.tx'), f = el.querySelector('[data-f=schreiben] textarea'); t.scrollTop = t.scrollHeight; if (f) f.value = entwurf;
   }
@@ -65,8 +68,8 @@ function boerseAnsicht(el, rufen, vor, start) {
     return rufen(d).then(function (r) {
       el.removeAttribute('aria-busy');
       if (!r.ok) return meckern(w, r.fehler);
-      if (d.tu === 'eintragNeu') return fertig('Fast geschafft', 'Schau in dein Postfach und bestätige deinen Eintrag.');
-      if (d.tu === 'antwort') return fertig('Fast geschafft', 'Schau in dein Postfach und bestätige deine Nachricht. Erst dann geht sie hinaus.');
+      if (d.tu === 'eintragNeu') return fertig('Fast geschafft', 'Schau in dein Postfach und bestätige deinen Eintrag.' + mailDe());
+      if (d.tu === 'antwort') return fertig('Fast geschafft', 'Schau in dein Postfach und bestätige deine Nachricht. Erst dann geht sie hinaus.' + mailDe());
       if (d.tu === 'antwortOk') return geh('gespraech', d.k);
       if (d.tu === 'eintragWeg') return fertig('Gelöscht', 'Dein Eintrag ist weg.');
       if (d.tu === 'eintragOk') return geh('eintrag', d.k);
@@ -79,7 +82,7 @@ function boerseAnsicht(el, rufen, vor, start) {
     if (s.geh) geh(s.geh, s.k);
     if ('auf' in s) { b.hidden = true; var f = el.querySelector('[data-f=nummerJa]'); f.hidden = false; f.querySelector('input').focus(); }
     if ('meld' in s) { b.hidden = true; var g = el.querySelector('[data-f=melden]'); g.hidden = false; g.querySelector('textarea').focus(); }
-    if (s.tu) { if (s.frage && b.textContent !== s.frage) { b.textContent = s.frage; return; } tu({ tu: s.tu, k: s.k }, el); }
+    if (s.tu) { if (s.frage && !s.sicher) { s.sicher = '1'; b.textContent = s.frage; return; } tu({ tu: s.tu, k: s.k }, el); }
   });
   el.addEventListener('submit', function (v) {
     v.preventDefault(); var f = v.target, d = { tu: f.dataset.f };

@@ -1,4 +1,4 @@
-# Hilfe-Börse: schreiben, ohne Nummer und E-Mail-Adresse zu zeigen
+# Nachbarschaftshilfe: schreiben, ohne Nummer und E-Mail-Adresse zu zeigen
 
 Eigene Website, noch im Test. Sie braucht nur diesen Ordner und das Google-Skript und passt zu jeder Vereinswebsite: Dort genügt ein Link hierher.
 
@@ -15,7 +15,7 @@ Umzug auf eine andere Adresse: Ordner kopieren, in `adresse.js` BOERSE_DATEN anp
 - `test.html`: Anna, Ben und der Verein zum Durchspielen, nur im Browser.
 - `ansicht.js`, `stil.css`: Formulare und Gespräche, Aussehen von Test und Anleitung.
 
-Freigeben: im privaten Sheet, Tab Eintraege, Spalte status auf `frei` oder `abgelehnt` stellen. Wirkt nach höchstens zehn Minuten oder sofort über das Menü Hilfe-Börse.
+Freigeben: im privaten Sheet, Tab Eintraege, Spalte status auf `frei` oder `abgelehnt` stellen. Wirkt nach höchstens zehn Minuten oder sofort über das Menü Nachbarschaftshilfe.
 
 Nummern sperren: Tab Nummern, Spalte `erlaubt` auf `nein`, Grund daneben. Wirkt sofort in allen Gesprächen der Person, auch mit derselben Nummer von einem anderen Postfach aus. Den Grund sieht nur der Verein.
 

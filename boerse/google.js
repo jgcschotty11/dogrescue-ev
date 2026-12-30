@@ -52,7 +52,7 @@ function laden() {
   if (!VEREIN) throw new Error('Bitte oben bei VEREIN eine E-Mail-Adresse eintragen.');
   return boerse({
     db: DB, seite: SEITE, verein: VEREIN,
-    mail: function (an, b, t) { MailApp.sendEmail({ to: an, subject: b, body: t, htmlBody: schoen(t), name: 'Dog Rescue Hilfe-Börse' }); },
+    mail: function (an, b, t) { MailApp.sendEmail({ to: an, subject: b, body: t, htmlBody: schoen(t), name: 'Dog Rescue Nachbarschaftshilfe' }); },
     id: function () { return Utilities.getUuid(); },
     jetzt: function () { return Date.now(); },
     protokoll: function (e) { console.error(e); }
@@ -70,7 +70,7 @@ function doPost(e) {
 }
 /* Von selbst: alle 10 Minuten Freigaben prüfen und tagsüber erinnern, einmal am Tag aufräumen */
 function pruefen() { allein(function (b) { b.pruefen(); var s = new Date().getHours(); if (s >= 9 && s < 20) b.erinnern(); }); }
-function onOpen() { SpreadsheetApp.getUi().createMenu('Hilfe-Börse').addItem('Freigaben jetzt übernehmen', 'pruefen').addToUi(); }
+function onOpen() { SpreadsheetApp.getUi().createMenu('Nachbarschaftshilfe').addItem('Freigaben jetzt übernehmen', 'pruefen').addToUi(); }
 function aufraeumen() { allein(function (b) { b.aufraeumen(); }); }
 function einrichten() {
   laden();
@@ -80,6 +80,6 @@ function einrichten() {
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
   ScriptApp.newTrigger('pruefen').timeBased().everyMinutes(10).create();
   ScriptApp.newTrigger('aufraeumen').timeBased().everyDays(1).atHour(4).create();
-  MailApp.sendEmail({ to: VEREIN, subject: 'Die Hilfe-Börse ist eingerichtet', body: 'Das Skript läuft. Hinweise für den Verein kommen an diese Adresse.', name: 'Dog Rescue Hilfe-Börse' });
+  MailApp.sendEmail({ to: VEREIN, subject: 'Die Nachbarschaftshilfe ist eingerichtet', body: 'Das Skript läuft. Hinweise für den Verein kommen an diese Adresse.', name: 'Dog Rescue Nachbarschaftshilfe' });
 }
 if (typeof module !== 'undefined') module.exports = { DB: DB, SPALTEN: SPALTEN };

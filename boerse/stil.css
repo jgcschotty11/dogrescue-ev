@@ -1,4 +1,4 @@
-/* Hilfe-Börse: gemeinsames Aussehen für index.html, test.html und einrichten.html */
+/* Nachbarschaftshilfe: gemeinsames Aussehen für index.html, test.html und einrichten.html */
 @font-face{font-family:Ar;src:url(../schrift.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 @font-face{font-family:Ar;src:url(../schrift-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;unicode-range:U+0100-024F;font-display:swap}
 *{box-sizing:border-box}html{color-scheme:light;-webkit-text-size-adjust:100%}body{margin:0;background:#e9ebf2;color:#0d0d12;font:400 17px/1.5 Ar,system-ui,sans-serif}

@@ -1,5 +1,5 @@
 /**
- * Hilfe-Börse von Dog Rescue e.V.
+ * Nachbarschaftshilfe von Dog Rescue e.V.
  * Zugriff nur auf dieses eine Sheet:
  * @OnlyCurrentDoc
  */
@@ -57,7 +57,7 @@ function laden() {
   if (!VEREIN) throw new Error('Bitte oben bei VEREIN eine E-Mail-Adresse eintragen.');
   return boerse({
     db: DB, seite: SEITE, verein: VEREIN,
-    mail: function (an, b, t) { MailApp.sendEmail({ to: an, subject: b, body: t, htmlBody: schoen(t), name: 'Dog Rescue Hilfe-Börse' }); },
+    mail: function (an, b, t) { MailApp.sendEmail({ to: an, subject: b, body: t, htmlBody: schoen(t), name: 'Dog Rescue Nachbarschaftshilfe' }); },
     id: function () { return Utilities.getUuid(); },
     jetzt: function () { return Date.now(); },
     protokoll: function (e) { console.error(e); }
@@ -75,7 +75,7 @@ function doPost(e) {
 }
 /* Von selbst: alle 10 Minuten Freigaben prüfen und tagsüber erinnern, einmal am Tag aufräumen */
 function pruefen() { allein(function (b) { b.pruefen(); var s = new Date().getHours(); if (s >= 9 && s < 20) b.erinnern(); }); }
-function onOpen() { SpreadsheetApp.getUi().createMenu('Hilfe-Börse').addItem('Freigaben jetzt übernehmen', 'pruefen').addToUi(); }
+function onOpen() { SpreadsheetApp.getUi().createMenu('Nachbarschaftshilfe').addItem('Freigaben jetzt übernehmen', 'pruefen').addToUi(); }
 function aufraeumen() { allein(function (b) { b.aufraeumen(); }); }
 function einrichten() {
   laden();
@@ -85,10 +85,10 @@ function einrichten() {
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
   ScriptApp.newTrigger('pruefen').timeBased().everyMinutes(10).create();
   ScriptApp.newTrigger('aufraeumen').timeBased().everyDays(1).atHour(4).create();
-  MailApp.sendEmail({ to: VEREIN, subject: 'Die Hilfe-Börse ist eingerichtet', body: 'Das Skript läuft. Hinweise für den Verein kommen an diese Adresse.', name: 'Dog Rescue Hilfe-Börse' });
+  MailApp.sendEmail({ to: VEREIN, subject: 'Die Nachbarschaftshilfe ist eingerichtet', body: 'Das Skript läuft. Hinweise für den Verein kommen an diese Adresse.', name: 'Dog Rescue Nachbarschaftshilfe' });
 }
 
-/* Hilfe-Börse, Regeln. Läuft unverändert im Google-Skript (mit google.js) und im Browser (test.html).
+/* Nachbarschaftshilfe, Regeln. Läuft unverändert im Google-Skript (mit google.js) und im Browser (test.html).
    h = { db, mail(an, betreff, text), id(), jetzt(), seite, verein }
    Namen und Texte gehen hinaus. E-Mail-Adressen nie, Nummern nur, wenn beide zugestimmt haben. */
 var BOERSE_TAG = 864e5;
@@ -147,7 +147,7 @@ function boerseWorte(t) {
 function boerseKnopf(art) { return { eintrag: 'Meinen Eintrag ansehen', bestaetigen: 'Nachricht bestätigen', gespraech: 'Nachricht lesen und antworten' }[art] || 'Öffnen'; }
 
 function boerse(h) {
-  var db = h.db, FUSS = '\n\nBitte nicht auf diese E-Mail antworten. Antworten kommen beim Verein an, nicht bei der anderen Person.\n\nDog Rescue Hilfe-Börse: gegenseitige Hilfe, ohne Bezahlung.';
+  var db = h.db, FUSS = '\n\nBitte nicht auf diese E-Mail antworten. Antworten kommen beim Verein an, nicht bei der anderen Person.\n\nDog Rescue Nachbarschaftshilfe: gegenseitige Hilfe, ohne Bezahlung.';
   var link = function (art, k) { return h.seite + '#' + art + '=' + k; };
   var mail = function (an, b, t) { h.mail(an, b, t + FUSS); };
   var eins = function (tab, f) { return db.alle(tab).filter(f)[0]; };
@@ -187,7 +187,7 @@ function boerse(h) {
     return v;
   }
   function ohneGeld(d) { if (d.ohneGeld !== true) throw boerseFehler('Bitte bestätige, dass du ohne Bezahlung hilfst oder Hilfe suchst.');
-    if (d.selbst !== true) throw boerseFehler('Bitte bestätige, dass du die Hilfe-Börse auf eigene Gefahr nutzt.'); }
+    if (d.selbst !== true) throw boerseFehler('Bitte bestätige, dass du die Nachbarschaftshilfe auf eigene Gefahr nutzt.'); }
   function zuViel(tab, feld, mailadresse, max) {
     var ab = h.jetzt() - BOERSE_TAG;
     if (db.alle(tab).filter(function (x) { return x[feld] === mailadresse && +x.erstellt > ab; }).length >= max)
@@ -237,7 +237,7 @@ function boerse(h) {
         name: vorname(d.name), email: email(d.email), status: 'unbestaetigt', erstellt: h.jetzt() };
       zuViel('Eintraege', 'email', x.email, 3);
       db.neu('Eintraege', x);
-      mail(x.email, 'Bitte bestätige deinen Eintrag', 'Hallo,\n\nmit dieser Adresse wurde ein Eintrag in der Hilfe-Börse aufgegeben. Warst du das? Dann bestätige ihn hier:\n\n' + link('eintrag', x.link) + '\n\nWarst du es nicht, musst du nichts tun. Der Eintrag wird dann nach zwei Tagen gelöscht.');
+      mail(x.email, 'Bitte bestätige deinen Eintrag', 'Hallo,\n\nmit dieser Adresse wurde ein Eintrag in der Nachbarschaftshilfe aufgegeben. Warst du das? Dann bestätige ihn hier:\n\n' + link('eintrag', x.link) + '\n\nWarst du es nicht, musst du nichts tun. Der Eintrag wird dann nach zwei Tagen gelöscht.');
       return { ok: true };
     },
     eintragSehen: function (d) {
@@ -250,7 +250,7 @@ function boerse(h) {
       if (!x) throw boerseFehler('Diesen Eintrag gibt es nicht mehr.');
       if (x.status === 'unbestaetigt') {
         db.aendern('Eintraege', x.id, { status: 'wartet' });
-        h.mail(h.verein, 'Neuer Eintrag in der Hilfe-Börse', 'Ein neuer Eintrag wartet auf eure Freigabe. Bitte im Tab Eintraege lesen und bei status frei oder abgelehnt eintragen.\n\nNicht freigeben, wenn jemand Geld verlangt oder für ein Geschäft wirbt.');
+        h.mail(h.verein, 'Neuer Eintrag in der Nachbarschaftshilfe', 'Ein neuer Eintrag wartet auf eure Freigabe. Bitte im Tab Eintraege lesen und bei status frei oder abgelehnt eintragen.\n\nNicht freigeben, wenn jemand Geld verlangt oder für ein Geschäft wirbt.');
       }
       return A.eintragSehen(d);
     },
@@ -271,7 +271,7 @@ function boerse(h) {
       zuViel('Gespraeche', 'bEmail', g.bEmail, 5);
       db.neu('Gespraeche', g);
       db.neu('Nachrichten', { id: h.id(), gespraech: g.id, von: 'b', text: t, zeit: h.jetzt() });
-      mail(g.bEmail, 'Bitte bestätige deine Nachricht', 'Hallo,\n\nmit dieser Adresse wurde eine Nachricht in der Hilfe-Börse geschrieben. Warst du das? Dann schick sie hier ab:\n\n' + link('bestaetigen', g.bLink) + '\n\nWarst du es nicht, musst du nichts tun. Die Nachricht wird dann nach zwei Tagen gelöscht.');
+      mail(g.bEmail, 'Bitte bestätige deine Nachricht', 'Hallo,\n\nmit dieser Adresse wurde eine Nachricht in der Nachbarschaftshilfe geschrieben. Warst du das? Dann schick sie hier ab:\n\n' + link('bestaetigen', g.bLink) + '\n\nWarst du es nicht, musst du nichts tun. Die Nachricht wird dann nach zwei Tagen gelöscht.');
       return { ok: true };
     },
     antwortOk: function (d) {
@@ -280,7 +280,7 @@ function boerse(h) {
       if (g.status === 'unbestaetigt') {
         db.aendern('Gespraeche', g.id, { status: 'offen', zuletzt: h.jetzt() });
         g.status = 'offen';
-        sagBescheid({ g: g, ich: 'b', du: 'a' }, g.bName + ' hat dir geschrieben', g.bName + ' hat auf deinen Eintrag in der Hilfe-Börse geantwortet. Wir haben die Person nicht überprüft. Du nutzt die Hilfe-Börse auf eigene Gefahr. Gib Adresse und Nummer erst weiter, wenn du ihr vertraust. Hier kannst du die Nachricht lesen und antworten:');
+        sagBescheid({ g: g, ich: 'b', du: 'a' }, g.bName + ' hat dir geschrieben', g.bName + ' hat auf deinen Eintrag in der Nachbarschaftshilfe geantwortet. Wir haben die Person nicht überprüft. Du nutzt die Nachbarschaftshilfe auf eigene Gefahr. Gib Adresse und Nummer erst weiter, wenn du ihr vertraust. Hier kannst du die Nachricht lesen und antworten:');
         mail(g.bEmail, 'Deine Nachricht ist unterwegs', 'Hallo ' + g.bName + ',\n\ndeine Nachricht ist abgeschickt. Unter diesem Link geht euer Gespräch weiter. Heb die E-Mail gut auf und gib den Link nicht weiter:\n\n' + link('gespraech', g.bLink));
       }
       return { ok: true };
@@ -302,7 +302,7 @@ function boerse(h) {
       if (posts(g).filter(function (n) { return n.von === f.ich && +n.zeit > ab; }).length >= 40) throw boerseFehler('Das waren heute schon sehr viele Nachrichten. Bitte schreib morgen weiter.');
       db.neu('Nachrichten', { id: h.id(), gespraech: g.id, von: f.ich, text: t, zeit: h.jetzt() });
       db.aendern('Gespraeche', g.id, { zuletzt: h.jetzt() });
-      sagBescheid(f, g[f.ich + 'Name'] + ' hat dir geschrieben', 'in eurem Gespräch in der Hilfe-Börse wartet eine neue Nachricht von ' + g[f.ich + 'Name'] + ':');
+      sagBescheid(f, g[f.ich + 'Name'] + ' hat dir geschrieben', 'in eurem Gespräch in der Nachbarschaftshilfe wartet eine neue Nachricht von ' + g[f.ich + 'Name'] + ':');
       return A.lesen(d);
     },
     nummerJa: function (d) {
@@ -339,7 +339,7 @@ function boerse(h) {
       var f = finde(d.k);
       if (f.g.status === 'offen') {
         db.aendern('Gespraeche', f.g.id, { status: 'beendet', aNummer: '', bNummer: '', zuletzt: h.jetzt() });
-        mail(f.g[f.du + 'Email'], 'Euer Gespräch ist beendet', 'Hallo ' + f.g[f.du + 'Name'] + ',\n\n' + f.g[f.ich + 'Name'] + ' hat euer Gespräch in der Hilfe-Börse beendet. Es wird in 30 Tagen gelöscht.');
+        mail(f.g[f.du + 'Email'], 'Euer Gespräch ist beendet', 'Hallo ' + f.g[f.du + 'Name'] + ',\n\n' + f.g[f.ich + 'Name'] + ' hat euer Gespräch in der Nachbarschaftshilfe beendet. Es wird in 30 Tagen gelöscht.');
       }
       return A.lesen(d);
     },
@@ -347,7 +347,7 @@ function boerse(h) {
       var f = finde(d.k), g = f.g, grund = text(d.grund, 'Was ist passiert?', 500);
       if (g.status === 'gemeldet') throw boerseFehler('Dieses Gespräch ist schon gemeldet.');
       db.aendern('Gespraeche', g.id, { status: 'gemeldet', aNummer: '', bNummer: '', grund: g[f.ich + 'Name'] + (f.ich === 'a' ? ' (Eintrag): ' : ' (Antwort): ') + grund, zuletzt: h.jetzt() });
-      h.mail(h.verein, 'Gespräch gemeldet', 'In der Hilfe-Börse wurde ein Gespräch gemeldet. Es ist sofort gestoppt. Bitte im Tab Gespraeche nachsehen: ' + g.id);
+      h.mail(h.verein, 'Gespräch gemeldet', 'In der Nachbarschaftshilfe wurde ein Gespräch gemeldet. Es ist sofort gestoppt. Bitte im Tab Gespraeche nachsehen: ' + g.id);
       return A.lesen(d);
     }
   };
@@ -366,10 +366,10 @@ function boerse(h) {
       db.alle('Eintraege').forEach(function (x) {
         if (x.status === 'frei' && x.gemeldet !== 'ja') {
           db.aendern('Eintraege', x.id, { gemeldet: 'ja' });
-          mail(x.email, 'Dein Eintrag ist online', 'Hallo ' + x.name + ',\n\ndein Eintrag in der Hilfe-Börse ist jetzt zu sehen, ohne deinen Namen und ohne deine Adresse. Wenn dir jemand schreibt, bekommst du eine E-Mail.\n\nHat es sich erledigt? Hier kannst du ihn löschen:\n\n' + link('eintrag', x.link));
+          mail(x.email, 'Dein Eintrag ist online', 'Hallo ' + x.name + ',\n\ndein Eintrag in der Nachbarschaftshilfe ist jetzt zu sehen, ohne deinen Namen und ohne deine Adresse. Wenn dir jemand schreibt, bekommst du eine E-Mail.\n\nHat es sich erledigt? Hier kannst du ihn löschen:\n\n' + link('eintrag', x.link));
         }
         if (x.status === 'abgelehnt') {
-          mail(x.email, 'Zu deinem Eintrag', 'Hallo ' + x.name + ',\n\nwir haben deinen Eintrag nicht veröffentlicht. In der Hilfe-Börse helfen sich Hundehalter gegenseitig, ohne Bezahlung. Deine Daten haben wir gelöscht.');
+          mail(x.email, 'Zu deinem Eintrag', 'Hallo ' + x.name + ',\n\nwir haben deinen Eintrag nicht veröffentlicht. In der Nachbarschaftshilfe helfen sich Hundehalter gegenseitig, ohne Bezahlung. Deine Daten haben wir gelöscht.');
           db.weg('Eintraege', x.id);
         }
       });
@@ -381,7 +381,7 @@ function boerse(h) {
         if (g.status === 'offen') ['a', 'b'].forEach(function (s) {
           if (g[s + 'Mail'] !== 'ja' || t - g[s + 'Seit'] < 2 * BOERSE_TAG) return;
           var p = {}; p[s + 'Mail'] = 'erinnert'; db.aendern('Gespraeche', g.id, p);
-          mail(g[s + 'Email'], g[(s === 'a' ? 'b' : 'a') + 'Name'] + ' wartet auf deine Antwort', 'Hallo ' + g[s + 'Name'] + ',\n\nin der Hilfe-Börse wartet seit zwei Tagen eine Nachricht auf dich. Passt es nicht? Dann kannst du dort das Gespräch beenden. Wir erinnern dich nur dieses eine Mal.\n\n' + link('gespraech', g[s + 'Link']));
+          mail(g[s + 'Email'], g[(s === 'a' ? 'b' : 'a') + 'Name'] + ' wartet auf deine Antwort', 'Hallo ' + g[s + 'Name'] + ',\n\nin der Nachbarschaftshilfe wartet seit zwei Tagen eine Nachricht auf dich. Passt es nicht? Dann kannst du dort das Gespräch beenden. Wir erinnern dich nur dieses eine Mal.\n\n' + link('gespraech', g[s + 'Link']));
         });
       });
     },
