@@ -56,11 +56,11 @@
   "поглотить затраты"
  ],
  "Geld hilft am schnellsten, weil wir es dort einsetzen, wo es gerade fehlt. Einmalig oder jeden Monat: Ihr tragt Tierarzt, Impfungen, Futter und Pflegestellen mit.": [
-  "Money helps the fastest because we use it where it's most needed. Whether a one-time donation or a monthly contribution: you'll be covering veterinary costs, vaccinations, food, and foster care.",
-  "Para, en çok ihtiyaç duyulan yerlerde kullanıldığı için en hızlı şekilde yardımcı olur. İster tek seferlik bir bağış olsun ister aylık katkı: veteriner masraflarını, aşıları, mama ve geçici bakım masraflarını karşılayacaksınız.",
-  "يُحدث المال فرقًا كبيرًا لأننا نستخدمه حيث تشتد الحاجة إليه. سواءً كان تبرعًا لمرة واحدة أو مساهمة شهرية، فإنك ستغطي تكاليف العلاج البيطري والتطعيمات والطعام ورعاية الحيوانات.",
-  "Pieniądze pomagają najszybciej, ponieważ wykorzystujemy je tam, gdzie są najbardziej potrzebne. Niezależnie od tego, czy jest to jednorazowa darowizna, czy comiesięczna składka: pokryjesz koszty leczenia weterynaryjnego, szczepień, karmy i opieki zastępczej.",
-  "Деньги помогают быстрее всего, потому что мы используем их там, где они больше всего нужны. Будь то разовое пожертвование или ежемесячный взнос, вы покроете ветеринарные расходы, вакцинацию, корм и содержание животных в приемных семьях."
+  "Money helps the fastest because we use it where it's most needed. Whether a one-time donation or a monthly contribution: you'll be helping to cover veterinary costs, vaccinations, food, and foster care.",
+  "Para, en çok ihtiyaç duyulan yerlerde kullanıldığı için en hızlı şekilde yardımcı olur. İster tek seferlik bir bağış olsun ister aylık katkı: veteriner masraflarını, aşıları, mama ve geçici bakım masraflarını karşılamaya yardımcı olacaksınız.",
+  "يُعدّ المال أسرع وسيلة للمساهمة لأننا نستخدمه حيث تشتد الحاجة إليه. سواءً أكان تبرعًا لمرة واحدة أو مساهمة شهرية، فإنك ستساعد في تغطية تكاليف العلاج البيطري والتطعيمات والطعام ورعاية الحيوانات.",
+  "Pieniądze pomagają najszybciej, ponieważ wykorzystujemy je tam, gdzie są najbardziej potrzebne. Niezależnie od tego, czy jest to jednorazowa darowizna, czy comiesięczna składka: pomożesz pokryć koszty leczenia weterynaryjnego, szczepień, karmy i opieki zastępczej.",
+  "Деньги помогают быстрее всего, потому что мы используем их там, где они больше всего нужны. Будь то разовое пожертвование или ежемесячный взнос, вы поможете покрыть расходы на ветеринарное обслуживание, вакцинацию, корм и содержание животных в приемных семьях."
  ],
  "Eine Sammelbox aufstellen": [
   "Set up a collection box",
@@ -197,7 +197,7 @@
  ],
  "Der Verein liest jeden Eintrag, bevor er hier erscheint. Deine E-Mail-Adresse und deine Nummer stehen nie auf dieser Seite.": [
   "The club reads every entry before it appears here. Your email address and phone number will never be displayed on this page.",
-  "Kulüp, buraya yazılmadan önce her girişi okur. E-posta adresiniz ve telefon numaranız bu sayfada asla gösterilmeyecektir.",
+  "Kulüp, buraya gönderilecek her yazıyı yayınlanmadan önce okur. E-posta adresiniz ve telefon numaranız bu sayfada asla gösterilmeyecektir.",
   "يقرأ النادي كل مشاركة قبل نشرها هنا. لن يتم عرض بريدك الإلكتروني ورقم هاتفك على هذه الصفحة مطلقاً.",
   "Klub czyta każdy wpis, zanim się tu pojawi. Twój adres e-mail i numer telefonu nigdy nie będą wyświetlane na tej stronie.",
   "Клуб проверяет каждую запись, прежде чем она появится здесь. Ваш адрес электронной почты и номер телефона никогда не будут отображаться на этой странице."
@@ -209,11 +209,403 @@
   "Tłumacz Woofi",
   "Woofi Translator"
  ],
+ "Frag Woofi": [
+  "Ask Woofi",
+  "Woofi'ye Sor",
+  "اسأل ووفي",
+  "Zapytaj Woofi'ego",
+  "Спросите Вуфи"
+ ],
+ "Was möchtest du wissen?": [
+  "What do you want to know?",
+  "Ne öğrenmek istiyorsunuz?",
+  "ماذا تريد أن تعرف؟",
+  "Co chcesz wiedzieć?",
+  "Что вы хотите узнать?"
+ ],
+ "Ich bin ein Programm und kenne nur, was auf dieser Website steht. Deine Frage bleibt auf deinem Gerät.": [
+  "I am a program and only know what is on this website. Your question remains on your device.",
+  "Ben bir programım ve sadece bu web sitesinde yer alanları biliyorum. Sorunuz cihazınızda kalır.",
+  "أنا مجرد برنامج، ولا أعرف إلا ما هو موجود على هذا الموقع. سيبقى سؤالك على جهازك.",
+  "Jestem programem i wiem tylko, co znajduje się na tej stronie. Twoje pytanie pozostaje na Twoim urządzeniu.",
+  "Я — программа, и мне известна только информация, содержащаяся на этом сайте. Ваш вопрос остаётся на вашем устройстве."
+ ],
+ "Dazu habe ich noch keine Antwort. Ruf an oder schreib uns.": [
+  "I don't have an answer to that yet. Call or write to us.",
+  "Henüz bunun cevabını bilmiyorum. Bizi arayın veya bize yazın.",
+  "ليس لديّ إجابة على ذلك حتى الآن. اتصل بنا أو راسلنا.",
+  "Nie mam jeszcze odpowiedzi na to pytanie. Zadzwoń lub napisz do nas.",
+  "У меня пока нет ответа на этот вопрос. Позвоните или напишите нам."
+ ],
  "Ich arbeite zu Hause und nehme deinen Hund gern mit auf unsere Runde. Vielleicht passt du dafür im Urlaub auf meinen auf.": [
   "I work from home and would be happy to take your dog with me on our walk. Perhaps you could look after mine while I'm on holiday.",
   "Evden çalışıyorum ve köpeğinizi yürüyüşe benimle birlikte getirmekten mutluluk duyarım. Belki siz de ben tatildeyken benim köpeğime bakabilirsiniz.",
   "أعمل من المنزل، ويسعدني اصطحاب كلبك معي في نزهتنا. ربما يمكنك الاعتناء بكلبي أثناء إجازتي.",
-  "Pracuję w domu i chętnie zabiorę Twojego psa ze sobą na spacer. Może mógłbyś zaopiekować się moim, kiedy będę na wakacjach.",
+  "Pracuję w domu i chętnie zabiorę Twojego psa na spacer. Może mógłbyś zaopiekować się moim, kiedy będę na wakacjach.",
   "Я работаю из дома и с удовольствием возьму вашу собаку с собой на прогулку. Возможно, вы могли бы присмотреть за моей собакой, пока я в отпуске."
+ ],
+ "Welche Hunde suchen gerade ein Zuhause?": [
+  "Which dogs are currently looking for a home?",
+  "Şu anda hangi köpekler yuva arıyor?",
+  "ما هي الكلاب التي تبحث حاليًا عن منزل؟",
+  "Które psy obecnie szukają domu?",
+  "Какие собаки сейчас ищут дом?"
+ ],
+ "Diese Hunde warten auf ihre Menschen. Schreib mir auch gern, wie dein Hund sein soll, zum Beispiel: klein, mag Kinder, bei Hildesheim.": [
+  "These dogs are waiting for their forever homes. Feel free to tell me what kind of dog you're looking for, for example: small, good with children, near Hildesheim.",
+  "Bu köpekler ömür boyu yuvalarını bekliyorlar. Ne tür bir köpek aradığınızı bana söylemekten çekinmeyin, örneğin: küçük, çocuklarla arası iyi, Hildesheim yakınlarında.",
+  "هذه الكلاب تنتظر منازلها الدائمة. لا تتردد في إخباري بنوع الكلب الذي تبحث عنه، على سبيل المثال: صغير، لطيف مع الأطفال، بالقرب من هيلدسهايم.",
+  "Te psy czekają na swoje stałe domy. Proszę, powiedz mi, jakiego psa szukasz, na przykład: małego, lubiącego dzieci, z okolic Hildesheim.",
+  "Эти собаки ждут своих новых хозяев. Пожалуйста, сообщите мне, какую породу собаки вы ищете, например: маленькая, хорошо ладит с детьми, недалеко от Хильдесхайма."
+ ],
+ "Wie kann ich einen Hund kennenlernen?": [
+  "How can I get to know a dog?",
+  "Bir köpeği nasıl tanıyabilirim?",
+  "كيف يمكنني التعرف على كلب؟",
+  "Jak mogę poznać psa?",
+  "Как мне познакомиться с собакой?"
+ ],
+ "Such dir einen Hund aus und schreib uns. Du triffst ihn dann allein oder beim Freilauf in Haimar.": [
+  "Choose a dog and write to us. You can then meet it alone or when it's off-leash in Haimar.",
+  "Bir köpek seçin ve bize yazın. Ardından Haimar'da köpekle yalnız başına veya tasmasızken buluşabilirsiniz.",
+  "اختر كلباً واكتب إلينا. يمكنك بعد ذلك مقابلته بمفردك أو عندما يكون طليقاً في هايمار.",
+  "Wybierz psa i napisz do nas. Możesz go spotkać samego lub bez smyczy w Haimar.",
+  "Выберите собаку и напишите нам. Затем вы сможете встретиться с ней наедине или когда она будет без поводка в Хаймаре."
+ ],
+ "Was kostet ein Hund?": [
+  "How much does a dog cost?",
+  "Bir köpeğin fiyatı ne kadar?",
+  "كم يبلغ سعر الكلب؟",
+  "Ile kosztuje pies?",
+  "Сколько стоит собака?"
+ ],
+ "Was auf dich zukommt, sagt dir der Verein gern direkt.": [
+  "The club will gladly tell you directly what to expect.",
+  "Kulüp size neler beklemeniz gerektiği konusunda doğrudan bilgi vermekten memnuniyet duyacaktır.",
+  "سيسعد النادي بإخبارك مباشرةً بما يمكن توقعه.",
+  "Klub chętnie poinformuje Cię bezpośrednio, czego możesz się spodziewać.",
+  "В клубе вам с удовольствием прямо расскажут, чего ожидать."
+ ],
+ "Welche Voraussetzungen muss ich erfüllen?": [
+  "What requirements do I need to meet?",
+  "Hangi şartları yerine getirmem gerekiyor?",
+  "ما هي المتطلبات التي يجب عليّ استيفاؤها؟",
+  "Jakie wymagania muszę spełnić?",
+  "Каким требованиям я должен соответствовать?"
+ ],
+ "Schreib uns kurz, wie du wohnst und welche Erfahrung du hast. Vor dem Einzug besuchen wir dich zu Hause und klären offene Fragen.": [
+  "Briefly describe your living situation and any experience you have. Before you move in, we'll visit you at home to answer any questions you may have.",
+  "Yaşam durumunuzu ve sahip olduğunuz deneyimleri kısaca açıklayın. Taşınmadan önce, aklınıza takılan soruları yanıtlamak için evinize geleceğiz.",
+  "صف بإيجاز وضعك المعيشي وأي خبرة لديك. قبل انتقالك، سنزورك في منزلك للإجابة على أي أسئلة قد تكون لديك.",
+  "Krótko opisz swoją sytuację mieszkaniową i ewentualne doświadczenie. Zanim się wprowadzisz, odwiedzimy Cię w domu, aby odpowiedzieć na wszelkie Twoje pytania.",
+  "Кратко опишите ваши жилищные условия и любой имеющийся у вас опыт. Перед вашим переездом мы посетим вас дома, чтобы ответить на любые ваши вопросы."
+ ],
+ "Wo leben die Hunde?": [
+  "Where do the dogs live?",
+  "Köpekler nerede yaşıyor?",
+  "أين تعيش الكلاب؟",
+  "Gdzie mieszkają psy?",
+  "Где живут собаки?"
+ ],
+ "Die meisten leben auf Pflegestellen in Deutschland, andere sind noch in Rumänien. Auf der Karte siehst du, welcher Hund in deiner Nähe ist.": [
+  "Most of them live in foster homes in Germany, others are still in Romania. The map shows you which dog is near you.",
+  "Çoğu Almanya'daki koruyucu ailelerin yanında yaşıyor, diğerleri ise hala Romanya'da. Harita size hangi köpeğin size yakın olduğunu gösteriyor.",
+  "يعيش معظمها في منازل رعاية مؤقتة في ألمانيا، بينما لا يزال البعض الآخر في رومانيا. تُظهر لك الخريطة أي كلب قريب منك.",
+  "Większość z nich mieszka w domach tymczasowych w Niemczech, inne nadal w Rumunii. Mapa pokazuje, który pies jest w Twojej okolicy.",
+  "Большинство из них живут в приемных семьях в Германии, другие все еще находятся в Румынии. На карте показано, какая собака находится рядом с вами."
+ ],
+ "Welche Hunde kommen bald?": [
+  "Which dogs are coming soon?",
+  "Yakında hangi köpekler gelecek?",
+  "ما هي الكلاب التي ستأتي قريباً؟",
+  "Jakie psy pojawią się wkrótce?",
+  "Какие собаки появятся в ближайшее время?"
+ ],
+ "Manche Hunde sind noch in Rumänien oder gerade auf der Reise. Du kannst dich schon jetzt für sie melden.": [
+  "Some dogs are still in Romania or are currently en route. You can register your interest in them now.",
+  "Bazı köpekler hala Romanya'da veya yolda. Onlara olan ilginizi şimdi kaydedebilirsiniz.",
+  "بعض الكلاب لا تزال في رومانيا أو في طريقها إليها حالياً. يمكنك تسجيل اهتمامك بها الآن.",
+  "Niektóre psy nadal są w Rumunii lub są w drodze. Możesz już teraz zgłosić swoje zainteresowanie.",
+  "Некоторые собаки все еще находятся в Румынии или в пути. Вы можете зарегистрировать свою заинтересованность в них прямо сейчас."
+ ],
+ "Wie kann ich helfen?": [
+  "How can I help?",
+  "Nasıl yardımcı olabilirim?",
+  "كيف يمكنني المساعدة؟",
+  "Jak mogę pomóc?",
+  "Чем я могу помочь?"
+ ],
+ "Mit Geld, Zeit oder einem Platz zu Hause. Such dir aus, was zu deinem Leben passt.": [
+  "With money, time, or a place at home. Choose what suits your life.",
+  "Para, zaman veya evdeki bir yer. Hayatınıza en uygun olanı seçin.",
+  "بالمال، أو الوقت، أو مكان في المنزل. اختر ما يناسب حياتك.",
+  "Pieniędzmi, czasem lub miejscem w domu. Wybierz to, co pasuje do Twojego życia.",
+  "Деньги, время или место дома. Выберите то, что подходит именно вам."
+ ],
+ "Wie kann ich spenden?": [
+  "How can I donate?",
+  "Nasıl bağış yapabilirim?",
+  "كيف يمكنني التبرع؟",
+  "Jak mogę przekazać darowiznę?",
+  "Как я могу сделать пожертвование?"
+ ],
+ "Per Überweisung oder über PayPal, einmalig oder monatlich. Auf der Seite Spenden findest du alles dazu.": [
+  "You can donate via bank transfer or PayPal, once or monthly. You'll find all the details on the Donate page.",
+  "İster tek seferlik ister aylık olarak banka havalesi veya PayPal aracılığıyla bağış yapabilirsiniz. Tüm detayları Bağış sayfasında bulabilirsiniz.",
+  "يمكنكم التبرع عبر التحويل المصرفي أو باي بال، لمرة واحدة أو شهرياً. ستجدون جميع التفاصيل على صفحة التبرع.",
+  "Możesz przekazać darowiznę przelewem bankowym lub przez PayPal, jednorazowo lub co miesiąc. Wszystkie szczegóły znajdziesz na stronie „Darowizny”.",
+  "Вы можете сделать пожертвование банковским переводом или через PayPal, разово или ежемесячно. Все подробности вы найдете на странице «Пожертвования»."
+ ],
+ "Bekomme ich eine Spendenquittung?": [
+  "Will I receive a donation receipt?",
+  "Bağış makbuzu alacak mıyım?",
+  "هل سأحصل على إيصال تبرع؟",
+  "Czy otrzymam potwierdzenie darowizny?",
+  "Получу ли я квитанцию ​​о пожертвовании?"
+ ],
+ "Ja, auf Anfrage. Schreib uns einfach.": [
+  "Yes, on request. Just write to us.",
+  "Evet, talep üzerine. Bize yazmanız yeterli.",
+  "نعم، بناءً على الطلب. ما عليك سوى مراسلتنا.",
+  "Tak, na życzenie. Wystarczy do nas napisać.",
+  "Да, по запросу. Просто напишите нам."
+ ],
+ "Wofür werden Spenden gebraucht?": [
+  "What are donations needed for?",
+  "Bağışlara ne için ihtiyaç duyuluyor?",
+  "ما هي أوجه الحاجة إلى التبرعات؟",
+  "Do czego potrzebne są darowizny?",
+  "На что нужны пожертвования?"
+ ],
+ "Wir arbeiten ehrenamtlich. Futter, Tierarzt, Kastrationen und Transport müssen trotzdem bezahlt werden.": [
+  "We work on a voluntary basis. Food, veterinary care, neutering and transport still need to be paid for.",
+  "Gönüllülük esasına göre çalışıyoruz. Yiyecek, veteriner bakımı, kısırlaştırma ve ulaşım masrafları yine de ödenmelidir.",
+  "نعمل على أساس تطوعي. ولا يزال يتعين دفع تكاليف الطعام والرعاية البيطرية والتعقيم والنقل.",
+  "Pracujemy na zasadzie wolontariatu. Nadal trzeba płacić za karmę, opiekę weterynaryjną, sterylizację i transport.",
+  "Мы работаем на добровольной основе. Кормление, ветеринарное обслуживание, стерилизация и транспортные расходы по-прежнему необходимо оплачивать."
+ ],
+ "Was ist eine Patenschaft?": [
+  "What is a sponsorship?",
+  "Sponsorluk nedir?",
+  "ما هي الرعاية؟",
+  "Czym jest sponsorowanie?",
+  "Что такое спонсорство?"
+ ],
+ "Du übernimmst einen Teil der Kosten für einen bestimmten Hund, bis er vermittelt ist.": [
+  "You cover part of the costs for a specific dog until it is rehomed.",
+  "Belirli bir köpeğin yeni bir yuva bulana kadar masraflarının bir kısmını karşılıyorsunuz.",
+  "أنت تغطي جزءًا من تكاليف كلب معين حتى يتم إيجاد منزل جديد له.",
+  "Pokrywasz część kosztów związanych z konkretnym psem do momentu znalezienia mu nowego domu.",
+  "Вы частично покрываете расходы на содержание конкретной собаки до тех пор, пока её не пристроят в новый дом."
+ ],
+ "Wie werde ich Pflegestelle?": [
+  "How do I become a foster carer?",
+  "Nasıl koruyucu aile olabilirim?",
+  "كيف أصبح مقدم رعاية بديلة؟",
+  "Jak zostać rodziną zastępczą?",
+  "Как мне стать приемным родителем?"
+ ],
+ "Du gibst einem Hund ein Zuhause auf Zeit, bis seine Familie gefunden ist. Schreib uns oder ruf an. Dann suchen wir gemeinsam einen Hund, der zu dir passt.": [
+  "You're giving a dog a temporary home until its forever family is found. Write to us or give us a call. Then we'll work together to find a dog that's right for you.",
+  "Bir köpeğe, kalıcı ailesi bulunana kadar geçici bir yuva veriyorsunuz. Bize yazın veya bizi arayın. Ardından, sizin için doğru köpeği bulmak için birlikte çalışacağız.",
+  "أنت توفر مأوى مؤقتًا لكلب ريثما يتم العثور على عائلته الدائمة. راسلنا أو اتصل بنا، وسنعمل معًا لإيجاد الكلب المناسب لك.",
+  "Dajesz psu tymczasowy dom, dopóki nie znajdzie się jego stała rodzina. Napisz do nas lub zadzwoń. Wspólnie pomożemy Ci znaleźć psa idealnego dla Ciebie.",
+  "Вы предоставляете собаке временный дом, пока не найдется ее постоянная семья. Напишите нам или позвоните. Затем мы вместе найдем собаку, которая вам подойдет."
+ ],
+ "Wie werde ich Mitglied?": [
+  "How do I become a member?",
+  "Nasıl üye olabilirim?",
+  "كيف أصبح عضواً؟",
+  "Jak zostać członkiem?",
+  "Как мне стать членом организации?"
+ ],
+ "Als Mitglied trägst du den Verein dauerhaft mit. Schreib uns oder ruf an.": [
+  "As a member, you'll be a long-term supporter of the club. Write to us or give us a call.",
+  "Üye olarak, kulübün uzun vadeli bir destekçisi olacaksınız. Bize yazın veya bizi arayın.",
+  "بصفتك عضواً، ستكون داعماً للنادي على المدى الطويل. راسلنا أو اتصل بنا.",
+  "Jako członek, będziesz wspierał klub na stałe. Napisz do nas lub zadzwoń.",
+  "Став членом клуба, вы станете его долгосрочным сторонником. Напишите нам или позвоните."
+ ],
+ "Welche Sachspenden braucht ihr?": [
+  "What kind of donations do you need?",
+  "Ne tür bağışlara ihtiyacınız var?",
+  "ما نوع التبرعات التي تحتاجونها؟",
+  "Jakiego rodzaju darowizn potrzebujesz?",
+  "Какие виды пожертвований вам нужны?"
+ ],
+ "Kann unsere Firma helfen?": [
+  "Can our company help?",
+  "Şirketimiz yardımcı olabilir mi?",
+  "هل يمكن لشركتنا أن تساعد؟",
+  "Czy nasza firma może pomóc?",
+  "Может ли наша компания помочь?"
+ ],
+ "Ja. Ihr könnt Kosten übernehmen oder eine Sammelbox aufstellen.": [
+  "Yes. You can cover the costs or set up a collection box.",
+  "Evet. Masrafları karşılayabilir veya bir bağış kutusu kurabilirsiniz.",
+  "نعم. يمكنك تغطية التكاليف أو وضع صندوق تبرعات.",
+  "Tak. Możesz pokryć koszty lub wystawić puszkę na datki.",
+  "Да. Вы можете покрыть расходы или установить ящик для пожертвований."
+ ],
+ "Wann ist Freilauf?": [
+  "When is off-leash time?",
+  "Tasmasız gezme zamanı ne zaman?",
+  "متى يحين وقت إطلاق سراح الحيوانات من المقود؟",
+  "Kiedy jest pora na bezsmycz?",
+  "Когда можно гулять без поводка?"
+ ],
+ "Du bist mit und ohne Hund willkommen. Die Fläche ist rund 2.000 m² groß und sicher eingezäunt.": [
+  "You are welcome with or without a dog. The area is approximately 2,000 m² and securely fenced.",
+  "Köpeğinizle veya köpeksiz olarak gelebilirsiniz. Alan yaklaşık 2.000 m² olup güvenli bir şekilde çitlerle çevrilidir.",
+  "أهلاً وسهلاً بكم سواء كنتم برفقة كلب أم لا. تبلغ مساحة المكان حوالي 2000 متر مربع وهو مسوّر بشكل آمن.",
+  "Zapraszamy z psem lub bez. Teren ma powierzchnię około 2000 m² i jest bezpiecznie ogrodzony.",
+  "Вы можете приехать с собакой или без. Площадь площадки составляет приблизительно 2000 м² и надежно огорожена."
+ ],
+ "Welche Veranstaltungen gibt es?": [
+  "What events are there?",
+  "Ne tür etkinlikler var?",
+  "ما هي الفعاليات الموجودة؟",
+  "Jakie wydarzenia się odbędą?",
+  "Какие мероприятия состоятся?"
+ ],
+ "Das steht als Nächstes an:": [
+  "This is what's next:",
+  "Sırada ne var:",
+  "وهذا ما سيحدث لاحقاً:",
+  "Oto co będzie dalej:",
+  "Вот что будет дальше:"
+ ],
+ "Wer passt auf meinen Hund auf?": [
+  "Who will look after my dog?",
+  "Köpeğime kim bakacak?",
+  "من سيعتني بكلبي؟",
+  "Kto zaopiekuje się moim psem?",
+  "Кто позаботится о моей собаке?"
+ ],
+ "In der Hilfe-Börse helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.": [
+  "In the help exchange, local dog owners help each other without payment.",
+  "Yardımlaşma platformunda, yerel köpek sahipleri birbirlerine karşılıksız olarak yardımcı oluyorlar.",
+  "في عملية تبادل المساعدة، يساعد أصحاب الكلاب المحليون بعضهم بعضاً دون مقابل.",
+  "W ramach wymiany pomocy lokalni właściciele psów pomagają sobie nawzajem bez wynagrodzenia.",
+  "В рамках программы обмена помощью местные владельцы собак помогают друг другу бесплатно."
+ ],
+ "Mein Hund braucht dringend Hilfe": [
+  "My dog ​​urgently needs help.",
+  "Köpeğimin acilen yardıma ihtiyacı var.",
+  "كلبي بحاجة ماسة للمساعدة.",
+  "Mój pies pilnie potrzebuje pomocy.",
+  "Моей собаке срочно нужна помощь."
+ ],
+ "Ruf uns an, Tag und Nacht. Ist der Hund verletzt oder krank, ruf zuerst eine Tierarztpraxis oder Tierklinik an.": [
+  "Call us day or night. If your dog is injured or sick, call a veterinary practice or animal hospital first.",
+  "Bizi gece gündüz arayabilirsiniz. Köpeğiniz yaralanmış veya hastaysa, öncelikle bir veteriner kliniği veya hayvan hastanesini arayın.",
+  "اتصل بنا ليلاً أو نهاراً. إذا كان كلبك مصاباً أو مريضاً، فاتصل أولاً بعيادة بيطرية أو مستشفى للحيوانات.",
+  "Zadzwoń do nas o każdej porze dnia i nocy. Jeśli Twój pies jest ranny lub chory, najpierw zadzwoń do gabinetu weterynaryjnego lub lecznicy dla zwierząt.",
+  "Звоните нам в любое время суток. Если ваша собака травмирована или больна, сначала позвоните в ветеринарную клинику или ветеринарную больницу."
+ ],
+ "Ich habe einen Hund gefunden": [
+  "I found a dog",
+  "Bir köpek buldum.",
+  "لقد وجدت كلباً",
+  "Znalazłem psa",
+  "Я нашла собаку"
+ ],
+ "Ruf uns an. Melde den Hund bitte auch bei der Stadt oder Gemeinde, vielleicht wird er schon gesucht.": [
+  "Give us a call. Please also register the dog with the city or municipality; they might already be looking for him.",
+  "Bizi arayın. Lütfen köpeğinizi belediyeye de kaydettirin; belki de onu arıyorlardır.",
+  "اتصل بنا. يرجى أيضاً تسجيل الكلب لدى البلدية أو المدينة؛ فقد يكونون يبحثون عنه بالفعل.",
+  "Zadzwoń do nas. Prosimy również o zarejestrowanie psa w urzędzie miasta lub gminy; być może już go szukają.",
+  "Позвоните нам. Пожалуйста, также зарегистрируйте собаку в городе или муниципалитете; возможно, они уже ищут её."
+ ],
+ "Mein Hund ist weg": [
+  "My dog ​​is gone",
+  "Köpeğim kayboldu",
+  "كلبي قد رحل",
+  "Mój pies zniknął",
+  "Моей собаки больше нет."
+ ],
+ "Ruf uns an. Melde ihn auch bei der Stadt oder Gemeinde, bei Tierheimen in der Nähe und bei dem Haustierregister, in dem er eingetragen ist.": [
+  "Call us. Also, report him to the city or municipality, to nearby animal shelters, and to the pet registry where he is registered.",
+  "Bizi arayın. Ayrıca, onu belediyeye, yakındaki hayvan barınaklarına ve kayıtlı olduğu evcil hayvan kayıt kuruluşuna bildirin.",
+  "اتصل بنا. كما يجب عليك إبلاغ البلدية أو المدينة، وملاجئ الحيوانات القريبة، وسجل الحيوانات الأليفة المسجل فيه.",
+  "Zadzwoń do nas. Zgłoś go również do urzędu miasta lub gminy, do pobliskich schronisk dla zwierząt oraz do rejestru zwierząt, w którym jest zarejestrowany.",
+  "Позвоните нам. Также сообщите о нем в городскую или муниципальную администрацию, в ближайшие приюты для животных и в реестр домашних животных, где он зарегистрирован."
+ ],
+ "Wer steckt hinter dem Verein?": [
+  "Who is behind the club?",
+  "Kulübün arkasında kim var?",
+  "من يقف وراء النادي؟",
+  "Kto stoi za klubem?",
+  "Кто стоит за этим клубом?"
+ ],
+ "Petra Sakar hat Dog Rescue 2018 mit einem kleinen Team gegründet. Belinda Grassi ist 1. Vorsitzende.": [
+  "Petra Sakar founded Dog Rescue in 2018 with a small team. Belinda Grassi is the chairwoman.",
+  "Petra Sakar, 2018 yılında küçük bir ekiple Dog Rescue'yu kurdu. Belinda Grassi ise yönetim kurulu başkanıdır.",
+  "أسست بيترا ساكار منظمة إنقاذ الكلاب في عام 2018 مع فريق صغير. وتشغل بيليندا غراسي منصب رئيسة مجلس الإدارة.",
+  "Petra Sakar założyła Dog Rescue w 2018 roku z małym zespołem. Belinda Grassi jest przewodniczącą.",
+  "Петра Сакар основала организацию Dog Rescue в 2018 году с небольшой командой. Белинда Грасси является председателем этой организации."
+ ],
+ "Ist der Verein gemeinnützig?": [
+  "Is the association a non-profit organization?",
+  "Dernek kâr amacı gütmeyen bir kuruluş mu?",
+  "هل الجمعية منظمة غير ربحية؟",
+  "Czy stowarzyszenie jest organizacją non-profit?",
+  "Является ли ассоциация некоммерческой организацией?"
+ ],
+ "Ja, der Verein ist als gemeinnützig anerkannt.": [
+  "Yes, the association is recognized as a non-profit organization.",
+  "Evet, dernek kar amacı gütmeyen bir kuruluş olarak tanınmaktadır.",
+  "نعم، الجمعية معترف بها كمنظمة غير ربحية.",
+  "Tak, stowarzyszenie jest organizacją non-profit.",
+  "Да, ассоциация признана некоммерческой организацией."
+ ],
+ "Was macht ihr in Rumänien?": [
+  "What are you doing in Romania?",
+  "Romanya'da ne yapıyorsunuz?",
+  "ماذا تفعل في رومانيا؟",
+  "Co robisz w Rumunii?",
+  "Что вы делаете в Румынии?"
+ ],
+ "Unsere Tierschützerin Cristina versorgt Hunde vor Ort. Gemeinsam mit Tierärzten organisieren wir Kastrationen, damit weniger Welpen auf der Straße landen.": [
+  "Our animal rights activist Cristina cares for dogs on site. Together with veterinarians, we organize neutering so that fewer puppies end up on the streets.",
+  "Hayvan hakları aktivistimiz Cristina, tesisimizdeki köpeklerle ilgileniyor. Veteriner hekimlerle birlikte, daha az yavru köpeğin sokaklara düşmesi için kısırlaştırma çalışmaları düzenliyoruz.",
+  "تتولى الناشطة في مجال حقوق الحيوان، كريستينا، رعاية الكلاب في الموقع. وبالتعاون مع الأطباء البيطريين، ننظم عمليات تعقيم الكلاب للحد من عدد الجراء التي ينتهي بها المطاف في الشوارع.",
+  "Nasza aktywistka na rzecz praw zwierząt, Cristina, opiekuje się psami na miejscu. Wspólnie z weterynarzami organizujemy kastrację i sterylizację, aby mniej szczeniąt trafiało na ulice.",
+  "Наша активистка по защите прав животных Кристина ухаживает за собаками на месте. Вместе с ветеринарами мы организуем стерилизацию, чтобы меньше щенков оказывалось на улице."
+ ],
+ "Bietet ihr Hundetraining an?": [
+  "Do you offer dog training?",
+  "Köpek eğitimi hizmeti veriyor musunuz?",
+  "هل تقدمون خدمات تدريب الكلاب؟",
+  "Czy oferujecie szkolenie psów?",
+  "Вы предлагаете услуги по дрессировке собак?"
+ ],
+ "Wie erreiche ich euch?": [
+  "How can I reach you?",
+  "Size nasıl ulaşabilirim?",
+  "كيف يمكنني التواصل معك؟",
+  "Jak mogę się z Tobą skontaktować?",
+  "Как с вами связаться?"
+ ],
+ "Ruf an oder schreib uns. Wir arbeiten ehrenamtlich und melden uns, so schnell wir können.": [
+  "Call or write to us. We work on a voluntary basis and will get back to you as soon as we can.",
+  "Bizi arayın veya yazın. Gönüllü olarak çalışıyoruz ve en kısa sürede size geri döneceğiz.",
+  "اتصل بنا أو راسلنا. نحن نعمل على أساس تطوعي وسنرد عليك في أقرب وقت ممكن.",
+  "Zadzwoń lub napisz do nas. Pracujemy na zasadzie wolontariatu i skontaktujemy się z Tobą najszybciej, jak to możliwe.",
+  "Позвоните или напишите нам. Мы работаем на добровольной основе и свяжемся с вами, как только сможем."
+ ],
+ "Wo seid ihr?": [
+  "Where are you?",
+  "Neredesin?",
+  "أين أنت؟",
+  "Gdzie jesteś?",
+  "Где ты?"
+ ],
+ "Der Verein sitzt in Sehnde bei Hannover.": [
+  "The club is based in Sehnde near Hanover.",
+  "Kulüp Hannover yakınlarındaki Sehnde'de bulunuyor.",
+  "يقع مقر النادي في Sehnde بالقرب من هانوفر.",
+  "Siedziba klubu mieści się w Sehnde niedaleko Hanoweru.",
+  "Клуб базируется в Зенде недалеко от Ганновера."
  ]
 }
