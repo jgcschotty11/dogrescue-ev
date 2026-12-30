@@ -445,7 +445,7 @@
   },
   {
    "Stelle": "Hilfe 1 Text",
-   "Text": "Einmalig oder monatlich, ab einem kleinen Betrag.",
+   "Text": "Schon ein kleiner Betrag hilft.",
    "Seite": "Helfen: Überblick",
    "Wo": "Pinke Kachel Spenden, Text"
   },
@@ -1018,6 +1018,24 @@
    "Text": "Dazu habe ich noch keine Antwort. Ruf an oder schreib uns.",
    "Seite": "Alle Seiten",
    "Wo": "Helfer, wenn er keine Antwort findet"
+  },
+  {
+   "Stelle": "Hilfe 7 Titel",
+   "Text": "Pfotenfreund werden",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Blaue Kachel Pfotenfreund, Titel (nur wenn Mitgliedschaft ausgeschaltet ist)"
+  },
+  {
+   "Stelle": "Hilfe 7 Text",
+   "Text": "Du spendest jeden Monat oder einmal im Jahr.",
+   "Seite": "Helfen: Überblick",
+   "Wo": "Blaue Kachel Pfotenfreund, Text"
+  },
+  {
+   "Stelle": "Spenden Pfotenfreund",
+   "Text": "Damit bist du Pfotenfreund. Du kannst jederzeit aufhören.",
+   "Seite": "Helfen: Spenden (auch Startseite)",
+   "Wo": "Unter dem Betrag, wenn Monatlich oder Jährlich gewählt ist"
   }
  ],
  "Hunde": [
@@ -5030,7 +5048,7 @@
   },
   {
    "Frage": "Wie kann ich spenden?",
-   "Antwort": "Per Überweisung oder über PayPal, einmalig oder monatlich. Auf der Seite Spenden findest du alles dazu.",
+   "Antwort": "Per Überweisung oder über PayPal, einmalig, monatlich oder jährlich. Auf der Seite Spenden findest du alles dazu.",
    "Stichwörter": "Geld, spenden, Spende",
    "Knopf führt zu": "Spenden",
    "Dazu zeigen": "",
@@ -5551,9 +5569,9 @@
    "Sichtbar": "ja"
   },
   {
-   "Frage": "Kann ich jeden Monat spenden?",
-   "Antwort": "Ja. Wähl auf der Seite Spenden Monatlich aus und richte bei deiner Bank einen Dauerauftrag ein.",
-   "Stichwörter": "monatlich, Dauerauftrag, regelmäßig",
+   "Frage": "Kann ich jeden Monat oder jedes Jahr spenden?",
+   "Antwort": "Ja, als Pfotenfreund. Wähl auf der Seite Spenden Monatlich oder Jährlich aus und richte bei deiner Bank einen Dauerauftrag ein.",
+   "Stichwörter": "monatlich, jährlich, Dauerauftrag, regelmäßig",
    "Knopf führt zu": "Spenden",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
@@ -5852,6 +5870,15 @@
    "Antwort": "Dein Hund sollte sich mit Hunden und Menschen vertragen. Er braucht eine Haftpflichtversicherung und sollte geimpft, entwurmt und ohne Flöhe sein. Läufige Hündinnen können nicht mitmachen, unkastrierte Rüden nur bis 18 Monate oder mit Hormonchip. Bist du unsicher, ob es klappt? Komm trotzdem, wir helfen dir.",
    "Stichwörter": "läufig, unkastriert, Rüde, Hündin, Welpen Freilauf, unverträglich, Impfung Freilauf",
    "Knopf führt zu": "Freilauf und Termine",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was ist ein Pfotenfreund?",
+   "Antwort": "Pfotenfreunde spenden regelmäßig, jeden Monat oder einmal im Jahr. Du bestimmst den Betrag und kannst jederzeit aufhören. Eine Mitgliedschaft im Verein ist das nicht.",
+   "Stichwörter": "Pfotenfreunde, Mitglied, Mitgliedschaft, Mitgliedsbeitrag, Förderer, regelmäßig spenden",
+   "Knopf führt zu": "Spenden",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"

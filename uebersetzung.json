@@ -20,6 +20,13 @@
   "Wybierz to, co pasuje do Twojego życia.",
   "Выберите то, что подходит именно вам."
  ],
+ "Schon ein kleiner Betrag hilft.": [
+  "Even a small amount helps.",
+  "Az miktarı bile faydalıdır.",
+  "حتى الكمية الصغيرة تُفيد.",
+  "Nawet niewielka ilość pomaga.",
+  "Даже небольшая сумма поможет."
+ ],
  "Ihr übernehmt Kosten oder sammelt im Laden und im Büro.": [
   "You cover the costs or collect donations in the store and office.",
   "Mağaza ve ofiste masrafları siz karşılıyorsunuz veya bağış topluyorsunuz.",
@@ -237,6 +244,27 @@
   "Nie mam jeszcze odpowiedzi na to pytanie. Zadzwoń lub napisz do nas.",
   "У меня пока нет ответа на этот вопрос. Позвоните или напишите нам."
  ],
+ "Pfotenfreund werden": [
+  "Become a paw friend",
+  "Pati dostu olun",
+  "كن صديقًا للأقدام",
+  "Zostań przyjacielem łapy",
+  "Станьте другом-лапой"
+ ],
+ "Du spendest jeden Monat oder einmal im Jahr.": [
+  "You donate every month or once a year.",
+  "İster her ay, ister yılda bir kez bağış yapabilirsiniz.",
+  "تتبرع شهرياً أو مرة واحدة في السنة.",
+  "Możesz dokonać darowizny co miesiąc lub raz w roku.",
+  "Вы можете делать пожертвования ежемесячно или раз в год."
+ ],
+ "Damit bist du Pfotenfreund. Du kannst jederzeit aufhören.": [
+  "That makes you a paw-friendly pet. You can stop anytime.",
+  "Bu da sizi pati dostu bir evcil hayvan yapar. İstediğiniz zaman durabilirsiniz.",
+  "هذا يجعلك حيوانًا أليفًا لطيفًا على الأقدام. يمكنك التوقف في أي وقت.",
+  "To czyni cię przyjaznym dla łap zwierzakiem. Możesz przestać w każdej chwili.",
+  "Это делает вас питомцем, дружелюбным к лапам. Вы можете прекратить общение в любой момент."
+ ],
  "Ich arbeite zu Hause und nehme deinen Hund gern mit auf unsere Runde. Vielleicht passt du dafür im Urlaub auf meinen auf.": [
   "I work from home and would be happy to take your dog with me on our walk. Perhaps you could look after mine while I'm on holiday.",
   "Evden çalışıyorum ve köpeğinizi yürüyüşe benimle birlikte getirmekten mutluluk duyarım. Belki siz de ben tatildeyken benim köpeğime bakabilirsiniz.",
@@ -412,12 +440,12 @@
   "Jak mogę przekazać darowiznę?",
   "Как я могу сделать пожертвование?"
  ],
- "Per Überweisung oder über PayPal, einmalig oder monatlich. Auf der Seite Spenden findest du alles dazu.": [
-  "You can donate via bank transfer or PayPal, once or monthly. You'll find all the details on the Donate page.",
-  "İster tek seferlik ister aylık olarak banka havalesi veya PayPal aracılığıyla bağış yapabilirsiniz. Tüm detayları Bağış sayfasında bulabilirsiniz.",
-  "يمكنكم التبرع عبر التحويل المصرفي أو باي بال، لمرة واحدة أو شهرياً. ستجدون جميع التفاصيل على صفحة التبرع.",
-  "Możesz przekazać darowiznę przelewem bankowym lub przez PayPal, jednorazowo lub co miesiąc. Wszystkie szczegóły znajdziesz na stronie „Darowizny”.",
-  "Вы можете сделать пожертвование банковским переводом или через PayPal, разово или ежемесячно. Все подробности вы найдете на странице «Пожертвования»."
+ "Per Überweisung oder über PayPal, einmalig, monatlich oder jährlich. Auf der Seite Spenden findest du alles dazu.": [
+  "Donate via bank transfer or PayPal, one-time, monthly, or annually. You can find all the details on the Donations page.",
+  "Banka havalesi veya PayPal aracılığıyla tek seferlik, aylık veya yıllık bağış yapabilirsiniz. Tüm detayları Bağışlar sayfasında bulabilirsiniz.",
+  "تبرع عبر التحويل المصرفي أو باي بال، لمرة واحدة، أو شهرياً، أو سنوياً. تجد جميع التفاصيل على صفحة التبرعات.",
+  "Przekaż darowiznę przelewem bankowym lub przez PayPal, jednorazowo, co miesiąc lub co rok. Szczegóły znajdziesz na stronie „Darowizny”.",
+  "Пожертвования можно сделать банковским переводом или через PayPal — разово, ежемесячно или ежегодно. Все подробности вы найдете на странице «Пожертвования»."
  ],
  "Geld, spenden, Spende": [
   "money, donate, donation",
@@ -1609,26 +1637,26 @@
   "Ile przekazać, kwota, 10 euro, 50 euro",
   "Сколько пожертвовать, сумма, 10 евро, 50 евро"
  ],
- "Kann ich jeden Monat spenden?": [
-  "Can I donate every month?",
-  "Her ay bağış yapabilir miyim?",
-  "هل يمكنني التبرع شهرياً؟",
-  "Czy mogę przekazywać darowizny co miesiąc?",
-  "Могу ли я делать пожертвования каждый месяц?"
+ "Kann ich jeden Monat oder jedes Jahr spenden?": [
+  "Can I donate every month or every year?",
+  "Her ay veya her yıl bağış yapabilir miyim?",
+  "هل يمكنني التبرع شهرياً أو سنوياً؟",
+  "Czy mogę przekazywać darowizny co miesiąc lub co rok?",
+  "Могу ли я делать пожертвования ежемесячно или ежегодно?"
  ],
- "Ja. Wähl auf der Seite Spenden Monatlich aus und richte bei deiner Bank einen Dauerauftrag ein.": [
-  "Yes. On the page, select \"Monthly donations\" and set up a standing order with your bank.",
-  "Evet. Sayfada \"Aylık bağışlar\"ı seçin ve bankanız aracılığıyla düzenli ödeme talimatı verin.",
-  "نعم. في الصفحة، حدد \"التبرعات الشهرية\" وقم بإعداد أمر دفع دائم مع البنك الذي تتعامل معه.",
-  "Tak. Na stronie wybierz „Darowizny miesięczne” i ustaw zlecenie stałe w swoim banku.",
-  "Да. На странице выберите «Ежемесячные пожертвования» и настройте автоматическое перечисление средств через свой банк."
+ "Ja, als Pfotenfreund. Wähl auf der Seite Spenden Monatlich oder Jährlich aus und richte bei deiner Bank einen Dauerauftrag ein.": [
+  "Yes, as a Paw Lover. On the donation page, select Monthly or Annual and set up a standing order with your bank.",
+  "Evet, bir Pati Sever olarak. Bağış sayfasında Aylık veya Yıllık seçeneğini belirleyin ve bankanızla düzenli ödeme talimatı verin.",
+  "نعم، بصفتك من محبي الحيوانات الأليفة. في صفحة التبرعات، اختر التبرع الشهري أو السنوي وقم بإعداد أمر دفع دائم مع البنك الذي تتعامل معه.",
+  "Tak, jako Miłośnik Psów. Na stronie darowizn wybierz opcję Miesięczna lub Roczna i ustaw zlecenie stałe w swoim banku.",
+  "Да, как любитель собак. На странице пожертвований выберите «Ежемесячно» или «Ежегодно» и настройте автоматическое перечисление средств через свой банк."
  ],
- "monatlich, Dauerauftrag, regelmäßig": [
-  "monthly, standing order, regular",
-  "aylık, otomatik ödeme, düzenli",
-  "شهريًا، أمر دفع دائم، منتظم",
-  "miesięczny, zlecenie stałe, regularny",
-  "ежемесячно, постоянное поручение, регулярно"
+ "monatlich, jährlich, Dauerauftrag, regelmäßig": [
+  "monthly, annually, standing order, regularly",
+  "aylık, yıllık, otomatik ödeme talimatı, düzenli olarak",
+  "شهريًا، سنويًا، أمر دفع دائم، بانتظام",
+  "miesięcznie, rocznie, zlecenie stałe, regularnie",
+  "ежемесячно, ежегодно, постоянное платежное поручение, регулярно"
  ],
  "Wie spende ich mit PayPal?": [
   "How do I donate with PayPal?",
@@ -2322,5 +2350,26 @@
   "في فترة الشبق، غير مخصي، كلب ذكر، كلبة أنثى، جراء، بدون مقود، غير متوافق مع الكلاب الأخرى، مطعم، بدون مقود",
   "w rui, niekastrowany, pies, suka, szczenięta, bez smyczy, niezgodny z innymi psami, zaszczepiony, bez smyczy",
   "в течке, некастрированный, кобель, сука, щенки, без поводка, несовместим с другими собаками, вакцинированный, без поводка"
+ ],
+ "Was ist ein Pfotenfreund?": [
+  "What is a paw friend?",
+  "Pati dostu nedir?",
+  "ما هو الصديق ذو الكف؟",
+  "Czym jest przyjaciel łapy?",
+  "Что такое «друг лап»?"
+ ],
+ "Pfotenfreunde spenden regelmäßig, jeden Monat oder einmal im Jahr. Du bestimmst den Betrag und kannst jederzeit aufhören. Eine Mitgliedschaft im Verein ist das nicht.": [
+  "Paw Friends donate regularly, every month or once a year. You decide the amount and can stop at any time. This is not a membership in the association.",
+  "Paw Friends düzenli olarak, her ay veya yılda bir kez bağışta bulunur. Miktarı siz belirlersiniz ve istediğiniz zaman durdurabilirsiniz. Bu, derneğe üyelik anlamına gelmez.",
+  "يتبرع أصدقاء باو بانتظام، شهرياً أو سنوياً. أنت تحدد المبلغ ويمكنك التوقف في أي وقت. هذا ليس اشتراكاً في الجمعية.",
+  "Paw Friends przekazuje darowizny regularnie, co miesiąc lub raz w roku. Sam decydujesz o kwocie i możesz zrezygnować w dowolnym momencie. Nie jest to członkostwo w stowarzyszeniu.",
+  "Организация Paw Friends вносит пожертвования регулярно, ежемесячно или раз в год. Вы сами определяете сумму и можете прекратить пожертвования в любое время. Это не является членством в ассоциации."
+ ],
+ "Pfotenfreunde, Mitglied, Mitgliedschaft, Mitgliedsbeitrag, Förderer, regelmäßig spenden": [
+  "Paw Friends, member, membership, membership fee, supporter, regular donations",
+  "Paw Friends, üye, üyelik, üyelik ücreti, destekçi, düzenli bağışlar",
+  "أصدقاء المخالب، عضو، عضوية، رسوم العضوية، داعم، تبرعات منتظمة",
+  "Paw Friends, członek, członkostwo, składka członkowska, darczyńca, regularne darowizny",
+  "«Друзья лап», участник, членство, членский взнос, сторонник, регулярные пожертвования"
  ]
 }
