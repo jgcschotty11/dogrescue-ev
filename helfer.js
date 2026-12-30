@@ -30,7 +30,7 @@ window.helfer = H => {
     wann: [.3, /\bwann|uhrzeit|oeffnungszeit|\bwhen|what time|opening|ne zaman|saat|متي|موعد|مواعيد|kiedy|godzin|когда|во сколько|время/],
     termine: [1, /termin|veranstalt|\bfest\b|sommerfest|event|etkinlik|فعالي|wydarze|мероприят|событи/],
     betreuung: [1.2, /aufpass|passt auf|auf meinen hund|betreu|urlaub|gassi|krankenhaus|hundesitt|boerse|dog ?sit|look after|take care of my|vacation|holiday|hastane|tatil|kopegime (?:kim )?bak|اجازه|يعتني|مستشفي|opiek[aeiu] (?:nad )?(?:moi|psem)|zaopiekow|wakacj|urlop|szpital|присмотр|отпуск|больниц/],
-    notfall: [1.5, /notfall|dringend|verletzt|blutet|\bnot\b|misshandel|gequael|emergency|urgent|injured|poison|abus|acil|yarali|zehir|طوارئ|عاجل|مصاب|جريح|تسمم|nagly|pilne|rann|zatru|экстрен|срочн|ранен|отрав/],
+    notfall: [1.5, /notfall|dringend|verletzt|blutet|\bin not\b|misshandel|gequael|emergency|urgent|injured|poison|abus|acil|yarali|zehir|طوارئ|عاجل|مصاب|جريح|تسمم|nagly|pilne|rann|zatru|экстрен|срочн|ранен|отрав/],
     gift: [1.6, /gefressen|giftkoeder|vergift|verschluckt|ate (?:some |a )?(?:choc|grape|poison)|eaten|swallow|yedi|zehir|اكل |ابتلع|تسمم|zjadl|polkn|zatru|съел|проглот|отрав/],
     gefunden: [1.6, /hund gefunden|hund zugelaufen|zugelaufen|streun|found a dog|found dog|stray|kopek buldum|sokak kopeg|basibos|وجدت كلب|كلب ضال|ضال|znalaz\w+ (?:sie )?psa|bezdomn|bezpan|нашел соб|нашла соб|нашли соб|бездомн|бродяч/],
     weg: [1.6, /hund (?:ist )?(?:weg|entlauf|verschwund|vermisst)|entlaufen|weggelaufen|vermiss|lost my dog|dog is missing|ran away|missing dog|kopegim (?:kayip|kayb|kact)|kayip kopek|kaybol|فقدت كلب|ضاع كلب|كلبي ضاع|كلبي مفقود|zgubil|zaginal|uciekl|uciek|потерял|пропал|убежал/],
@@ -39,6 +39,9 @@ window.helfer = H => {
     rumaenien: [1.2, /rumaen|cristina|ausland|strassenhund|romania|abroad|romanya|رومانيا|rumun|румын/],
     kontakt: [1, /kontakt|erreich|telefon|anruf|e mail|email|schreib|nummer|contact|phone|\bcall|iletisim|telefon|ulas|اتصال|هاتف|رقم|تواصل|zadzwon|kontakt|связат|телефон|позвон|контакт/],
     wo: [.6, /wo seid ihr|wo ist|wo findet|adresse|anfahrt|standort|where is|where are you|address|location|nerede|adres|اين انتم|اين يقع|عنوان|gdzie jest|gdzie|\badres|где вы|где наход|адрес/],
+    hundesteuer: [2.2, /hundesteuer|steuer fuer (?:den |einen |meinen )?hund|dog tax|dog licen[cs]e fee|kopek vergi|ضريبه الكلاب|ضريبه الكلب|podat\w* od ps|налог\w* на собак/],
+    stubenrein: [2.4, /stubenrein|house ?train|housebr|house ?broken|tuvalet egit|potty|czystosci|приучить к туалет|تدريب الكلب علي (?:الحمام|المرحاض)/],
+    fressen: [1.3, /nicht (?:fressen|essen)|nicht fuettern|not eat|cannot eat|can t eat|toxic|giftig|ne yiyemez|yememeli|لا (?:ياكل|يجب ان ياكل)|nie moze jesc|нельзя есть|ядовит/],
     training: [1.2, /hundetrain|hundeschul|erziehung|trainer|training|egitim|تدريب|szkol|treser|дрессир|тренир/],
     gemein: [1.2, /gemeinnuetz|serioes|anerkannt|charity|non ?profit|registered|hayir kurum|kar amac|خيري|غير ربحي|pozytku|charytat|благотвор|некоммерч/],
     geschichte: [1, /geschichten|erfahrungsbericht|interview|video|stories|hikaye|قصص|histori|истори/]
