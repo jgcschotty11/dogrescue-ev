@@ -489,12 +489,12 @@
   "Dajesz psu tymczasowy dom, dopóki nie znajdzie się jego stała rodzina. Napisz do nas lub zadzwoń. Wspólnie pomożemy Ci znaleźć psa idealnego dla Ciebie.",
   "Вы предоставляете собаке временный дом, пока не найдется ее постоянная семья. Напишите нам или позвоните. Затем мы вместе найдем собаку, которая вам подойдет."
  ],
- "Pflegehund, Pflegefamilie, zeitweise aufnehmen": [
-  "Foster dog, foster family, temporary placement",
-  "Geçici bakım köpeği, geçici aile, geçici yerleştirme",
-  "كلب تحت الرعاية، عائلة حاضنة، إقامة مؤقتة",
-  "Pies zastępczy, rodzina zastępcza, tymczasowe umieszczenie",
-  "Приемная собака, приемная семья, временное размещение"
+ "Pflegestelle werden, Pflegestelle, Pflegehund, Pflegefamilie, zeitweise aufnehmen": [
+  "Become a foster home, foster home, foster dog, foster family, take in temporarily",
+  "Geçici yuva olmak, geçici bakım evi kurmak, geçici köpek sahiplenmek, geçici aile olmak, geçici olarak hayvan almak",
+  "كن عائلة حاضنة، أو بيتًا حاضنًا، أو كلبًا حاضنًا، أو عائلة حاضنة، أو استقبل مؤقتًا",
+  "Zostań domem tymczasowym, domem zastępczym, psem zastępczym, rodziną zastępczą, przyjmij tymczasowo",
+  "Станьте приемной семьей, приемной семьей, временным опекуном для собаки или собаки."
  ],
  "Wie werde ich Mitglied?": [
   "How do I become a member?",
@@ -1735,12 +1735,12 @@
   "Daj nam znać wcześniej, to możemy to omówić.",
   "Сообщите нам заранее, тогда мы сможем это обсудить."
  ],
- "Pflegestelle verliebt, Pflegehund adoptieren": [
-  "Foster home in love, adopt a foster dog",
-  "Sevgi dolu bir yuva, bir koruyucu köpeği sahiplenin.",
-  "منزل رعاية مليء بالحب، تبنى كلبًا مؤقتًا",
-  "Dom tymczasowy w miłości, adoptuj psa",
-  "Найдите любящую приемную семью, возьмите собаку из приюта."
+ "Pflegehund behalten, Pflegestelle verliebt": [
+  "Keep foster dog, foster home falls in love",
+  "Geçici bakım altındaki köpek sahiplenilir, geçici bakım evi ona aşık olur.",
+  "احتفظ بالكلب الذي ترعاه، وسيقع المنزل الذي ترعاه في حبه.",
+  "Zatrzymaj psa, dom tymczasowy się zakocha",
+  "Оставьте приемную собаку у себя, приемная семья влюбится в нее."
  ],
  "Kann ich Pflegestelle sein, wenn ich schon einen Hund habe?": [
   "Can I be a foster carer if I already have a dog?",
