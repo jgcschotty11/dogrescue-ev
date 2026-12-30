@@ -64,7 +64,7 @@
   const start = () => `<section class="oben"><div class="w zwei"><div><h1>${T('Börse Überschrift')}</h1><p class="gross">${T('Börse Text')}</p><p><a class="b p" href="#neu">Eintrag aufgeben</a></p><label for="ort">PLZ oder Ort</label><div class="ortf"><input id="ort" autocomplete="off" inputmode="search" placeholder="31319 oder Sehnde" value="${e(geo.q)}"><div id="vor" hidden></div></div><div class="ch" role="group" aria-label="Umkreis">${[5, 10, 50, 100].map(k => `<button data-km="${k}" aria-pressed="${k === geo.km}">${k} km</button>`).join('')}</div><p id="summe" role="status"></p></div><div class="karte" aria-hidden="true"><canvas></canvas><div></div></div></div></section>
     <section class="w"><h2>Einträge</h2><div class="ch" role="group" aria-label="Art der Einträge">${[['Alle', 'Alle'], ['Suche', 'Sucht Hilfe'], ['Biete', 'Bietet Hilfe']].map(([k, t]) => `<button data-art="${k}" aria-pressed="${k === art}">${t}</button>`).join('')}</div><label for="wort">Nach Stichwort suchen</label><input id="wort" type="search" placeholder="zum Beispiel Urlaub" value="${e(wort)}"><div id="liste"></div><p class="klein">${T('Börse Fußnote')}</p></section>
     <section class="w"><div class="regel"><h2>${T('Börse Regel Titel')}</h2><p class="gross">${T('Börse Regel Text')}</p></div><div class="sich"><h2>${T('Börse Sicherheit Titel')}</h2><p class="gross">${T('Börse Sicherheit Text')}</p><ul>${T('Börse Sicherheit Punkte').split(/;(?=\s|$)/).filter(x => x.trim()).map(x => `<li>${x.trim()}</li>`).join('')}</ul></div><p class="gross"><b>Wofür ist das?</b> ${T('Börse Hinweis')}</p></section>`;
-  const kopf = t => `<section class="oben schmal"><div class="w"><h1>${t}</h1></div></section>`;
+  const kopf = t => `<section class="oben schmal"><div class="w"><h1>${t}</h1>${an() ? '<p><a href="#">Zu den Einträgen</a></p>' : ''}</div></section>`;
   const impressum = () => kopf('Impressum') + `<section class="w"><p><b>${T('Impressum Name')}</b><br>${T('Impressum Adresse')}</p><p>${[S('E-Mail') || 'info@dogrescue.de', S('Telefon')].filter(Boolean).map(e).join('<br>')}</p>${['Impressum Vorstand', 'Impressum Register', 'Impressum Hinweis'].map(k => T(k) && `<p>${T(k)}</p>`).join('')}<p>Postleitzahlen und Orte: <a href="https://www.geonames.org/">GeoNames</a>, Lizenz CC BY 4.0</p></section>`;
   function seite() {
     const h = location.hash.slice(1), m = /^(neu|antwort|eintrag|bestaetigen|gespraech)(?:=([\w-]+))?$/.exec(h); V = null; cancelAnimationFrame(raf);
@@ -104,7 +104,7 @@
   Promise.all([hol(BOERSE_DATEN + frisch, 'json').catch(() => ({})), Promise.race([spr, new Promise(k => setTimeout(k, 7000))])]).then(([d]) => {
     D = d;
     document.documentElement.dataset.design = (/[?&]design=(\w+)/.exec(location.search)?.[1] || S('Design')).toLowerCase();
-    document.querySelector('[data-web]').href = web();
+    document.querySelectorAll('[data-web]').forEach(a => { a.href = web(); });
     fuss(); seite();
   });
 })();

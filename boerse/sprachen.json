@@ -1,6 +1,5 @@
 {
 "Nachbarschaftshilfe | Dog Rescue e.V.": ["Neighbour Help Network | Dog Rescue e.V.", "Komşu Yardım Ağı | Dog Rescue e.V.", "شبكة مساعدة الجيران | Dog Rescue e.V.", "Pomoc sąsiedzka | Dog Rescue e.V.", "Соседская помощь | Dog Rescue e.V."],
-"Nachbarschaftshilfe, Startseite": ["Neighbour Help Network, home page", "Komşu Yardım Ağı, ana sayfa", "شبكة مساعدة الجيران، الصفحة الرئيسية", "Pomoc sąsiedzka, strona główna", "Соседская помощь, главная страница"],
 "Zum Inhalt springen": ["Skip to main content", "İçeriğe geç", "تخطَّ إلى المحتوى", "Przejdź do treści", "Перейти к содержанию"],
 "Zur Website": ["To the website", "Web sitesine", "إلى الموقع", "Na stronę", "На сайт"],
 "Einen Moment …": ["One moment …", "Bir saniye …", "لحظة …", "Chwileczkę …", "Одну минуту …"],
@@ -161,5 +160,6 @@
 "Ihr habt schon beide zugestimmt.": ["You have both already agreed.", "İkiniz de zaten onayladınız.", "لقد وافقتما معًا من قبل.", "Oboje już się zgodziliście.", "Вы оба уже согласились."],
 "Das hat nicht geklappt.": ["That didn't work.", "Olmadı.", "لم ينجح ذلك.", "Nie udało się.", "Не получилось."],
 "Das hat gerade nicht geklappt. Bitte versuch es später noch einmal.": ["That didn't work just now. Please try again later.", "Şu an olmadı. Lütfen daha sonra yeniden dene.", "لم ينجح ذلك الآن. يرجى المحاولة لاحقًا.", "Teraz się nie udało. Spróbuj ponownie później.", "Сейчас не получилось. Попробуйте позже."],
-"Deine Nummer und deine E-Mail-Adresse werden nicht veröffentlicht.": ["Your number and your email address are not published.", "Numaran ve e-posta adresin yayımlanmaz.", "لا يُنشر رقمك ولا بريدك الإلكتروني.", "Twój numer i adres e-mail nie są publikowane.", "Ваш номер и e-mail не публикуются."]
+"Deine Nummer und deine E-Mail-Adresse werden nicht veröffentlicht.": ["Your number and your email address are not published.", "Numaran ve e-posta adresin yayımlanmaz.", "لا يُنشر رقمك ولا بريدك الإلكتروني.", "Twój numer i adres e-mail nie są publikowane.", "Ваш номер и e-mail не публикуются."],
+"Dog Rescue e.V., Startseite": ["Dog Rescue e.V., home page", "Dog Rescue e.V., ana sayfa", "Dog Rescue e.V.، الصفحة الرئيسية", "Dog Rescue e.V., strona główna", "Dog Rescue e.V., главная страница"]
 }
