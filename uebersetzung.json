@@ -244,6 +244,20 @@
   "Pracuję w domu i chętnie zabiorę Twojego psa na spacer. Może mógłbyś zaopiekować się moim, kiedy będę na wakacjach.",
   "Я работаю из дома и с удовольствием возьму вашу собаку с собой на прогулку. Возможно, вы могли бы присмотреть за моей собакой, пока я в отпуске."
  ],
+ "Kennenlerntreffen": [
+  "Introductory meeting",
+  "Tanıtım toplantısı",
+  "الاجتماع التمهيدي",
+  "Spotkanie wprowadzające",
+  "Вводная встреча"
+ ],
+ "Lern unsere Hunde bei Kaffee und Kuchen kennen. Schreib uns kurz, dass du kommst. Nicht alle Hunde sind immer dabei, frag also vorher nach deinem Lieblingshund.": [
+  "Meet our dogs over coffee and cake. Just send us a quick message to let us know you're coming. Not all dogs are always there, so please ask about your favorite beforehand.",
+  "Kahve ve pasta eşliğinde köpeklerimizle tanışın. Gelmeden önce bize kısa bir mesaj göndererek haber verin. Tüm köpekler her zaman orada olmayabilir, bu yüzden lütfen en sevdiğiniz köpek hakkında önceden bilgi alın.",
+  "تعرّف على كلابنا أثناء تناول القهوة والكعك. ما عليك سوى إرسال رسالة سريعة لإعلامنا بقدومك. ليست كل الكلاب موجودة دائمًا، لذا يُرجى السؤال عن كلبك المفضل مسبقًا.",
+  "Spotkaj się z naszymi psami przy kawie i cieście. Wystarczy, że wyślesz nam krótką wiadomość, że będziesz z nami. Nie wszystkie psy są zawsze dostępne, więc prosimy, zapytaj wcześniej o swojego ulubieńca.",
+  "Приглашаем вас познакомиться с нашими собаками за чашечкой кофе и пирожным. Просто отправьте нам короткое сообщение, чтобы сообщить о своем приходе. Не все собаки всегда на месте, поэтому, пожалуйста, уточните заранее, кто из них вам больше всего нравится."
+ ],
  "Welche Hunde suchen gerade ein Zuhause?": [
   "Which dogs are currently looking for a home?",
   "Şu anda hangi köpekler yuva arıyor?",
@@ -293,12 +307,12 @@
   "Ile kosztuje pies?",
   "Сколько стоит собака?"
  ],
- "Was auf dich zukommt, sagt dir der Verein gern direkt.": [
-  "The club will gladly tell you directly what to expect.",
-  "Kulüp size neler beklemeniz gerektiği konusunda doğrudan bilgi vermekten memnuniyet duyacaktır.",
-  "سيسعد النادي بإخبارك مباشرةً بما يمكن توقعه.",
-  "Klub chętnie poinformuje Cię bezpośrednio, czego możesz się spodziewać.",
-  "В клубе вам с удовольствием прямо расскажут, чего ожидать."
+ "Wir vermitteln unsere Hunde gegen eine Schutzgebühr. Wie hoch sie ist, sagt dir der Verein. Dein Hund ist dann geimpft, gechippt, kastriert und gegen Parasiten behandelt.": [
+  "We rehome our dogs for a nominal adoption fee. The organization will tell you how much it is. Your dog will then be vaccinated, microchipped, neutered/spayed, and treated for parasites.",
+  "Köpeklerimizi cüzi bir sahiplendirme ücreti karşılığında yuvalarına veriyoruz. Kuruluş size ücretin ne kadar olduğunu bildirecektir. Köpeğiniz daha sonra aşılanacak, mikroçip takılacak, kısırlaştırılacak ve parazitlere karşı tedavi edilecektir.",
+  "نعيد إيواء كلابنا مقابل رسوم تبني رمزية. ستخبرك المنظمة بالقيمة. بعد ذلك، سيتم تطعيم كلبك، وزرع شريحة تعريفية له، وتعقيمه، ومعالجته من الطفيليات.",
+  "Przyjmujemy psy do adopcji za symboliczną opłatę adopcyjną. Organizacja poinformuje Cię o wysokości opłaty. Twój pies zostanie zaszczepiony, zaczipowany, wykastrowany/wysterylizowany i odrobaczony.",
+  "Мы пристраиваем наших собак за символическую плату. Организация сообщит вам ее размер. После этого вашей собаке сделают прививки, установят микрочип, проведут стерилизацию/кастрацию и обработку от паразитов."
  ],
  "Preis, Schutzgebühr, Kosten, teuer": [
   "Price, protection fee, costs, expensive",
@@ -503,12 +517,12 @@
   "Jak zostać członkiem?",
   "Как мне стать членом организации?"
  ],
- "Als Mitglied trägst du den Verein dauerhaft mit. Schreib uns oder ruf an.": [
-  "As a member, you'll be a long-term supporter of the club. Write to us or give us a call.",
-  "Üye olarak, kulübün uzun vadeli bir destekçisi olacaksınız. Bize yazın veya bizi arayın.",
-  "بصفتك عضواً، ستكون داعماً للنادي على المدى الطويل. راسلنا أو اتصل بنا.",
-  "Jako członek, będziesz wspierał klub na stałe. Napisz do nas lub zadzwoń.",
-  "Став членом клуба, вы станете его долгосрочным сторонником. Напишите нам или позвоните."
+ "Du stellst einen schriftlichen Antrag, der Vorstand entscheidet darüber. Schreib uns oder ruf an, dann sagen wir dir, wie es geht.": [
+  "You submit a written application, and the board decides on it. Write to us or call us, and we'll tell you how it works.",
+  "Yazılı bir başvuru yapıyorsunuz ve kurul bunu değerlendiriyor. Bize yazın veya bizi arayın, size nasıl işlediğini anlatacağız.",
+  "تقوم بتقديم طلب خطي، وتقوم اللجنة بالبت فيه. راسلنا أو اتصل بنا، وسنشرح لك آلية العمل.",
+  "Składasz wniosek pisemny, a zarząd podejmuje decyzję. Napisz do nas lub zadzwoń, a opowiemy Ci, jak to działa.",
+  "Вы подаете письменное заявление, и совет принимает по нему решение. Напишите нам или позвоните, и мы расскажем вам, как это работает."
  ],
  "Mitgliedschaft, beitreten": [
   "Membership, joining",
@@ -1770,12 +1784,12 @@
   "Ile kosztuje członkostwo?",
   "Сколько стоит членство?"
  ],
- "Den Beitrag nennt dir der Verein gern direkt.": [
-  "The club will gladly tell you the fee directly.",
-  "Kulüp size ücreti doğrudan bildirmekten memnuniyet duyacaktır.",
-  "سيسعد النادي بإبلاغك بالرسوم مباشرة.",
-  "Klub chętnie poinformuje Cię o wysokości opłaty.",
-  "Клуб с удовольствием сообщит вам размер взноса напрямую."
+ "Den Beitrag legt die Mitgliederversammlung fest. Wie hoch er gerade ist, sagt dir der Verein.": [
+  "The membership fee is set by the general meeting. The club can tell you the current amount.",
+  "Üyelik ücreti genel kurul tarafından belirlenir. Kulüp size güncel tutarı bildirebilir.",
+  "يتم تحديد رسوم العضوية من قبل الجمعية العمومية. ويمكن للنادي إخبارك بالمبلغ الحالي.",
+  "Wysokość składki członkowskiej ustala walne zebranie. Klub może podać aktualną wysokość składki.",
+  "Размер членского взноса устанавливается на общем собрании. Клуб может сообщить вам актуальную сумму."
  ],
  "Mitgliedsbeitrag, Jahresbeitrag, Mitglied Kosten": [
   "Membership fee, annual fee, member costs",
@@ -1875,12 +1889,12 @@
   "Ile kosztuje wolnobieg?",
   "Сколько стоит трещотка?"
  ],
- "Das sagt dir der Verein gern direkt.": [
-  "The club will gladly tell you that directly.",
-  "Kulüp size bunu doğrudan söylemekten memnuniyet duyacaktır.",
-  "سيخبرك النادي بذلك مباشرة بكل سرور.",
-  "Klub chętnie poinformuje Cię o tym bezpośrednio.",
-  "Клуб с удовольствием сообщит вам об этом напрямую."
+ "Nichts, und der Kaffee ist auch umsonst. Über eine Spende freuen wir uns natürlich.": [
+  "Nothing, and the coffee is free too. Of course, we'd appreciate a donation.",
+  "Hiçbir şey, kahve de ücretsiz. Tabii ki, bağış yaparsanız memnuniyet duyarız.",
+  "لا شيء، والقهوة مجانية أيضاً. بالطبع، سنكون ممتنين لأي تبرع.",
+  "Nic, a kawa też jest darmowa. Oczywiście, bylibyśmy wdzięczni za darowiznę.",
+  "Ничего, и кофе тоже бесплатный. Конечно, мы будем благодарны за пожертвование."
  ],
  "Eintritt, Freilauf Gebühr, kostenlos": [
   "Entry fee, free play fee, free",
@@ -1896,19 +1910,19 @@
   "Jakie zasady obowiązują, gdy pies jest bez smyczy?",
   "Какие правила действуют, когда собака находится без поводка?"
  ],
- "Jeder passt auf seinen eigenen Hund auf. Es ist genug Platz, um Abstand zu halten. Ist deine Hündin läufig oder dein Hund krank, ruf bitte vorher an.": [
-  "Everyone is responsible for their own dog. There is plenty of space to maintain social distancing. If your female dog is in heat or your dog is ill, please call ahead.",
-  "Herkes kendi köpeğinden sorumludur. Sosyal mesafeyi korumak için yeterli alan mevcuttur. Dişi köpeğiniz kızgınlık dönemindeyse veya köpeğiniz hastaysa lütfen önceden arayın.",
-  "كل شخص مسؤول عن كلبه. المساحة واسعة بما يكفي للحفاظ على التباعد الاجتماعي. إذا كانت كلبتك في فترة الشبق أو كان كلبك مريضًا، يُرجى الاتصال مسبقًا.",
-  "Każdy jest odpowiedzialny za swojego psa. Jest dużo miejsca, aby zachować dystans społeczny. Jeśli Twoja suczka ma ruję lub jest chora, prosimy o wcześniejszy kontakt telefoniczny.",
-  "Каждый отвечает за свою собаку. Места достаточно для соблюдения социальной дистанции. Если у вашей собаки течка или она больна, пожалуйста, позвоните заранее."
+ "Lass deinen Hund auf dem Gelände von der Leine und behalte ihn immer im Auge. Bitte keine Leckerlis verteilen, nicht buddeln lassen und Kot gleich einsammeln. Rauchen geht nur in der Raucherzone.": [
+  "Please keep your dog off-leash on the premises and supervise it at all times. Do not give treats, do not allow your dog to dig, and clean up after it immediately. Smoking is only permitted in the designated smoking area.",
+  "Lütfen köpeğinizi tesis içinde tasmasız bırakın ve her zaman gözetim altında tutun. Köpeğinize ödül maması vermeyin, kazmasına izin vermeyin ve dışkısını hemen temizleyin. Sigara içmek sadece belirlenmiş sigara içme alanında serbesttir.",
+  "يرجى إبقاء كلبك طليقًا في المكان ومراقبته باستمرار. لا تُعطِه مكافآت، ولا تسمح له بالحفر، ونظّف المكان بعده فورًا. يُسمح بالتدخين فقط في المنطقة المخصصة لذلك.",
+  "Prosimy o trzymanie psa bez smyczy na terenie posesji i stały nadzór nad nim. Nie dawaj psu smakołyków, nie pozwalaj mu kopać i natychmiast po nim sprzątaj. Palenie dozwolone jest tylko w wyznaczonym miejscu dla palących.",
+  "Пожалуйста, держите собаку без поводка на территории и постоянно следите за ней. Не давайте лакомства, не позволяйте собаке копать и немедленно убирайте за ней. Курение разрешено только в специально отведенном месте."
  ],
- "Freilauf Regeln, läufig, Welpen Freilauf, unverträglich": [
-  "Off-leash rules, heat cycle, puppies off-leash, incompatible",
-  "Tasmasız gezme kuralları, kızgınlık dönemi, tasmasız yavru köpekler, uyumsuzluk",
-  "قواعد إطلاق الكلاب بدون مقود، دورة الشبق، إطلاق الجراء بدون مقود، غير متوافق",
-  "Zasady bez smyczy, cykl rujowy, szczenięta bez smyczy, niezgodność",
-  "Правила выгула без поводка, течка, щенки без поводка, несовместимость"
+ "Freilauf Regeln, Leckerlis, rauchen, Kot, buddeln, Nutzungsbedingungen": [
+  "Off-leash rules, treats, smoking, poop, digging, terms of use",
+  "Tasmasız gezme kuralları, ödüller, sigara içme, dışkılama, kazma, kullanım şartları",
+  "قواعد إطلاق الكلاب بدون مقود، والمكافآت، والتدخين، والفضلات، والحفر، وشروط الاستخدام",
+  "Zasady dotyczące spacerów bez smyczy, smakołyki, palenie, odchody, kopanie, warunki użytkowania",
+  "Правила выгула собак без поводка, лакомства, курение, экскременты, копание, условия пользования."
  ],
  "Findet der Freilauf bei Regen statt?": [
   "Does the off-leash exercise take place in the rain?",
@@ -2287,5 +2301,26 @@
   "شكراً جزيلاً، رائع، ممتاز، شكراً لك",
   "Dziękuję bardzo, wspaniale, cudownie, dziękuję",
   "Большое спасибо, замечательно, чудесно, спасибо!"
+ ],
+ "Darf jeder Hund zum Freilauf?": [
+  "Is every dog ​​allowed to run off-leash?",
+  "Her köpeğin tasmasız koşmasına izin veriliyor mu?",
+  "هل يُسمح لكل كلب بالجري بدون مقود؟",
+  "Czy każdemu psu wolno biegać bez smyczy?",
+  "Разрешено ли всем собакам бегать без поводка?"
+ ],
+ "Dein Hund sollte sich mit Hunden und Menschen vertragen. Er braucht eine Haftpflichtversicherung und sollte geimpft, entwurmt und ohne Flöhe sein. Läufige Hündinnen können nicht mitmachen, unkastrierte Rüden nur bis 18 Monate oder mit Hormonchip. Bist du unsicher, ob es klappt? Komm trotzdem, wir helfen dir.": [
+  "Your dog should get along well with other dogs and people. He needs liability insurance and should be vaccinated, dewormed, and flea-free. Female dogs in heat cannot participate, and unneutered male dogs are only allowed up to 18 months old or with a hormone implant. Are you unsure whether it will work? Come anyway, we'll help you.",
+  "Köpeğinizin diğer köpekler ve insanlarla iyi geçinmesi gerekir. Sorumluluk sigortası olmalı ve aşıları yapılmış, parazitlerden arındırılmış ve pirelerden temizlenmiş olmalıdır. Kızgınlık dönemindeki dişi köpekler katılamaz ve kısırlaştırılmamış erkek köpekler ancak 18 aylık veya hormon implantı takılmış olanlar katılabilir. Başarılı olup olmayacağından emin değil misiniz? Yine de gelin, size yardımcı olacağız.",
+  "يجب أن يكون كلبك ودودًا مع الكلاب الأخرى والناس. يحتاج إلى تأمين ضد المسؤولية المدنية، ويجب أن يكون مُطعمًا، ومُعالجًا من الديدان، وخاليًا من البراغيث. لا يُسمح للكلبات في فترة الشبق بالمشاركة، ويُسمح للذكور غير المخصيين بالمشاركة حتى عمر 18 شهرًا أو بعد غرس هرموني. هل أنت غير متأكد من نجاح الأمر؟ تفضل بزيارتنا، سنساعدك.",
+  "Twój pies powinien dobrze dogadywać się z innymi psami i ludźmi. Powinien mieć ubezpieczenie OC i być zaszczepiony, odrobaczony i wolny od pcheł. Suczki w rui nie mogą brać udziału w programie, a niekastrowane psy płci męskiej są dozwolone tylko do 18. miesiąca życia lub z implantem hormonalnym. Nie masz pewności, czy to zadziała? Przyjdź i tak, pomożemy Ci.",
+  "Ваша собака должна хорошо ладить с другими собаками и людьми. Ей необходима страховка гражданской ответственности, а также вакцинация, дегельминтизация и обработка от блох. Суки в период течки участвовать не могут, а некастрированные кобели допускаются только до 18 месяцев или с гормональным имплантатом. Вы не уверены, подойдет ли это? В любом случае, приходите, мы вам поможем."
+ ],
+ "läufig, unkastriert, Rüde, Hündin, Welpen Freilauf, unverträglich, Impfung Freilauf": [
+  "in heat, unneutered, male dog, female dog, puppies, off-leash, incompatible with other dogs, vaccinated, off-leash",
+  "kızgınlık döneminde, kısırlaştırılmamış, erkek köpek, dişi köpek, yavru köpekler, tasmasız, diğer köpeklerle uyumsuz, aşılanmış, tasmasız",
+  "في فترة الشبق، غير مخصي، كلب ذكر، كلبة أنثى، جراء، بدون مقود، غير متوافق مع الكلاب الأخرى، مطعم، بدون مقود",
+  "w rui, niekastrowany, pies, suka, szczenięta, bez smyczy, niezgodny z innymi psami, zaszczepiony, bez smyczy",
+  "в течке, некастрированный, кобель, сука, щенки, без поводка, несовместим с другими собаками, вакцинированный, без поводка"
  ]
 }

@@ -1804,6 +1804,13 @@
  ],
  "Termine": [
   {
+   "Datum": "02.01.2027",
+   "Uhrzeit": "12 bis 14 Uhr",
+   "Titel": "Kennenlerntreffen",
+   "Ort": "Haimar, Freilaufgelände",
+   "Text": "Lern unsere Hunde bei Kaffee und Kuchen kennen. Schreib uns kurz, dass du kommst. Nicht alle Hunde sind immer dabei, frag also vorher nach deinem Lieblingshund."
+  },
+  {
    "Datum": "15.02.2027",
    "Uhrzeit": "",
    "Titel": "Info-Nachmittag für Pflegestellen",
@@ -4973,7 +4980,7 @@
   },
   {
    "Frage": "Was kostet ein Hund?",
-   "Antwort": "Was auf dich zukommt, sagt dir der Verein gern direkt.",
+   "Antwort": "Wir vermitteln unsere Hunde gegen eine Schutzgebühr. Wie hoch sie ist, sagt dir der Verein. Dein Hund ist dann geimpft, gechippt, kastriert und gegen Parasiten behandelt.",
    "Stichwörter": "Preis, Schutzgebühr, Kosten, teuer",
    "Knopf führt zu": "",
    "Dazu zeigen": "Telefon",
@@ -5063,7 +5070,7 @@
   },
   {
    "Frage": "Wie werde ich Mitglied?",
-   "Antwort": "Als Mitglied trägst du den Verein dauerhaft mit. Schreib uns oder ruf an.",
+   "Antwort": "Du stellst einen schriftlichen Antrag, der Vorstand entscheidet darüber. Schreib uns oder ruf an, dann sagen wir dir, wie es geht.",
    "Stichwörter": "Mitgliedschaft, beitreten",
    "Knopf führt zu": "Mitglied werden",
    "Dazu zeigen": "",
@@ -5612,7 +5619,7 @@
   },
   {
    "Frage": "Was kostet die Mitgliedschaft?",
-   "Antwort": "Den Beitrag nennt dir der Verein gern direkt.",
+   "Antwort": "Den Beitrag legt die Mitgliederversammlung fest. Wie hoch er gerade ist, sagt dir der Verein.",
    "Stichwörter": "Mitgliedsbeitrag, Jahresbeitrag, Mitglied Kosten",
    "Knopf führt zu": "Mitglied werden",
    "Dazu zeigen": "Telefon",
@@ -5657,19 +5664,19 @@
   },
   {
    "Frage": "Was kostet der Freilauf?",
-   "Antwort": "Das sagt dir der Verein gern direkt.",
+   "Antwort": "Nichts, und der Kaffee ist auch umsonst. Über eine Spende freuen wir uns natürlich.",
    "Stichwörter": "Eintritt, Freilauf Gebühr, kostenlos",
    "Knopf führt zu": "Freilauf und Termine",
-   "Dazu zeigen": "Telefon",
+   "Dazu zeigen": "",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"
   },
   {
    "Frage": "Welche Regeln gelten beim Freilauf?",
-   "Antwort": "Jeder passt auf seinen eigenen Hund auf. Es ist genug Platz, um Abstand zu halten. Ist deine Hündin läufig oder dein Hund krank, ruf bitte vorher an.",
-   "Stichwörter": "Freilauf Regeln, läufig, Welpen Freilauf, unverträglich",
+   "Antwort": "Lass deinen Hund auf dem Gelände von der Leine und behalte ihn immer im Auge. Bitte keine Leckerlis verteilen, nicht buddeln lassen und Kot gleich einsammeln. Rauchen geht nur in der Raucherzone.",
+   "Stichwörter": "Freilauf Regeln, Leckerlis, rauchen, Kot, buddeln, Nutzungsbedingungen",
    "Knopf führt zu": "Freilauf und Termine",
-   "Dazu zeigen": "Telefon",
+   "Dazu zeigen": "",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"
   },
@@ -5831,6 +5838,15 @@
    "Antwort": "Gern! Wuff!",
    "Stichwörter": "Vielen Dank, super, toll, dankeschön",
    "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Darf jeder Hund zum Freilauf?",
+   "Antwort": "Dein Hund sollte sich mit Hunden und Menschen vertragen. Er braucht eine Haftpflichtversicherung und sollte geimpft, entwurmt und ohne Flöhe sein. Läufige Hündinnen können nicht mitmachen, unkastrierte Rüden nur bis 18 Monate oder mit Hormonchip. Bist du unsicher, ob es klappt? Komm trotzdem, wir helfen dir.",
+   "Stichwörter": "läufig, unkastriert, Rüde, Hündin, Welpen Freilauf, unverträglich, Impfung Freilauf",
+   "Knopf führt zu": "Freilauf und Termine",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"
