@@ -4965,7 +4965,7 @@
   {
    "Frage": "Wie kann ich einen Hund kennenlernen?",
    "Antwort": "Such dir einen Hund aus und schreib uns. Du triffst ihn dann allein oder beim Freilauf in Haimar.",
-   "Stichwörter": "besuchen, treffen, anschauen, Interesse",
+   "Stichwörter": "Hund besuchen, vorher besuchen, vorher sehen, treffen, anschauen, Interesse",
    "Knopf führt zu": "Alle Hunde",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
@@ -4983,7 +4983,7 @@
   {
    "Frage": "Welche Voraussetzungen muss ich erfüllen?",
    "Antwort": "Schreib uns kurz, wie du wohnst und welche Erfahrung du hast. Vor dem Einzug besuchen wir dich zu Hause und klären offene Fragen.",
-   "Stichwörter": "Wohnung, Garten, Vermieter, berufstätig, Erfahrung, Anfänger, Vorkontrolle",
+   "Stichwörter": "Bedingungen, Anfänger, Erfahrung, zur Miete, Vermieter",
    "Knopf führt zu": "Kontakt",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
@@ -5019,7 +5019,7 @@
   {
    "Frage": "Wie kann ich spenden?",
    "Antwort": "Per Überweisung oder über PayPal, einmalig oder monatlich. Auf der Seite Spenden findest du alles dazu.",
-   "Stichwörter": "Überweisung, PayPal, IBAN, Konto, Geld",
+   "Stichwörter": "Geld, spenden, Spende",
    "Knopf führt zu": "Spenden",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
@@ -5064,7 +5064,7 @@
   {
    "Frage": "Wie werde ich Mitglied?",
    "Antwort": "Als Mitglied trägst du den Verein dauerhaft mit. Schreib uns oder ruf an.",
-   "Stichwörter": "Mitgliedschaft, beitreten, Beitrag",
+   "Stichwörter": "Mitgliedschaft, beitreten",
    "Knopf führt zu": "Mitglied werden",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
@@ -5082,7 +5082,7 @@
   {
    "Frage": "Kann unsere Firma helfen?",
    "Antwort": "Ja. Ihr könnt Kosten übernehmen oder eine Sammelbox aufstellen.",
-   "Stichwörter": "Unternehmen, Betrieb, Sponsor",
+   "Stichwörter": "Firma, Firma spenden, Unternehmen, Betrieb, Sponsor",
    "Knopf führt zu": "Für Firmen",
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
@@ -5181,7 +5181,7 @@
   {
    "Frage": "Wie erreiche ich euch?",
    "Antwort": "Ruf an oder schreib uns. Wir arbeiten ehrenamtlich und melden uns, so schnell wir können.",
-   "Stichwörter": "Kontakt, Telefon, E-Mail, Nummer",
+   "Stichwörter": "Kontakt, Telefon, Telefonnummer, anrufen, E-Mail, Nummer",
    "Knopf führt zu": "Kontakt",
    "Dazu zeigen": "Telefon",
    "Am Anfang zeigen": "ja",
@@ -5193,6 +5193,645 @@
    "Stichwörter": "Adresse, Anfahrt, Standort",
    "Knopf führt zu": "Kontakt",
    "Dazu zeigen": "Adresse",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie lange dauert es, bis der Hund einzieht?",
+   "Antwort": "Das hängt vom Hund und von unserem Besuch bei dir zu Hause ab. Ruf uns an, dann sagen wir dir, wie es gerade aussieht.",
+   "Stichwörter": "Dauer, Wartezeit, wie schnell",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich weit weg wohnen?",
+   "Antwort": "Sprich mit uns darüber. Wichtig ist, dass du den Hund vorher kennenlernst und wir dein Zuhause sehen können.",
+   "Stichwörter": "Entfernung, anderes Bundesland, Österreich, deutschlandweit, vermittelt ihr nach, Berlin, Hamburg, München",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was heißt reserviert?",
+   "Antwort": "Für diesen Hund gibt es schon Menschen, die ihn kennenlernen oder aufnehmen möchten. Du kannst trotzdem fragen, falls es nicht klappt.",
+   "Stichwörter": "Reservierung, reservieren, vorgemerkt",
+   "Knopf führt zu": "Alle Hunde",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was ist, wenn es mit dem Hund nicht klappt?",
+   "Antwort": "Ruf uns früh an, am besten beim ersten Zweifel. Wir suchen gemeinsam nach einer Lösung. Was genau gilt, steht im Tierschutzvertrag.",
+   "Stichwörter": "zurückgeben, Rückgabe, Probezeit, Probewohnen, passt nicht, umtauschen",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was ist ein Tierschutzvertrag?",
+   "Antwort": "Das ist der Vertrag zwischen dir und dem Verein. Er soll sicherstellen, dass es dem Hund dauerhaft gut geht. Lies ihn vor der Unterschrift in Ruhe durch und frag nach, wenn etwas unklar ist.",
+   "Stichwörter": "Vertrag, Schutzvertrag, unterschreiben",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Warum besucht ihr mich vorher zu Hause?",
+   "Antwort": "So sehen wir gemeinsam, ob der Hund und dein Zuhause zusammenpassen. Du kannst dabei alles fragen, was dir noch unklar ist.",
+   "Stichwörter": "Vorkontrolle, Hausbesuch, Kontrolle",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Reicht eine Wohnung ohne Garten?",
+   "Antwort": "Das kommt auf den Hund an. Wichtig sind Zeit, genug Bewegung und die Erlaubnis deines Vermieters. Schreib uns, wie du wohnst.",
+   "Stichwörter": "Etage, Treppen, Balkon, Mietwohnung, Stadtwohnung",
+   "Knopf führt zu": "Kontakt",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Geht ein Hund, wenn ich Vollzeit arbeite?",
+   "Antwort": "Ein Hund sollte nicht den ganzen Tag allein sein. Überleg vorher, wer sich kümmert, wenn du arbeitest: Familie, Hundesitter oder ein Büro, in das er mitdarf. Sprich mit uns, welcher Hund dazu passt.",
+   "Stichwörter": "Arbeit, berufstätig, Job, Schicht, Homeoffice",
+   "Knopf führt zu": "Kontakt",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Bin ich zu alt für einen Hund?",
+   "Antwort": "Sprich einfach mit uns. Oft passt ein ruhiger, älterer Hund gut. Gut ist, wenn jemand den Hund übernehmen kann, falls du einmal krank wirst.",
+   "Stichwörter": "Rentner, Rente, Seniorin, im Alter, Altersgrenze",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich zwei Hunde zusammen aufnehmen?",
+   "Antwort": "Das besprechen wir gern mit dir. Manche Hunde sind Geschwister oder leben schon zusammen auf einer Pflegestelle.",
+   "Stichwörter": "beide, Geschwister, Pärchen, zwei Hunde",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich einen Hund verschenken?",
+   "Antwort": "Ein Hund sollte keine Überraschung sein. Alle im Haushalt müssen ihn wollen. Kommt am besten gemeinsam vorbei und lernt den Hund kennen.",
+   "Stichwörter": "Geschenk, Weihnachten, Geburtstag, Überraschung",
+   "Knopf führt zu": "Alle Hunde",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Woher kommen die Hunde?",
+   "Antwort": "Viele haben in Rumänien auf der Straße gelebt, manche saßen in einer Tötungsstation. Die Geschichte jedes Hundes steht auf seiner Seite.",
+   "Stichwörter": "Herkunft, Straße, Tötungsstation",
+   "Knopf führt zu": "Alle Hunde",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie kommen die Hunde nach Deutschland?",
+   "Antwort": "Cristina bereitet sie in Rumänien vor. Dazu gehören Impfung, Chip und Behandlung. Dann reisen sie zu Petra, Belinda oder einer Pflegestelle. Bezahlt wird das aus Spenden.",
+   "Stichwörter": "Transport, Reise, Ausreise, Fahrt",
+   "Knopf führt zu": "Neu, kommt bald",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Warum holt ihr Hunde aus Rumänien?",
+   "Antwort": "Dort leben sehr viele Hunde auf der Straße. Wir bringen einzelne in Sicherheit. Damit es weniger werden, organisieren wir dort Kastrationen.",
+   "Stichwörter": "warum Ausland, warum nicht aus Deutschland",
+   "Knopf führt zu": "Rumänien",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Habt ihr ein Tierheim, das ich besuchen kann?",
+   "Antwort": "Unsere Hunde leben bei Pflegestellen, nicht in einem Tierheim. Darum gibt es keine Besuchszeiten. Zum Kennenlernen machen wir einen Termin aus, oder du kommst zum Freilauf.",
+   "Stichwörter": "Tierheim, Besuchszeiten, vorbeikommen, Öffnungszeiten",
+   "Knopf führt zu": "Freilauf und Termine",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie viele Hunde habt ihr schon vermittelt?",
+   "Antwort": "Auf der Seite Zuhause gefunden siehst du mehr als 300 Hunde, die heute bei ihren Familien leben.",
+   "Stichwörter": "vermittelt, Erfolge, glückliche Hunde",
+   "Knopf führt zu": "Zuhause gefunden",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Welche Pflichten habe ich als Hundehalter?",
+   "Antwort": "In Niedersachsen braucht dein Hund ab sechs Monaten einen Chip und eine Haftpflichtversicherung. Außerdem meldest du ihn beim Hunderegister Niedersachsen und bei der Hundesteuer an. Wer zum ersten Mal einen Hund hat, braucht dazu einen Sachkundenachweis.",
+   "Stichwörter": "Gesetz, Vorschriften, Regeln, Hundegesetz, Recht",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Brauche ich einen Hundeführerschein?",
+   "Antwort": "In Niedersachsen meistens ja, wenn es dein erster Hund ist. Er heißt dort Sachkundenachweis. Die Theorieprüfung machst du, bevor der Hund einzieht, die Praxisprüfung im ersten Jahr. Wer schon länger einen Hund hatte, ist oft befreit. Auskunft gibt deine Stadt oder Gemeinde.",
+   "Stichwörter": "Sachkunde, Sachkundenachweis, Prüfung, Führerschein",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Muss ich Hundesteuer zahlen?",
+   "Antwort": "Ja, melde deinen Hund gleich nach dem Einzug bei deiner Stadt oder Gemeinde an. Wie viel du zahlst, legt jede Gemeinde selbst fest. Frag dort auch, ob es für Hunde aus dem Tierschutz eine Ermäßigung gibt.",
+   "Stichwörter": "Hundesteuer, Steuermarke, Steuer für Hunde",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Brauche ich eine Versicherung für den Hund?",
+   "Antwort": "In Niedersachsen ist eine Haftpflichtversicherung Pflicht, sobald der Hund älter als sechs Monate ist. Sie muss mindestens 500.000 Euro für Personenschäden und 250.000 Euro für Sachschäden abdecken. Eine Krankenversicherung ist freiwillig.",
+   "Stichwörter": "Haftpflicht, Hundehaftpflicht, Krankenversicherung, OP-Versicherung, versichern",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wo muss ich den Hund registrieren?",
+   "Antwort": "In Niedersachsen beim Hunderegister, das ist Pflicht: hunderegister-nds.de. Melde ihn zusätzlich bei TASSO oder FINDEFIX an. Das ist kostenlos und hilft, wenn er einmal wegläuft.",
+   "Stichwörter": "anmelden, Hunderegister, TASSO, FINDEFIX, Chipnummer, ummelden",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was kostet ein Hund im Monat?",
+   "Antwort": "Rechne mit Futter, Versicherung, Hundesteuer und Tierarzt. Leg jeden Monat etwas zurück, denn eine Operation kann teuer werden. Ein großer Hund kostet meist mehr als ein kleiner.",
+   "Stichwörter": "Unterhalt, laufende Kosten, monatlich, Tierarztkosten",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wann muss mein Hund an die Leine?",
+   "Antwort": "In Niedersachsen gehören Hunde vom 1. April bis zum 15. Juli in Wald und Feld an die Leine, weil dann Wildtiere ihre Jungen bekommen. Dein Ort kann eigene Regeln haben.",
+   "Stichwörter": "Leinenpflicht, Leinenzwang, Brutzeit, Setzzeit, Wald",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was brauche ich, bevor der Hund kommt?",
+   "Antwort": "Ein Sicherheitsgeschirr und eine Leine, Näpfe, einen ruhigen Schlafplatz und zuerst das Futter, das er schon kennt. Auch eine Box oder ein Gurt fürs Auto gehört dazu. Frag uns, was dein Hund gewohnt ist.",
+   "Stichwörter": "Ausstattung, einkaufen, vorbereiten, Checkliste, Körbchen",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie laufen die ersten Tage mit dem Hund?",
+   "Antwort": "Lass ihn in Ruhe ankommen. Wenig Besuch, kurze Runden und feste Zeiten helfen ihm. Manche Hunde brauchen ein paar Tage, andere Monate. Wenn du unsicher bist, ruf uns an.",
+   "Stichwörter": "Eingewöhnung, ankommen, eingewöhnen, erste Woche, ängstlich, Angst",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie sichere ich einen neuen Hund?",
+   "Antwort": "Führ ihn am Anfang immer doppelt gesichert, mit Sicherheitsgeschirr und Halsband. Lass ihn auch im eingezäunten Garten nicht allein. Pass besonders an Haustür und Autotür auf, dort laufen viele Hunde weg.",
+   "Stichwörter": "Sicherheitsgeschirr, doppelt sichern, ableinen, Geschirr, Garten",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie wird mein Hund stubenrein?",
+   "Antwort": "Geh oft mit ihm raus, vor allem nach dem Schlafen, Fressen und Spielen. Lob ihn, wenn es draußen klappt. Schimpf nicht, wenn etwas danebengeht. Viele Hunde von der Straße müssen das erst lernen.",
+   "Stichwörter": "Pipi, macht in die Wohnung, Pfütze",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie lernt mein Hund, allein zu bleiben?",
+   "Antwort": "Fang mit wenigen Minuten an und steigere langsam. Geh ohne großen Abschied und komm ruhig zurück. Bellt oder zerstört er viel, hol dir früh Hilfe bei einer Hundeschule.",
+   "Stichwörter": "allein bleiben üben, bellt wenn ich weg bin, Trennungsangst",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Mein Hund hört nicht, was kann ich tun?",
+   "Antwort": "Hol dir früh Hilfe bei einer guten Hundeschule. Oft helfen schon ein paar Stunden. Ist es ein Hund von uns, ruf uns an.",
+   "Stichwörter": "bellt, zieht, knurrt, beißt, aggressiv, Problem, Verhalten",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was darf mein Hund nicht fressen?",
+   "Antwort": "Giftig sind zum Beispiel Schokolade, Weintrauben und Rosinen, Zwiebeln und Knoblauch, Macadamianüsse, Alkohol und der Süßstoff Xylit, auch Birkenzucker genannt. Er steckt in manchen Kaugummis. Hat er etwas davon gefressen, ruf sofort eine Tierarztpraxis an.",
+   "Stichwörter": "giftige Lebensmittel, Schokolade, Trauben, Zwiebeln, Xylit, füttern",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Mein Hund hat etwas Giftiges gefressen",
+   "Antwort": "Ruf sofort eine Tierarztpraxis oder Tierklinik an, auch wenn er noch gesund wirkt. Bring ihn nicht selbst zum Erbrechen. Nimm die Verpackung oder einen Rest davon mit.",
+   "Stichwörter": "Schokolade gefressen, Giftköder, vergiftet, verschluckt",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie helfe ich meinem Hund an Silvester?",
+   "Antwort": "Geh am Tag eine lange Runde und halte ihn immer an der Leine, auch im Garten. Mach abends Fenster und Rollläden zu, lass leise Musik laufen und bleib bei ihm. Beruhigungsmittel gibst du nur nach Rat aus der Tierarztpraxis.",
+   "Stichwörter": "Feuerwerk, Böller, Knallen, Gewitter, Angst vor Lärm",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Darf mein Hund im Auto warten?",
+   "Antwort": "Bei Wärme nie, auch nicht kurz. Schon bei 20 Grad draußen wird es im Auto schnell lebensgefährlich. Siehst du einen Hund in einem heißen Auto, ruf die 110.",
+   "Stichwörter": "Hitze, Sommer, heißes Auto",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was hilft gegen Zecken?",
+   "Antwort": "Such deinen Hund nach jeder Runde ab und zieh Zecken gleich mit einer Zeckenzange heraus. Welches Mittel zu deinem Hund passt, sagt dir die Tierarztpraxis.",
+   "Stichwörter": "Zecke, Flöhe, Parasiten, Würmer",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Können Hunde aus Rumänien Krankheiten mitbringen?",
+   "Antwort": "Alle unsere Hunde sind geimpft und gegen Parasiten behandelt. Manche Krankheiten zeigen sich erst später. Geh bald nach dem Einzug zur Tierarztpraxis und sag dort, dass dein Hund aus Rumänien kommt.",
+   "Stichwörter": "Mittelmeerkrankheiten, Herzwurm, Leishmaniose, Tests, Bluttest",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wo melde ich Tierquälerei?",
+   "Antwort": "Beim Veterinäramt deines Landkreises oder deiner Region. Ist ein Tier gerade in Gefahr, ruf die Polizei unter 110. Notier Ort und Zeit und mach Fotos, wenn das gefahrlos geht.",
+   "Stichwörter": "Tierquälerei, quält, schlägt, misshandelt, gequält, vernachlässigt, schlecht gehalten, anzeigen",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie lautet eure Bankverbindung?",
+   "Antwort": "Hier sind unsere Daten für die Überweisung:",
+   "Stichwörter": "IBAN, Kontonummer, Konto, überweisen",
+   "Knopf führt zu": "Spenden",
+   "Dazu zeigen": "Bankverbindung",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was bewirkt meine Spende?",
+   "Antwort": "Schon kleine Beträge helfen:",
+   "Stichwörter": "wie viel spenden, Betrag, 10 Euro, 50 Euro",
+   "Knopf führt zu": "Spenden",
+   "Dazu zeigen": "Spendenbeträge",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich jeden Monat spenden?",
+   "Antwort": "Ja. Wähl auf der Seite Spenden Monatlich aus und richte bei deiner Bank einen Dauerauftrag ein.",
+   "Stichwörter": "monatlich, Dauerauftrag, regelmäßig",
+   "Knopf führt zu": "Spenden",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie spende ich mit PayPal?",
+   "Antwort": "Der Knopf auf der Seite Spenden kopiert unsere PayPal-Adresse und öffnet PayPal. Dort fügst du sie ein und gibst den Betrag ein.",
+   "Stichwörter": "PayPal",
+   "Knopf führt zu": "Spenden",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich zum Geburtstag Spenden sammeln?",
+   "Antwort": "Das ist eine schöne Idee. Gib deinen Gästen unsere Bankverbindung und sag uns vorher Bescheid.",
+   "Stichwörter": "Spendenaktion, Hochzeit, statt Geschenke, sammeln",
+   "Knopf führt zu": "Spenden",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich euch im Testament bedenken?",
+   "Antwort": "Danke, dass du daran denkst. Ruf uns an, dann sprechen wir in Ruhe darüber.",
+   "Stichwörter": "Erbe, Nachlass, vererben, Testament",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich mit euren Hunden spazieren gehen?",
+   "Antwort": "Ruf uns an und frag, ob gerade jemand gebraucht wird. Du kannst auch zum Freilauf kommen und uns kennenlernen.",
+   "Stichwörter": "Gassi gehen, Gassigeher, ausführen, Spaziergang",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wer bezahlt Futter und Tierarzt bei einer Pflegestelle?",
+   "Antwort": "Das bespricht der Verein mit dir, bevor ein Hund einzieht.",
+   "Stichwörter": "Pflegestelle Kosten, Pflegehund bezahlen",
+   "Knopf führt zu": "Pflegestelle",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich meinen Pflegehund behalten?",
+   "Antwort": "Sag uns früh Bescheid, dann sprechen wir darüber.",
+   "Stichwörter": "Pflegestelle verliebt, Pflegehund adoptieren",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich Pflegestelle sein, wenn ich schon einen Hund habe?",
+   "Antwort": "Sprich mit uns. Wir suchen gemeinsam einen Pflegehund, der zu deinem Hund passt.",
+   "Stichwörter": "Pflegestelle eigener Hund, Ersthund",
+   "Knopf führt zu": "Pflegestelle",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was kostet die Mitgliedschaft?",
+   "Antwort": "Den Beitrag nennt dir der Verein gern direkt.",
+   "Stichwörter": "Mitgliedsbeitrag, Jahresbeitrag, Mitglied Kosten",
+   "Knopf führt zu": "Mitglied werden",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie kann ich helfen, ohne Geld zu geben?",
+   "Antwort": "Werde Pflegestelle, bring Futter oder Decken vorbei oder teil unsere Hunde mit deinen Freunden. Auf der Seite jedes Hundes findest du dafür den Knopf Plakat teilen.",
+   "Stichwörter": "kostenlos helfen, kein Geld, teilen, Plakat",
+   "Knopf führt zu": "Helfen",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Seid ihr auf Facebook oder Instagram?",
+   "Antwort": "Ja, auf Facebook, Instagram und YouTube. Die Links stehen ganz unten auf jeder Seite.",
+   "Stichwörter": "Social Media, YouTube, folgen, Videos",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich euch Fotos von meinem Hund schicken?",
+   "Antwort": "Sehr gern, wenn du einen Hund von uns hast. Schick uns Fotos, ein kurzes Video oder ein paar Zeilen.",
+   "Stichwörter": "Geschichte erzählen, Fotos einsenden, Happy End",
+   "Knopf führt zu": "Geschichten",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wo ist der Freilauf?",
+   "Antwort": "Auf unserem Gelände in Haimar, einem Ortsteil von Sehnde.",
+   "Stichwörter": "Weg zum Freilauf, Adresse Freilauf, Haimar, Gelände",
+   "Knopf führt zu": "Freilauf und Termine",
+   "Dazu zeigen": "Adresse",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was kostet der Freilauf?",
+   "Antwort": "Das sagt dir der Verein gern direkt.",
+   "Stichwörter": "Eintritt, Freilauf Gebühr, kostenlos",
+   "Knopf führt zu": "Freilauf und Termine",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Welche Regeln gelten beim Freilauf?",
+   "Antwort": "Jeder passt auf seinen eigenen Hund auf. Es ist genug Platz, um Abstand zu halten. Ist deine Hündin läufig oder dein Hund krank, ruf bitte vorher an.",
+   "Stichwörter": "Freilauf Regeln, läufig, Welpen Freilauf, unverträglich",
+   "Knopf führt zu": "Freilauf und Termine",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Findet der Freilauf bei Regen statt?",
+   "Antwort": "Ruf bei schlechtem Wetter kurz an. Diese Zeiten sind geplant:",
+   "Stichwörter": "Regen, Schnee, Wetter, fällt aus, abgesagt, Feiertag",
+   "Knopf führt zu": "Freilauf und Termine",
+   "Dazu zeigen": "Freilaufzeiten",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was ist die Hilfe-Börse?",
+   "Antwort": "Eine eigene Seite, auf der sich Hundehalter gegenseitig helfen: im Urlaub, bei Krankheit oder beim Gassigehen. Ohne Bezahlung. Heute hilfst du jemandem, morgen hilft dir jemand.",
+   "Stichwörter": "Hilfe-Börse, Börse, wie funktioniert die Börse",
+   "Knopf führt zu": "Hilfe-Börse",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Ist die Hilfe-Börse sicher?",
+   "Antwort": "Du nutzt sie auf eigene Gefahr. Der Verein überprüft niemanden. Trefft euch zuerst draußen an einem belebten Ort, nimm jemanden mit und klärt vorher, wer bei Krankheit oder Schaden zahlt.",
+   "Stichwörter": "Börse Vertrauen, Börse Haftung, Risiko, Börse sicher",
+   "Knopf führt zu": "Hilfe-Börse",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Sieht jemand meine Telefonnummer in der Hilfe-Börse?",
+   "Antwort": "Nein, sie steht nie auf der Seite. Ihr schreibt euch zuerst dort. Nummern seht ihr erst, wenn ihr beide zustimmt.",
+   "Stichwörter": "Börse Nummer, Börse Datenschutz, Börse E-Mail",
+   "Knopf führt zu": "Hilfe-Börse",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich in der Hilfe-Börse Geld verlangen?",
+   "Antwort": "Nein. Dort helfen sich Hundehalter ohne Bezahlung. Angebote gegen Geld veröffentlichen wir nicht.",
+   "Stichwörter": "Börse bezahlt, Hundesitter Job, Geld verdienen, Hundepension",
+   "Knopf führt zu": "Hilfe-Börse",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Seit wann gibt es den Verein?",
+   "Antwort": "Seit 2018. Seit 2019 gibt es das eigene Gelände in Haimar, seit 2021 unterstützen wir auch die Smeura in Rumänien.",
+   "Stichwörter": "gegründet, Gründung, Geschichte des Vereins, Jahr",
+   "Knopf führt zu": "Petra und Belinda",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was ist die Smeura?",
+   "Antwort": "Ein Tierheim in Rumänien mit rund 6.000 Hunden. Seit 2021 unterstützen wir es mit Spenden und haben Hunde von dort aufgenommen.",
+   "Stichwörter": "Smeura",
+   "Knopf führt zu": "Rumänien",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wer ist Cristina?",
+   "Antwort": "Cristina ist unsere Tierschützerin in Rumänien. Sie versorgt Hunde vor Ort, nimmt sie bei sich auf und bereitet sie auf ihr neues Leben vor.",
+   "Stichwörter": "Cristina",
+   "Knopf führt zu": "Rumänien",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Warum kastriert ihr Hunde?",
+   "Antwort": "Jede Kastration verhindert Welpen, die auf der Straße landen. In Rumänien kastrieren Tierärzte mit uns auch kostenlos die Tiere von Anwohnern.",
+   "Stichwörter": "Kastration, Kastrationsaktion, Kastrationsprogramm",
+   "Knopf führt zu": "Rumänien",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Arbeitet ihr ehrenamtlich?",
+   "Antwort": "Ja, wir arbeiten ehrenamtlich. Darum kann eine Antwort manchmal etwas dauern.",
+   "Stichwörter": "ehrenamtlich, Gehalt, bezahlt",
+   "Knopf führt zu": "Petra und Belinda",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kümmert ihr euch auch um Katzen?",
+   "Antwort": "Wir sind für Hunde da. Bei Katzen und anderen Tieren hilft dir das Tierheim in deiner Nähe.",
+   "Stichwörter": "habt ihr Katzen, Katze gefunden, Katze abgeben, andere Tiere, Kaninchen, Vögel, Wildtier, Igel",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wo finde ich Satzung, Impressum und Datenschutz?",
+   "Antwort": "Die Links stehen ganz unten auf jeder Seite.",
+   "Stichwörter": "Satzung, Impressum, Datenschutz, Vereinsregister",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Gibt es die Website in anderen Sprachen?",
+   "Antwort": "Ja, auf Deutsch, Englisch, Türkisch, Arabisch, Polnisch und Russisch. Tipp oben auf die Weltkugel.",
+   "Stichwörter": "Sprache, Übersetzung, Englisch, Türkisch, Arabisch, Polnisch, Russisch",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich Hunde auf der Website merken?",
+   "Antwort": "Ja. Tipp auf das Herz neben dem Hund. Er bleibt dann auf diesem Gerät gemerkt.",
+   "Stichwörter": "merken, Favoriten, Herz, speichern",
+   "Knopf führt zu": "Alle Hunde",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann ich die Bewegungen auf der Seite ausschalten?",
+   "Antwort": "Ja, ganz unten auf jeder Seite und im Menü: Animationen ausschalten.",
+   "Stichwörter": "Animationen, laufender Hund, bewegt sich, stört, Barrierefreiheit",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wer bist du?",
+   "Antwort": "Ich bin Woofi, ein kleines Programm. Ich bin kein Mensch und keine KI. Ich suche nur in dem, was der Verein aufgeschrieben hat.",
+   "Stichwörter": "Woofi, Roboter, Bot, KI, ChatGPT, Mensch",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Hallo",
+   "Antwort": "Wuff! Frag mich etwas über unsere Hunde, das Helfen oder den Freilauf.",
+   "Stichwörter": "Hi, Hey, Moin, Guten Tag, Guten Morgen, Servus",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Danke",
+   "Antwort": "Gern! Wuff!",
+   "Stichwörter": "Vielen Dank, super, toll, dankeschön",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"
   }

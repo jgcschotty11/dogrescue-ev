@@ -2,7 +2,7 @@
    (Tabs Helfer, Fragen, Hunde, Freilauf, Termine, Wunschliste). Wird erst beim ersten Öffnen geladen und nutzt
    die Funktionen aus index.html, die dort bei „Woofi“ übergeben werden (H). Neue Antworten kommen in den Tab Helfer, nicht hierher. */
 window.helfer = H => {
-  const { GR, hr, tr, tx, T, S, crit, all, here, age, bei, fo, li, col, src, slug, st, ver, e, ja, ask, tel, fl, term, paras, AL, draw, $ } = H;
+  const { GR, hr, tr, tx, T, S, crit, all, here, age, bei, fo, li, col, src, slug, st, ver, e, ja, ask, tel, eur, fl, term, paras, AL, draw, $ } = H;
   const falt = s => String(s || '').toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/ı/g, 'i').replace(/ł/g, 'l')
     .normalize('NFD').replace(/\p{M}/gu, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   /* Begriffe in allen sechs Sprachen. Trifft ein Muster die Frage und auch Frage oder Stichwörter einer Zeile, passt die Zeile.
@@ -24,13 +24,14 @@ window.helfer = H => {
     pate: [1.2, /\bpate|patenschaft|sponsor|godparent|koruyucu|hami|كفال|رعايه كلب|adopcja wirtual|patron|opiekun wirt|опекун|шефств|спонсор/],
     pflege: [1.2, /pflegestelle|pflegehund|pflegefamil|zeitweise aufnehm|foster|gecici (?:yuva|aile|ev)|حضان|رعايه مؤقت|dom tymczas|tymczasow|передержк|временн/],
     mitglied: [1.2, /mitglied|beitret|beitrag|member|\bjoin|\buye|عضو|czlon|член|вступит/],
-    sachen: [1.2, /sachspend|futter|decke|leine\b|leinen|spielzeug|wunschliste|sachen|food|blanket|\btoys|wish ?list|mama|battaniye|esya|طعام|بطاني|لعب|karm[ay]|\bkoc|zabawk|rzeczy|корм|одеял|игрушк|вещи/],
+    sachen: [1.2, /sachspend|futter|decke|leine\b|leinen(?!pflicht|zwang)|spielzeug|wunschliste|sachen|food|blanket|\btoys|wish ?list|mama|battaniye|esya|طعام|بطاني|لعب|karm[ay]|\bkoc|zabawk|rzeczy|корм|одеял|игрушк|вещи/],
     firma: [1.2, /firma|firmen|unternehmen|betrieb|company|business|sirket|firma|شركه|شركت|firm|przedsieb|компани|фирм|бизнес/],
     freilauf: [1.2, /freilauf|hundewiese|auslauf|hundeplatz|haimar|off ?leash|free ?run|dog park|dog run|serbest|kopek park|ساحه|حديقه الكلاب|ركض|wybieg|выгул|площадк/],
     wann: [.3, /\bwann|uhrzeit|oeffnungszeit|\bwhen|what time|opening|ne zaman|saat|متي|موعد|مواعيد|kiedy|godzin|когда|во сколько|время/],
     termine: [1, /termin|veranstalt|\bfest\b|sommerfest|event|etkinlik|فعالي|wydarze|мероприят|событи/],
     betreuung: [1.2, /aufpass|passt auf|auf meinen hund|betreu|urlaub|gassi|krankenhaus|hundesitt|boerse|dog ?sit|look after|take care of my|vacation|holiday|hastane|tatil|kopegime (?:kim )?bak|اجازه|يعتني|مستشفي|opiek[aeiu] (?:nad )?(?:moi|psem)|zaopiekow|wakacj|urlop|szpital|присмотр|отпуск|больниц/],
-    notfall: [1.5, /notfall|dringend|verletzt|vergift|blutet|\bnot\b|misshandel|gequael|emergency|urgent|injured|poison|abus|acil|yarali|zehir|طوارئ|عاجل|مصاب|جريح|تسمم|nagly|pilne|rann|zatru|экстрен|срочн|ранен|отрав/],
+    notfall: [1.5, /notfall|dringend|verletzt|blutet|\bnot\b|misshandel|gequael|emergency|urgent|injured|poison|abus|acil|yarali|zehir|طوارئ|عاجل|مصاب|جريح|تسمم|nagly|pilne|rann|zatru|экстрен|срочн|ранен|отрав/],
+    gift: [1.6, /gefressen|giftkoeder|vergift|verschluckt|ate (?:some |a )?(?:choc|grape|poison)|eaten|swallow|yedi|zehir|اكل |ابتلع|تسمم|zjadl|polkn|zatru|съел|проглот|отрав/],
     gefunden: [1.6, /hund gefunden|hund zugelaufen|zugelaufen|streun|found a dog|found dog|stray|kopek buldum|sokak kopeg|basibos|وجدت كلب|كلب ضال|ضال|znalaz\w+ (?:sie )?psa|bezdomn|bezpan|нашел соб|нашла соб|нашли соб|бездомн|бродяч/],
     weg: [1.6, /hund (?:ist )?(?:weg|entlauf|verschwund|vermisst)|entlaufen|weggelaufen|vermiss|lost my dog|dog is missing|ran away|missing dog|kopegim (?:kayip|kayb|kact)|kayip kopek|kaybol|فقدت كلب|ضاع كلب|كلبي ضاع|كلبي مفقود|zgubil|zaginal|uciekl|uciek|потерял|пропал|убежал/],
     abgeben: [1.6, /abgeben|abzugeben|weggeben|nicht (?:mehr )?behalten|give up my dog|rehome my|surrender|cant keep|can t keep|kopegimi (?:birak|ver)|bakamiyorum|التخلي|اتخلي|التنازل|oddac (?:mojego )?psa|oddac|отдать/],
@@ -59,7 +60,7 @@ window.helfer = H => {
     [/ruede|huendin|maennlich|weiblich|geschlecht|male\b|gender|cinsiyet|ذكر|انثي|samiec|suka|кобел|пол\b/, 'Geschlecht', d => d.Geschlecht],
     [/ruhig|lebhaft|energie|aktiv|temperament|calm|active|sakin|هادئ|spokoj|aktyw|спокои|активн/, 'Energie', d => d.Tempo]
   ];
-  const FUELL = new Set('der die das den dem des ein eine einen einem einer und oder aber ich du wir ihr sie es er mich mir dir uns euch mein meine meinen meinem dein deine euer eure ist sind war hat habe haben habt kann koennen kannst muss will moechte wie was wer wo wann warum welche welcher welches zu zum zur bei mit von vom fuer auf an in im am um aus nach auch noch denn mal bitte gibt es nicht kein keine so ja nein hund hunde hunden hundes the a an is are do does can i you my me to of for and in on at how what who where when dog dogs'.split(' '));
+  const FUELL = new Set('der die das den dem des ein eine einen einem einer und oder aber ich du wir ihr sie es er mich mir dir uns euch mein meine meinen meinem dein deine euer eure ist sind war hat habe haben habt kann koennen kannst muss will moechte wie was wer wo wann warum welche welcher welches zu zum zur bei mit von vom fuer auf an in im am um aus nach auch noch denn mal bitte gibt es nicht kein keine so ja nein hund hunde hunden hundes sein seine seinen ihre ihren eure euren eurem guten gute morgen vielen viele heute gerade schon mehr immer nur einfach etwas alle erzaehl erzaehlen darf duerfen the a an is are do does can i you my me to of for and in on at how what who where when dog dogs'.split(' '));
   const worte = s => falt(s).split(' ').filter(w => w.length > 2 && !FUELL.has(w));
   const treffer = t => Object.keys(B).filter(k => B[k][1].test(t));
   const gleich = (a, b) => a === b || (a.length > 4 && b.length > 4 && (a.startsWith(b.slice(0, Math.max(5, b.length - 2))) || b.startsWith(a.slice(0, Math.max(5, a.length - 2)))));
@@ -71,19 +72,22 @@ window.helfer = H => {
     for (const x of H.D.Fragen) if (x.Frage.trim() && ja(x.Sichtbar)) l.push({ f: x.Frage, a: x.Antwort, k: '', z: 'Fragen', d: /ruf uns an|anrufen/i.test(x.Antwort) ? 'Telefon' : '' });
     return l.filter(x => (x.z !== 'Hilfe-Börse' || ziel('Hilfe-Börse')) && (!/hundetrain/i.test(x.f) || ja(S('Belindas Website zeigen')))).map(x => {
       const t = falt(x.f + ' , ' + x.k), fr = falt(x.f);
-      return { ...x, b: treffer(t), bf: treffer(fr), w: [...worte(x.f), ...worte(x.k), ...(H.LG === 'de' ? [] : worte(tr(x.f)))] };
+      return { ...x, b: treffer(t), bf: treffer(fr), s: [x.k, ...(H.LG === 'de' ? [] : [tr(x.k)])].join(',').split(/[,،]/).map(falt).filter(Boolean), w: [...worte(x.f), ...worte(x.k), ...(H.LG === 'de' ? [] : [...worte(tr(x.f)), ...worte(tr(x.k))])] };
     });
   }
   /* Beste Zeilen zur Frage, die besten zuerst */
   function suche(q) {
     const Z = zeilen(); let t = falt(q); const w = worte(q), alle = [...new Set(Z.flatMap(z => z.w))];
     /* Tippfehler: unbekanntes Wort durch das ähnlichste bekannte ergänzen */
-    for (const x of w) if (x.length > 4 && !treffer(x).length && !alle.some(y => gleich(x, y))) { const n = alle.filter(y => y.length > 4).map(y => [abstand(x, y), y]).sort((a, b) => a[0] - b[0])[0]; if (n && n[0] <= (x.length > 7 ? 2 : 1)) { t += ' ' + n[1]; w.push(n[1]); } }
+    for (const x of [...w]) if (x.length > 5 && !treffer(x).length && !alle.some(y => gleich(x, y))) { const n = alle.filter(y => y.length > 5 && y[0] === x[0]).map(y => [abstand(x, y), y]).sort((a, b) => a[0] - b[0])[0]; if (n && n[0] <= (x.length > 7 ? 2 : 1)) { t += ' ' + n[1]; w.push(n[1]); } }
     const b = treffer(t);
     return Z.map(z => {
       let p = 0;
       for (const k of b) if (z.b.includes(k)) p += B[k][0] * (z.bf.includes(k) ? 1 : .85);
-      const g = w.filter(x => z.w.some(y => gleich(x, y))); p += Math.min(1.2, g.reduce((n, x) => n + (x.length > 5 ? .55 : .4), 0));
+      const g = w.filter(x => z.w.some(y => gleich(x, y))); p += Math.min(1.2, g.reduce((n, x) => n + (z.w.some(y => y === x || Math.abs(y.length - x.length) < 4 && gleich(x, y)) ? (x.length > 5 ? .55 : .4) : .25), 0));
+      /* Stichwort steht wörtlich in der Frage */
+      const wort = z.s.filter(x => (' ' + t + ' ').includes(' ' + x + ' ')); if (wort.length) p += .5 + .25 * Math.max(...wort.map(x => x.split(' ').length));
+      if (z.z === 'Fragen') p += .05;
       if (falt(z.f) === falt(q) || falt(tr(z.f)) === falt(q)) p += 9;
       return { ...z, p: p - z.bf.filter(k => !b.includes(k)).length * .08 };
     }).filter(z => z.p >= .4).sort((x, y) => y.p - x.p);
@@ -97,6 +101,8 @@ window.helfer = H => {
     if (w === 'Freilaufzeiten') return kasten('Gerade findet kein Freilauf statt.', fl().map(x => `<b>${e(x.Tag)}</b>, <span>${e(x.Von)} bis ${e(x.Bis)} Uhr</span>, <span>${e(x['Für wen'])}</span>`)) + `<p>${T('Freilauf Adresse')}</p>`;
     if (w === 'Nächste Termine') return kasten('Gerade steht kein Termin fest.', term().slice(0, 3).map(x => `<b>${e(x.Datum)}</b>${x.Uhrzeit ? `, <span>${e(x.Uhrzeit)}</span>` : ''}: <span>${e(x.Titel)}</span>${x.Ort ? ` (<span>${e(x.Ort)}</span>)` : ''}`));
     if (w === 'Wunschliste') return kasten('', H.D.Wunschliste.filter(x => x.Gegenstand.trim() && ja(x.Sichtbar)).map(x => `<span>${e(x.Gegenstand)}</span>${ja(x.Dringend) ? ' <b>dringend</b>' : ''}`));
+    if (w === 'Bankverbindung') return `<p data-nt><b>${e(S('Empfänger'))}</b><br><bdi dir="ltr">${e(S('IBAN'))}</bdi></p><p><button class="ch" data-copy="${e(S('IBAN').replace(/\s/g, ''))}">IBAN kopieren</button></p>`;
+    if (w === 'Spendenbeträge') return kasten('', (H.D['Spendenbeträge'] || []).filter(x => x.Wirkung.trim()).map(x => `<b>${e(eur(x['Betrag in Euro']))}</b> <span>${e(x.Wirkung)}</span>`));
     if (w === 'Hunde') return here().slice(0, 3).map(mini).join('');
     if (w === 'Adresse') return `<p><b>Verein:</b> <span>${T('Kontakt Adresse')}</span></p><p><b>Freilauf:</b> <span>${T('Freilauf Adresse')}</span></p>`;
     return '';
@@ -121,7 +127,7 @@ window.helfer = H => {
   }
   function antwort(q) {
     const t = falt(q), W = ' ' + t + ' ', l = suche(q), top = l[0], p = top?.p || 0, rest = l.slice(1).filter(x => x.p > Math.max(.6, p * .55) && x.f !== top.f).slice(0, 2);
-    const eilig = ['notfall', 'gefunden', 'weg', 'abgeben'].some(k => B[k][1].test(t));
+    const eilig = ['notfall', 'gift', 'gefunden', 'weg', 'abgeben'].some(k => B[k][1].test(t));
     if (eilig && p >= .8) return karte(top, rest, q);
     const h = all().find(d => W.includes(' ' + falt(d.Name) + ' ') || W.includes(' ' + falt(d.Name) + 's ')); if (h) return hundAntwort(h, q);
     const f = (H.D['Zuhause gefunden'] || []).find(x => ja(x.Sichtbar) && falt(x.Name).length > 2 && W.includes(' ' + falt(x.Name) + ' ')); if (f && p < .8) return `<h3>${e(f.Name)}</h3><p>${e(f.Name)} hat schon ein Zuhause gefunden.</p><div class="r"><a class="b" href="#gefunden"><span>Zur Seite:</span> <span>Zuhause gefunden</span></a></div>`;
