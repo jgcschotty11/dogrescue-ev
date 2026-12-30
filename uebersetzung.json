@@ -720,26 +720,26 @@
   "uciec, zaginąć, zniknąć",
   "сбежал, пропал без вести, исчез"
  ],
- "Wer steckt hinter dem Verein?": [
-  "Who is behind the club?",
-  "Kulübün arkasında kim var?",
-  "من يقف وراء النادي؟",
-  "Kto stoi za klubem?",
-  "Кто стоит за этим клубом?"
+ "Wer sind Petra und Belinda?": [
+  "Who are Petra and Belinda?",
+  "Petra ve Belinda kimdir?",
+  "من هما بيترا وبيليندا؟",
+  "Kim są Petra i Belinda?",
+  "Кто такие Петра и Белинда?"
  ],
- "Petra Sakar hat Dog Rescue 2018 mit einem kleinen Team gegründet. Belinda Grassi ist 1. Vorsitzende.": [
-  "Petra Sakar founded Dog Rescue in 2018 with a small team. Belinda Grassi is the chairwoman.",
-  "Petra Sakar, 2018 yılında küçük bir ekiple Dog Rescue'yu kurdu. Belinda Grassi ise yönetim kurulu başkanıdır.",
-  "أسست بيترا ساكار منظمة إنقاذ الكلاب في عام 2018 مع فريق صغير. وتشغل بيليندا غراسي منصب رئيسة مجلس الإدارة.",
-  "Petra Sakar założyła Dog Rescue w 2018 roku z małym zespołem. Belinda Grassi jest przewodniczącą.",
-  "Петра Сакар основала организацию Dog Rescue в 2018 году с небольшой командой. Белинда Грасси является председателем этой организации."
+ "Petra Sakar hat den Verein 2018 gegründet und ist stellvertretende Vorsitzende. Sie ist am Telefon, wenn ein Hund schnell Hilfe braucht. Belinda Grassi ist mit Hunden aufgewachsen und seit 2018 dabei. Sie ist 1. Vorsitzende und seit 2025 auch Hundetrainerin. Beide nehmen selbst Pflegehunde auf.": [
+  "Petra Sakar founded the association in 2018 and is the vice chair. She answers the phone when a dog needs urgent help. Belinda Grassi grew up with dogs and has been involved since 2018. She is the chair and has also been a dog trainer since 2015. Both of them foster dogs themselves.",
+  "Petra Sakar, derneği 2018'de kurdu ve başkan yardımcısıdır. Acil yardıma ihtiyacı olan köpekler olduğunda telefona o cevap veriyor. Belinda Grassi köpeklerle büyüdü ve 2018'den beri derneğin içinde yer alıyor. Başkanlık görevini yürütüyor ve 2015'ten beri köpek eğitmenliği yapıyor. Her ikisi de kendileri de köpek sahiplendirme programı uyguluyor.",
+  "أسست بيترا ساكار الجمعية عام ٢٠١٨ وتشغل منصب نائب الرئيس. تتولى الرد على المكالمات الهاتفية عند حاجة كلب إلى مساعدة عاجلة. نشأت بيليندا غراسي بين الكلاب وانضمت إلى الجمعية عام ٢٠١٨. تشغل منصب الرئيس، كما أنها مدربة كلاب منذ عام ٢٠١٥. وتقوم كلتاهما برعاية الكلاب مؤقتًا.",
+  "Petra Sakar założyła stowarzyszenie w 2018 roku i jest wiceprzewodniczącą. Odbiera telefony, gdy pies potrzebuje pilnej pomocy. Belinda Grassi wychowała się z psami i jest zaangażowana w ich działalność od 2018 roku. Jest przewodniczącą i od 2015 roku jest również trenerką psów. Obie same opiekują się psami.",
+  "Петра Сакар основала ассоциацию в 2018 году и является заместителем председателя. Она отвечает на звонки, когда собаке срочно нужна помощь. Белинда Грасси выросла среди собак и участвует в работе ассоциации с 2018 года. Она является председателем, а также занимается дрессировкой собак с 2015 года. Обе они сами берут собак на передержку."
  ],
- "Petra, Belinda, Vorstand, über euch, Gründerin": [
-  "Petra, Belinda, board member, about you, founder",
-  "Petra, Belinda, yönetim kurulu üyesi, sizin hakkınızda, kurucu",
-  "بيترا، بيليندا، عضوة مجلس الإدارة، نبذة عنكِ، المؤسسة",
-  "Petra, Belinda, członek zarządu, o Tobie, założycielka",
-  "Петра, Белинда, член совета директоров, информация о вас, основатель."
+ "Petra, Belinda, Sakar, Grassi, Vorstand, Vorsitzende, Gründerin, wer steckt hinter dem Verein": [
+  "Petra, Belinda, Sakar, Grassi, board member, chairwoman, founder – who is behind the association?",
+  "Petra, Belinda, Sakar, Grassi, yönetim kurulu üyesi, başkan, kurucu – derneğin arkasında kimler var?",
+  "بيترا، بيليندا، ساكار، غراسي، عضو مجلس الإدارة، الرئيسة، المؤسسة - من يقف وراء هذه الجمعية؟",
+  "Petra, Belinda, Sakar, Grassi, członkini zarządu, przewodnicząca, założycielka – kto stoi za stowarzyszeniem?",
+  "Петра, Белинда, Сакар, Грасси, член правления, председатель, основатель – кто стоит за этой ассоциацией?"
  ],
  "Ist der Verein gemeinnützig?": [
   "Is the association a non-profit organization?",
@@ -2379,18 +2379,18 @@
   "Czym jest ratowanie psów?",
   "Что такое спасение собак?"
  ],
- "Wir sind ein Tierschutzverein aus Sehnde. Seit 2018 vermitteln wir Hunde, die ein Zuhause suchen. In Rumänien versorgen wir Hunde vor Ort und organisieren Kastrationen. In Haimar gibt es unseren Freilauf. Wir arbeiten alle ehrenamtlich.": [
-  "We are an animal welfare organization based in Sehnde, Germany. Since 2018, we have been finding homes for dogs seeking new families. In Romania, we provide on-site care for dogs and organize spaying and neutering programs. We also have a dog park in Haimar, Romania. All of our work is done on a volunteer basis.",
-  "Biz, Almanya'nın Sehnde kentinde faaliyet gösteren bir hayvan refahı örgütüyüz. 2018 yılından beri yeni aile arayan köpeklere yuva buluyoruz. Romanya'da köpekler için yerinde bakım hizmeti veriyor ve kısırlaştırma programları düzenliyoruz. Ayrıca Romanya'nın Haimar kentinde bir köpek parkımız da var. Tüm çalışmalarımız gönüllülük esasına dayanmaktadır.",
-  "نحن منظمة معنية برعاية الحيوانات مقرها في سيهندي، ألمانيا. منذ عام ٢٠١٨، نعمل على إيجاد منازل للكلاب الباحثة عن عائلات جديدة. في رومانيا، نوفر رعاية منزلية للكلاب وننظم برامج تعقيمها. كما نمتلك حديقة للكلاب في هايمار، رومانيا. جميع أعمالنا تتم على أساس تطوعي.",
-  "Jesteśmy organizacją zajmującą się dobrostanem zwierząt z siedzibą w Sehnde w Niemczech. Od 2018 roku pomagamy psom znaleźć domy i nowe rodziny. W Rumunii zapewniamy opiekę na miejscu oraz organizujemy programy sterylizacji i kastracji. Prowadzimy również park dla psów w Haimar w Rumunii. Cała nasza praca opiera się na wolontariacie.",
-  "Мы — организация по защите животных, базирующаяся в Зенде, Германия. С 2018 года мы помогаем найти дом для собак, ищущих новые семьи. В Румынии мы обеспечиваем уход за собаками на месте и организуем программы стерилизации и кастрации. У нас также есть собачий парк в Хаймаре, Румыния. Вся наша работа выполняется на волонтерской основе."
+ "Petra Sakar und Belinda Grassi wollten nicht länger nur zusehen, wenn Hunde Hilfe brauchen. 2018 hat Petra mit einem kleinen Team den Verein gegründet, und Belinda ist seitdem dabei. Ein Jahr später waren es schon 25 Menschen, und in Haimar begann der Freilauf. Heute vermitteln wir Hunde, versorgen Hunde in Rumänien und organisieren dort Kastrationen. Unser Verein sitzt in Sehnde, und wir arbeiten alle ehrenamtlich.": [
+  "Petra Sakar and Belinda Grassi no longer wanted to just stand by and watch dogs in need. In 2018, Petra founded the association with a small team, and Belinda has been involved ever since. A year later, the group had grown to 25 members, and the off-leash dog park in Haimar began operating. Today, we rehome dogs, care for dogs in Romania, and organize spay and neuter programs there. Our association is based in Sehnde, and we all work on a volunteer basis.",
+  "Petra Sakar ve Belinda Grassi artık sadece yardıma muhtaç köpekleri izlemekle yetinmek istemiyorlardı. 2018'de Petra küçük bir ekiple derneği kurdu ve Belinda o zamandan beri işin içinde yer alıyor. Bir yıl sonra grup 25 üyeye ulaştı ve Haimar'daki tasmasız köpek parkı faaliyete geçti. Bugün köpekleri sahiplendiriyoruz, Romanya'daki köpeklerin bakımını üstleniyoruz ve orada kısırlaştırma programları düzenliyoruz. Derneğimiz Sehnde'de bulunuyor ve hepimiz gönüllü olarak çalışıyoruz.",
+  "لم تعد بيترا ساكار وبيليندا غراسي ترغبان في الوقوف مكتوفتي الأيدي أمام الكلاب المحتاجة. في عام ٢٠١٨، أسست بيترا الجمعية مع فريق صغير، وانضمت بيليندا إليها منذ ذلك الحين. بعد عام، نما عدد أعضاء المجموعة إلى ٢٥ عضوًا، وبدأ تشغيل حديقة الكلاب في هايمار. اليوم، نعيد إيواء الكلاب، ونرعاها في رومانيا، وننظم برامج تعقيمها. يقع مقر جمعيتنا في سيهندي، ونعمل جميعًا على أساس تطوعي.",
+  "Petra Sakar i Belinda Grassi nie chciały już tylko stać z boku i pilnować psów w potrzebie. W 2018 roku Petra założyła stowarzyszenie z małym zespołem, a Belinda jest w nie zaangażowana od tamtej pory. Rok później grupa rozrosła się do 25 członków, a w Haimar rozpoczął działalność park dla psów bez smyczy. Dziś bierzemy domy dla psów, opiekujemy się psami w Rumunii i organizujemy tam programy sterylizacji i kastracji. Nasze stowarzyszenie ma siedzibę w Sehnde i wszyscy pracujemy na zasadzie wolontariatu.",
+  "Петра Сакар и Белинда Грасси больше не хотели просто стоять в стороне и наблюдать за нуждающимися собаками. В 2018 году Петра основала ассоциацию с небольшой командой, и с тех пор Белинда принимает в ней участие. Год спустя группа выросла до 25 человек, и в Хаймаре начал работать парк для выгула собак без поводка. Сегодня мы пристраиваем собак, заботимся о собаках в Румынии и организуем там программы стерилизации и кастрации. Наша ассоциация базируется в Зенде, и все мы работаем на добровольной основе."
  ],
- "DogRescue, über den Verein, was macht ihr, erzähl von euch, Tierschutzverein, Informationen": [
-  "DogRescue, about the organization, what do you do, tell us about yourselves, animal welfare organization, information",
-  "DogRescue, kuruluş hakkında, ne yapıyorsunuz, kendinizden bahsedin, hayvan refahı kuruluşu, bilgi",
-  "منظمة إنقاذ الكلاب، حول المنظمة، ما الذي تقومون به، أخبرونا عن أنفسكم، منظمة رعاية الحيوان، معلومات",
-  "DogRescue, o organizacji, czym się zajmujecie, opowiedzcie nam o sobie, organizacja zajmująca się dobrostanem zwierząt, informacje",
-  "DogRescue, информация об организации, чем вы занимаетесь, расскажите о себе, организация по защите животных, информация"
+ "DogRescue, über den Verein, was macht ihr, erzähl von euch, Tierschutzverein, Informationen, wie hat alles angefangen, Entstehung": [
+  "DogRescue, about the organization, what do you do, tell us about yourselves, animal welfare organization, information, how did it all begin, origins",
+  "DogRescue, kuruluş hakkında, ne yapıyorsunuz, kendinizden bahsedin, hayvan refahı kuruluşu, bilgiler, her şey nasıl başladı, kökenleri",
+  "منظمة DogRescue، نبذة عن المنظمة، ما الذي تقومون به، حدثونا عن أنفسكم، منظمة رعاية الحيوان، معلومات، كيف بدأت، أصولها",
+  "DogRescue, o organizacji, czym się zajmujecie, opowiedzcie nam o sobie, organizacja zajmująca się dobrostanem zwierząt, informacje, jak to wszystko się zaczęło, początki",
+  "DogRescue, о вашей организации, чем вы занимаетесь, расскажите о себе, о вашей организации по защите животных, информация, как все начиналось, истоки."
  ]
 }
