@@ -73,7 +73,7 @@ window.helfer = H => {
   function zeilen() {
     const l = (H.D.Helfer || []).filter(x => x.Frage.trim() && ja(x.Sichtbar)).map(x => ({ f: x.Frage, a: x.Antwort, k: x['Stichwörter'], z: x['Knopf führt zu'].trim(), d: x['Dazu zeigen'].trim() }));
     for (const x of H.D.Fragen) if (x.Frage.trim() && ja(x.Sichtbar)) l.push({ f: x.Frage, a: x.Antwort, k: '', z: 'Fragen', d: /ruf uns an|anrufen/i.test(x.Antwort) ? 'Telefon' : '' });
-    return l.filter(x => (x.z !== 'Hilfe-Börse' || ziel('Hilfe-Börse')) && (!/hundetrain/i.test(x.f) || ja(S('Belindas Website zeigen')))).map(x => {
+    return l.filter(x => (!x.z || ziel(x.z)) /* Seite im Sheet ausgeschaltet: Antwort auch */ && (!/hundetrain/i.test(x.f) || ja(S('Belindas Website zeigen')))).map(x => {
       const t = falt(x.f + ' , ' + x.k), fr = falt(x.f);
       return { ...x, b: treffer(t), bf: treffer(fr), s: [x.k, ...(H.LG === 'de' ? [] : [tr(x.k)])].join(',').split(/[,،]/).map(falt).filter(Boolean), w: [...worte(x.f), ...worte(x.k), ...(H.LG === 'de' ? [] : [...worte(tr(x.f)), ...worte(tr(x.k))])] };
     });

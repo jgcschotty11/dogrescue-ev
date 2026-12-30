@@ -99,6 +99,11 @@
    "Feld": "Helfer zeigen",
    "Wert": "ja",
    "Erklärung": "ja oder nein. Zeigt oder versteckt den Knopf „Frag Woofi“ unten rechts. Kostenlos, ohne KI."
+  },
+  {
+   "Feld": "Mitgliedschaft zeigen",
+   "Wert": "nein",
+   "Erklärung": "ja oder nein. nein = Seite, Kachel, Menüpunkt und Woofis Antworten zur Mitgliedschaft sind weg. Erst auf ja stellen, wenn die Fördermitgliedschaft in der Satzung steht."
   }
  ],
  "Texte": [
@@ -428,7 +433,7 @@
   },
   {
    "Stelle": "Helfen Text",
-   "Text": "Sechs Wege. Such dir aus, was zu deinem Leben passt.",
+   "Text": "Such dir aus, was zu deinem Leben passt.",
    "Seite": "Helfen: Überblick",
    "Wo": "Ganz oben, Text"
   },
