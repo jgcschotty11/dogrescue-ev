@@ -3,6 +3,9 @@ name: Google Sheet auf die Website holen
 on:
   schedule:
     - cron: "7,37 4-21 * * *"
+  push:                       # sprachen.json geändert: Dateien pro Sprache neu bauen
+    branches: [main]
+    paths: ["sprachen.json", "uebersetzung.json"]
   workflow_dispatch:          # von Hand: Actions, diese Aufgabe, "Run workflow"
 
 permissions:
@@ -17,11 +20,13 @@ jobs:
       - uses: actions/checkout@v5
       - name: Sheet lesen und speichern
         run: python3 scripts/sheet_holen.py
+      - name: Eine kleine Datei pro Sprache
+        run: python3 scripts/sprachen_teilen.py
       - name: Veröffentlichen, wenn sich etwas geändert hat
         run: |
           # GitHub schaltet Zeitpläne nach 60 Tagen ohne Änderung ab. Darum spätestens alle 40 Tage ein Lebenszeichen.
           if [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt 3456000 ]; then date -u +%F > scripts/lebenszeichen.txt; fi
-          git add -A daten.json uebersetzung.json scripts
+          git add -A daten.json uebersetzung.json sprache scripts
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git config user.name "sheet-sync"
           git config user.email "sheet-sync@users.noreply.github.com"

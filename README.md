@@ -47,3 +47,7 @@ Einstellungen, „Helfer zeigen“.
 ## Pfotenfreund
 
 Regelmäßig spenden (monatlich oder jährlich) ohne Mitgliedschaft. Solange im Tab Einstellungen "Mitgliedschaft zeigen" auf nein steht, zeigt die Seite Helfen die Kachel Pfotenfreund, und Woofi antwortet auf Fragen zur Mitgliedschaft mit dem Pfotenfreund. Name und Texte: Tab Texte (Hilfe 7, Spenden Pfotenfreund) und Tab Helfer.
+
+## Schnelles Laden
+
+Die Seite erscheint, sobald `daten.json` und die Sprache da sind. `orte.csv` (Postleitzahlen) kommt danach. `sprache/*.json` baut `scripts/sprachen_teilen.py` aus `sprachen.json` und `uebersetzung.json`, automatisch bei jeder Änderung. Nur `sprachen.json` von Hand ändern, nie die Dateien in `sprache/`.
