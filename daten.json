@@ -4980,8 +4980,8 @@
   },
   {
    "Frage": "Was kostet ein Hund?",
-   "Antwort": "Wir vermitteln unsere Hunde gegen eine Schutzgebühr. Wie hoch sie ist, sagt dir der Verein. Dein Hund ist dann geimpft, gechippt, kastriert und gegen Parasiten behandelt.",
-   "Stichwörter": "Preis, Schutzgebühr, Kosten, teuer",
+   "Antwort": "Die Schutzgebühr liegt bei etwa 450 Euro. Den genauen Betrag sagt dir der Verein. Dein Hund ist dann geimpft, gechippt, kastriert und gegen Parasiten behandelt.",
+   "Stichwörter": "Preis, Schutzgebühr, Kosten, teuer, 450 Euro",
    "Knopf führt zu": "",
    "Dazu zeigen": "Telefon",
    "Am Anfang zeigen": "",
@@ -5664,7 +5664,7 @@
   },
   {
    "Frage": "Was kostet der Freilauf?",
-   "Antwort": "Nichts, und der Kaffee ist auch umsonst. Über eine Spende freuen wir uns natürlich.",
+   "Antwort": "Der Freilauf ist kostenlos. Spenden sind immer willkommen.",
    "Stichwörter": "Eintritt, Freilauf Gebühr, kostenlos",
    "Knopf führt zu": "Freilauf und Termine",
    "Dazu zeigen": "",

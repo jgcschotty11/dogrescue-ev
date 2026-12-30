@@ -307,19 +307,19 @@
   "Ile kosztuje pies?",
   "Сколько стоит собака?"
  ],
- "Wir vermitteln unsere Hunde gegen eine Schutzgebühr. Wie hoch sie ist, sagt dir der Verein. Dein Hund ist dann geimpft, gechippt, kastriert und gegen Parasiten behandelt.": [
-  "We rehome our dogs for a nominal adoption fee. The organization will tell you how much it is. Your dog will then be vaccinated, microchipped, neutered/spayed, and treated for parasites.",
-  "Köpeklerimizi cüzi bir sahiplendirme ücreti karşılığında yuvalarına veriyoruz. Kuruluş size ücretin ne kadar olduğunu bildirecektir. Köpeğiniz daha sonra aşılanacak, mikroçip takılacak, kısırlaştırılacak ve parazitlere karşı tedavi edilecektir.",
-  "نعيد إيواء كلابنا مقابل رسوم تبني رمزية. ستخبرك المنظمة بالقيمة. بعد ذلك، سيتم تطعيم كلبك، وزرع شريحة تعريفية له، وتعقيمه، ومعالجته من الطفيليات.",
-  "Przyjmujemy psy do adopcji za symboliczną opłatę adopcyjną. Organizacja poinformuje Cię o wysokości opłaty. Twój pies zostanie zaszczepiony, zaczipowany, wykastrowany/wysterylizowany i odrobaczony.",
-  "Мы пристраиваем наших собак за символическую плату. Организация сообщит вам ее размер. После этого вашей собаке сделают прививки, установят микрочип, проведут стерилизацию/кастрацию и обработку от паразитов."
+ "Die Schutzgebühr liegt bei etwa 450 Euro. Den genauen Betrag sagt dir der Verein. Dein Hund ist dann geimpft, gechippt, kastriert und gegen Parasiten behandelt.": [
+  "The adoption fee is approximately 450 euros. The association will tell you the exact amount. Your dog will then be vaccinated, microchipped, neutered/spayed, and treated for parasites.",
+  "Sahiplenme ücreti yaklaşık 450 euro'dur. Dernek size kesin tutarı bildirecektir. Köpeğiniz daha sonra aşılanacak, mikroçip takılacak, kısırlaştırılacak ve parazitlere karşı tedavi edilecektir.",
+  "تبلغ رسوم التبني حوالي 450 يورو. ستخبرك الجمعية بالمبلغ الدقيق. بعد ذلك، سيتم تطعيم كلبك، وزرع شريحة تعريفية له، وتعقيمه، ومعالجته من الطفيليات.",
+  "Opłata adopcyjna wynosi około 450 euro. Dokładną kwotę poda Ci stowarzyszenie. Twój pies zostanie zaszczepiony, zaczipowany, wykastrowany/wysterylizowany i odrobaczony.",
+  "Стоимость усыновления составляет приблизительно 450 евро. Точную сумму вам сообщит ассоциация. После этого вашей собаке сделают прививки, установят микрочип, проведут стерилизацию/кастрацию и обработку от паразитов."
  ],
- "Preis, Schutzgebühr, Kosten, teuer": [
-  "Price, protection fee, costs, expensive",
-  "Fiyat, koruma ücreti, maliyetler, pahalı",
-  "السعر، رسوم الحماية، التكاليف، باهظ الثمن",
-  "Cena, opłata za ochronę, koszty, drogie",
-  "Цена, плата за защиту, расходы, дорого"
+ "Preis, Schutzgebühr, Kosten, teuer, 450 Euro": [
+  "Price, protection fee, costs, expensive, 450 euros",
+  "Fiyat, koruma ücreti, masraflar, pahalı, 450 euro",
+  "السعر، رسوم الحماية، التكاليف، باهظ الثمن، 450 يورو",
+  "Cena, opłata za ochronę, koszty, drogo, 450 euro",
+  "Цена, страховой взнос, расходы, дорого, 450 евро"
  ],
  "Welche Voraussetzungen muss ich erfüllen?": [
   "What requirements do I need to meet?",
@@ -1889,12 +1889,12 @@
   "Ile kosztuje wolnobieg?",
   "Сколько стоит трещотка?"
  ],
- "Nichts, und der Kaffee ist auch umsonst. Über eine Spende freuen wir uns natürlich.": [
-  "Nothing, and the coffee is free too. Of course, we'd appreciate a donation.",
-  "Hiçbir şey, kahve de ücretsiz. Tabii ki, bağış yaparsanız memnuniyet duyarız.",
-  "لا شيء، والقهوة مجانية أيضاً. بالطبع، سنكون ممتنين لأي تبرع.",
-  "Nic, a kawa też jest darmowa. Oczywiście, bylibyśmy wdzięczni za darowiznę.",
-  "Ничего, и кофе тоже бесплатный. Конечно, мы будем благодарны за пожертвование."
+ "Der Freilauf ist kostenlos. Spenden sind immer willkommen.": [
+  "The off-leash area is free. Donations are always welcome.",
+  "Köpeklerin tasmasız gezebileceği alan ücretsizdir. Bağışlar her zaman memnuniyetle karşılanır.",
+  "المنطقة المخصصة للكلاب بدون قيود مجانية. التبرعات مرحب بها دائماً.",
+  "Strefa bez smyczy jest bezpłatna. Darowizny są zawsze mile widziane.",
+  "Зона для выгула собак без поводка бесплатна. Пожертвования всегда приветствуются."
  ],
  "Eintritt, Freilauf Gebühr, kostenlos": [
   "Entry fee, free play fee, free",
