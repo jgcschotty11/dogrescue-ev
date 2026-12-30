@@ -94,6 +94,11 @@
    "Feld": "Design",
    "Wert": "Kräftig",
    "Erklärung": "Aussehen der ganzen Website. Kräftig = bunt mit freigestellten Hunden. Warm = ruhige Naturtöne mit echten Fotos. Original = wie die bisherige Website dogrescue.de. Texte und Hunde bleiben gleich."
+  },
+  {
+   "Feld": "Helfer zeigen",
+   "Wert": "ja",
+   "Erklärung": "ja oder nein. Zeigt oder versteckt den Knopf „Frag Woofi“ unten rechts. Kostenlos, ohne KI."
   }
  ],
  "Texte": [
@@ -984,6 +989,30 @@
    "Text": "Woofi Translator",
    "Seite": "Alle Seiten",
    "Wo": "Hund mit Hut, Wolke: steht zuerst da, dahinter laufen drei Punkte"
+  },
+  {
+   "Stelle": "Helfer Knopf",
+   "Text": "Frag Woofi",
+   "Seite": "Alle Seiten",
+   "Wo": "Knopf unten rechts und Überschrift des Helfers"
+  },
+  {
+   "Stelle": "Helfer Begrüßung",
+   "Text": "Was möchtest du wissen?",
+   "Seite": "Alle Seiten",
+   "Wo": "Helfer, über dem Eingabefeld"
+  },
+  {
+   "Stelle": "Helfer Hinweis",
+   "Text": "Ich bin ein Programm und kenne nur, was auf dieser Website steht. Deine Frage bleibt auf deinem Gerät.",
+   "Seite": "Alle Seiten",
+   "Wo": "Helfer, kleine Zeile ganz unten"
+  },
+  {
+   "Stelle": "Helfer weiß nichts",
+   "Text": "Dazu habe ich noch keine Antwort. Ruf an oder schreib uns.",
+   "Seite": "Alle Seiten",
+   "Wo": "Helfer, wenn er keine Antwort findet"
   }
  ],
  "Hunde": [
@@ -4920,6 +4949,251 @@
    "Jahr": "2022 oder später, geschätzt",
    "Alter damals": "",
    "Text damals": "",
+   "Sichtbar": "ja"
+  }
+ ],
+ "Helfer": [
+  {
+   "Frage": "Welche Hunde suchen gerade ein Zuhause?",
+   "Antwort": "Diese Hunde warten auf ihre Menschen. Schreib mir auch gern, wie dein Hund sein soll, zum Beispiel: klein, mag Kinder, bei Hildesheim.",
+   "Stichwörter": "Hunde ansehen, alle Hunde, wie viele Hunde, Tierheim",
+   "Knopf führt zu": "Alle Hunde",
+   "Dazu zeigen": "Hunde",
+   "Am Anfang zeigen": "ja",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie kann ich einen Hund kennenlernen?",
+   "Antwort": "Such dir einen Hund aus und schreib uns. Du triffst ihn dann allein oder beim Freilauf in Haimar.",
+   "Stichwörter": "besuchen, treffen, anschauen, Interesse",
+   "Knopf führt zu": "Alle Hunde",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was kostet ein Hund?",
+   "Antwort": "Was auf dich zukommt, sagt dir der Verein gern direkt.",
+   "Stichwörter": "Preis, Schutzgebühr, Kosten, teuer",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Welche Voraussetzungen muss ich erfüllen?",
+   "Antwort": "Schreib uns kurz, wie du wohnst und welche Erfahrung du hast. Vor dem Einzug besuchen wir dich zu Hause und klären offene Fragen.",
+   "Stichwörter": "Wohnung, Garten, Vermieter, berufstätig, Erfahrung, Anfänger, Vorkontrolle",
+   "Knopf führt zu": "Kontakt",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wo leben die Hunde?",
+   "Antwort": "Die meisten leben auf Pflegestellen in Deutschland, andere sind noch in Rumänien. Auf der Karte siehst du, welcher Hund in deiner Nähe ist.",
+   "Stichwörter": "Karte, Nähe, Ort",
+   "Knopf führt zu": "Alle Hunde",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Welche Hunde kommen bald?",
+   "Antwort": "Manche Hunde sind noch in Rumänien oder gerade auf der Reise. Du kannst dich schon jetzt für sie melden.",
+   "Stichwörter": "neue Hunde, unterwegs, Ankunft",
+   "Knopf führt zu": "Neu, kommt bald",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie kann ich helfen?",
+   "Antwort": "Mit Geld, Zeit oder einem Platz zu Hause. Such dir aus, was zu deinem Leben passt.",
+   "Stichwörter": "unterstützen, mitmachen, Ehrenamt",
+   "Knopf führt zu": "Helfen",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "ja",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie kann ich spenden?",
+   "Antwort": "Per Überweisung oder über PayPal, einmalig oder monatlich. Auf der Seite Spenden findest du alles dazu.",
+   "Stichwörter": "Überweisung, PayPal, IBAN, Konto, Geld",
+   "Knopf führt zu": "Spenden",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Bekomme ich eine Spendenquittung?",
+   "Antwort": "Ja, auf Anfrage. Schreib uns einfach.",
+   "Stichwörter": "Quittung, Steuer, Bescheinigung, absetzen",
+   "Knopf führt zu": "Kontakt",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wofür werden Spenden gebraucht?",
+   "Antwort": "Wir arbeiten ehrenamtlich. Futter, Tierarzt, Kastrationen und Transport müssen trotzdem bezahlt werden.",
+   "Stichwörter": "wohin geht das Geld, verwendet",
+   "Knopf führt zu": "Spenden",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was ist eine Patenschaft?",
+   "Antwort": "Du übernimmst einen Teil der Kosten für einen bestimmten Hund, bis er vermittelt ist.",
+   "Stichwörter": "Pate, Patin",
+   "Knopf führt zu": "Pate werden",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie werde ich Pflegestelle?",
+   "Antwort": "Du gibst einem Hund ein Zuhause auf Zeit, bis seine Familie gefunden ist. Schreib uns oder ruf an. Dann suchen wir gemeinsam einen Hund, der zu dir passt.",
+   "Stichwörter": "Pflegehund, Pflegefamilie, zeitweise aufnehmen",
+   "Knopf führt zu": "Pflegestelle",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "ja",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie werde ich Mitglied?",
+   "Antwort": "Als Mitglied trägst du den Verein dauerhaft mit. Schreib uns oder ruf an.",
+   "Stichwörter": "Mitgliedschaft, beitreten, Beitrag",
+   "Knopf führt zu": "Mitglied werden",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Welche Sachspenden braucht ihr?",
+   "Antwort": "Sachspenden nehmen wir beim Freilauf in Haimar an. Ruf bitte kurz vorher an.",
+   "Stichwörter": "Futter, Decken, Leinen, Spielzeug, Wunschliste",
+   "Knopf führt zu": "Sachspenden",
+   "Dazu zeigen": "Wunschliste",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Kann unsere Firma helfen?",
+   "Antwort": "Ja. Ihr könnt Kosten übernehmen oder eine Sammelbox aufstellen.",
+   "Stichwörter": "Unternehmen, Betrieb, Sponsor",
+   "Knopf führt zu": "Für Firmen",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wann ist Freilauf?",
+   "Antwort": "Du bist mit und ohne Hund willkommen. Die Fläche ist rund 2.000 m² groß und sicher eingezäunt.",
+   "Stichwörter": "Hundewiese, Auslauf, Uhrzeit, Haimar",
+   "Knopf führt zu": "Freilauf und Termine",
+   "Dazu zeigen": "Freilaufzeiten",
+   "Am Anfang zeigen": "ja",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Welche Veranstaltungen gibt es?",
+   "Antwort": "Das steht als Nächstes an:",
+   "Stichwörter": "Termine, Fest, Sommerfest",
+   "Knopf führt zu": "Freilauf und Termine",
+   "Dazu zeigen": "Nächste Termine",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wer passt auf meinen Hund auf?",
+   "Antwort": "In der Hilfe-Börse helfen sich Hundehalter aus der Nähe gegenseitig, ohne Bezahlung.",
+   "Stichwörter": "Urlaub, Krankenhaus, Gassi, Betreuung, Hundesitter, Börse",
+   "Knopf führt zu": "Hilfe-Börse",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "ja",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Mein Hund braucht dringend Hilfe",
+   "Antwort": "Ruf uns an, Tag und Nacht. Ist der Hund verletzt oder krank, ruf zuerst eine Tierarztpraxis oder Tierklinik an.",
+   "Stichwörter": "Notfall, verletzt, vergiftet, Hund in Not",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Ich habe einen Hund gefunden",
+   "Antwort": "Ruf uns an. Melde den Hund bitte auch bei der Stadt oder Gemeinde, vielleicht wird er schon gesucht.",
+   "Stichwörter": "zugelaufen, Streuner, Fundhund",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Mein Hund ist weg",
+   "Antwort": "Ruf uns an. Melde ihn auch bei der Stadt oder Gemeinde, bei Tierheimen in der Nähe und bei dem Haustierregister, in dem er eingetragen ist.",
+   "Stichwörter": "entlaufen, vermisst, weggelaufen",
+   "Knopf führt zu": "",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wer steckt hinter dem Verein?",
+   "Antwort": "Petra Sakar hat Dog Rescue 2018 mit einem kleinen Team gegründet. Belinda Grassi ist 1. Vorsitzende.",
+   "Stichwörter": "Petra, Belinda, Vorstand, über euch, Gründerin",
+   "Knopf führt zu": "Petra und Belinda",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Ist der Verein gemeinnützig?",
+   "Antwort": "Ja, der Verein ist als gemeinnützig anerkannt.",
+   "Stichwörter": "seriös, anerkannt",
+   "Knopf führt zu": "Petra und Belinda",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Was macht ihr in Rumänien?",
+   "Antwort": "Unsere Tierschützerin Cristina versorgt Hunde vor Ort. Gemeinsam mit Tierärzten organisieren wir Kastrationen, damit weniger Welpen auf der Straße landen.",
+   "Stichwörter": "Cristina, Straßenhunde, Ausland",
+   "Knopf führt zu": "Rumänien",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Bietet ihr Hundetraining an?",
+   "Antwort": "Belinda ist auch Hundetrainerin mit eigener Praxis. Das ist ihr eigenes Angebot und unabhängig vom Verein.",
+   "Stichwörter": "Hundeschule, Erziehung, Trainer",
+   "Knopf führt zu": "Petra und Belinda",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wie erreiche ich euch?",
+   "Antwort": "Ruf an oder schreib uns. Wir arbeiten ehrenamtlich und melden uns, so schnell wir können.",
+   "Stichwörter": "Kontakt, Telefon, E-Mail, Nummer",
+   "Knopf führt zu": "Kontakt",
+   "Dazu zeigen": "Telefon",
+   "Am Anfang zeigen": "ja",
+   "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Wo seid ihr?",
+   "Antwort": "Der Verein sitzt in Sehnde bei Hannover.",
+   "Stichwörter": "Adresse, Anfahrt, Standort",
+   "Knopf führt zu": "Kontakt",
+   "Dazu zeigen": "Adresse",
+   "Am Anfang zeigen": "",
    "Sichtbar": "ja"
   }
  ]

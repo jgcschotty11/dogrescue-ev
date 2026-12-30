@@ -37,3 +37,9 @@ Deutsch ist die Ausgangssprache. `sprachen.json` enthält Englisch, Türkisch, A
 ## Texte ändern
 
 Alle Texte stehen im Google Sheet, Tab „Texte“: Seite, genaue Stelle, Text. Mit `?texte` an der Adresse zeigt die Website beim Antippen, in welchem Tab und in welcher Zeile ein Text steht.
+
+## Woofi, der Helfer
+
+`helfer.js` beantwortet Fragen ohne KI, ohne fremden Dienst und ohne Kosten. Alles läuft im Gerät des Besuchers. Die Antworten stehen
+im Google Sheet, Tab „Helfer“. Dazu nutzt er die Tabs Fragen, Hunde, Freilauf, Termine und Wunschliste. Ein und aus:
+Einstellungen, „Helfer zeigen“.
