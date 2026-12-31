@@ -2,7 +2,7 @@
    (Tabs Helfer, Fragen, Hunde, Freilauf, Termine, Wunschliste). Wird erst beim ersten Öffnen geladen und nutzt
    die Funktionen aus index.html, die dort bei „Woofi“ übergeben werden (H). Neue Antworten kommen in den Tab Helfer, nicht hierher. */
 window.helfer = H => {
-  const { GR, hr, tr, tx, T, S, crit, all, here, age, bei, fo, li, col, src, slug, st, ver, e, ja, ask, tel, eur, fl, term, paras, AL, draw, $ } = H;
+  const { vml, vda, vrow, GR, hr, tr, tx, T, S, crit, all, here, age, bei, fo, li, col, src, slug, st, ver, e, ja, ask, tel, eur, fl, term, paras, AL, draw, $ } = H;
   const falt = s => String(s || '').toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/ı/g, 'i').replace(/ł/g, 'l')
     .normalize('NFD').replace(/\p{M}/gu, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   /* Begriffe in allen sechs Sprachen. Trifft ein Muster die Frage und auch Frage oder Stichwörter einer Zeile, passt die Zeile.
@@ -134,7 +134,10 @@ window.helfer = H => {
   function antwort(q) {
     const t = falt(q), W = ' ' + t + ' ', l = suche(q), top = l[0], p = top?.p || 0, rest = l.slice(1).filter(x => x.p > Math.max(.6, p * .55) && x.f !== top.f).slice(0, 2);
     const eilig = ['notfall', 'gift', 'gefunden', 'weg', 'abgeben'].some(k => B[k][1].test(t));
-    if (eilig && p >= .8) return karte(top, rest, q);
+    /* Vermisste Hunde aus dem Tab Vermisst: nach Namen, oder wenn jemand einen Hund vermisst oder gefunden hat */
+    const vm = vml().find(x => W.includes(' ' + falt(x.Name) + ' ')); if (vm) return `<h3>${e(vm.Name)}</h3>${vrow(vm)}`;
+    const vl = vml().filter(x => !vda(x)), vs = ['gefunden', 'weg'].some(k => B[k][1].test(t)) && vl.length ? `<h3>Diese Hunde werden gerade vermisst</h3>${vl.map(vrow).join('')}` : '';
+    if (eilig && p >= .8) return karte(top, rest, q) + vs;
     const h = all().find(d => W.includes(' ' + falt(d.Name) + ' ') || W.includes(' ' + falt(d.Name) + 's ')); if (h) return hundAntwort(h, q);
     const f = (H.D['Zuhause gefunden'] || []).find(x => ja(x.Sichtbar) && falt(x.Name).length > 2 && W.includes(' ' + falt(x.Name) + ' ')); if (f && p < .8) return `<h3>${e(f.Name)}</h3><p>${e(f.Name)} hat schon ein Zuhause gefunden.</p><div class="r"><a class="b" href="#gefunden"><span>Zur Seite:</span> <span>Zuhause gefunden</span></a></div>`;
     let C = crit((/^\S+$/.test(q.trim()) ? 'bei ' : '') + q.replace(/vermittel\p{L}*|freilauf\p{L}*|weglaufen/giu, ' ')).filter(c => c.n !== 'mag andere Hunde' || /ander|zweit|erst|vertraeg|versteh|schon|artgen|other|second|ikinci|diger|اخري|ثان|drug|inn|втор|друг/.test(t));

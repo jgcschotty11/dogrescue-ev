@@ -9,6 +9,9 @@ import csv, io, json, pathlib, re, sys, time, urllib.parse, urllib.request
 SHEET = "1lUTfNKGQ16DUXG5_o_UvQ3wuIQNbcRcWLcokI76IPgg"
 DATEN, UEB = pathlib.Path("daten.json"), pathlib.Path("uebersetzung.json")
 FEST = {"Texte": "Stelle", "Einstellungen": "Feld"}  # Zeilen, die die Seite immer braucht
+# Darf leer sein: dann wird gerade kein Hund vermisst
+VERMISST = ["Name", "Status", "Vermisst seit", "PLZ", "Ort", "Straße oder Gegend", "Geschlecht", "Rasse", "Geboren", "Farbe", "Kennzeichen",
+            "Wichtig", "Nicht einfangen", "TASSO-Nummer", "Fotos", "Telefon für Sichtungen", "Besitzer einverstanden", "Zuletzt geprüft"]
 KOPF = {}
 
 
@@ -58,17 +61,25 @@ def schreiben(datei, inhalt):
 def main():
     alt = json.loads(DATEN.read_text(encoding="utf-8"))
     neu, fehler = {}, []
+    alt.setdefault("Vermisst", [])
     for tab, zeilen in alt.items():
-        spalten = list(zeilen[0])
+        spalten = VERMISST if tab == "Vermisst" else list(zeilen[0])
         try:
             roh = tabelle(tab, spalten[:2])
-            if not roh:
+            if not roh and tab != "Vermisst":
                 raise ValueError("keine Zeilen")
             neu[tab] = [{s: x.get(s, "") for s in spalten} for x in roh]
             for x in neu[tab]:
                 x.update({k: zahl(v) for k, v in x.items() if k.endswith("in Euro")})
                 if re.fullmatch(r"\d{4}", x.get("PLZ", "")):
                     x["PLZ"] = "0" + x["PLZ"]
+            if tab == "Vermisst":  # Fotos und Telefon des Besitzers nur mit seinem Ja, das Telefon nur während der Suche
+                neu[tab] = [x for x in neu[tab] if x["Name"] and x["Status"] in ("vermisst", "wieder da")]
+                for x in neu[tab]:
+                    if x["Besitzer einverstanden"].lower() != "ja":
+                        x["Fotos"] = x["Telefon für Sichtungen"] = ""
+                    if x["Status"] != "vermisst":
+                        x["Telefon für Sichtungen"] = ""
             if tab in FEST:
                 da = {x[FEST[tab]] for x in neu[tab]}
                 neu[tab] += [x for x in zeilen if x[FEST[tab]] not in da]
