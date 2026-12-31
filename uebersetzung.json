@@ -209,6 +209,13 @@
   "Klub czyta każdy wpis, zanim się tu pojawi. Twój adres e-mail i numer telefonu nigdy nie będą wyświetlane na tej stronie.",
   "Клуб проверяет каждую запись, прежде чем она появится здесь. Ваш адрес электронной почты и номер телефона никогда не будут отображаться на этой странице."
  ],
+ "Verantwortlich für Inhalt und Gestaltung: Petra Sakar, Anschrift wie oben": [
+  "Responsible for content and design: Petra Sakar, address as above",
+  "İçerik ve tasarım sorumlusu: Petra Sakar, adresi yukarıda belirtilmiştir.",
+  "مسؤولة عن المحتوى والتصميم: بيترا ساكار، العنوان كما هو مذكور أعلاه",
+  "Odpowiedzialna za treść i projekt: Petra Sakar, adres jak wyżej",
+  "Ответственная за контент и дизайн: Петра Сакар, адрес указан выше."
+ ],
  "Woofi Translator": [
   "Woofi Translator",
   "Woofi Çevirmen",
@@ -313,6 +320,118 @@
   "أولاً، اتصلوا بمنظمة TASSO؛ لديهم موظفون متاحون على مدار الساعة. أبلغوا الشرطة والبلدية وملاجئ الحيوانات القريبة. ثم أرسلوا لنا صورة ورقم هاتفكم. سنراجع البلاغ وننشره هنا.",
   "Najpierw zadzwoń do TASSO; mają kogoś dostępnego o każdej porze dnia i nocy. Powiadom również policję, miasto i pobliskie schroniska dla zwierząt. Następnie prześlij nam zdjęcie i swój numer telefonu. Przeanalizujemy zgłoszenie i opublikujemy je tutaj.",
   "Сначала позвоните в TASSO; у них есть сотрудники, доступные круглосуточно. Также сообщите в полицию, городские власти и ближайшие приюты для животных. Затем пришлите нам фотографию и свой номер телефона. Мы рассмотрим сообщение и опубликуем его здесь."
+ ],
+ "Wir prüfen Links zu anderen Websites sorgfältig. Für deren Inhalt sind allein die Betreiber verantwortlich, wir übernehmen dafür keine Haftung.": [
+  "We carefully check links to other websites. The operators of those websites are solely responsible for their content; we accept no liability for it.",
+  "Diğer web sitelerine verilen bağlantıları dikkatlice kontrol ediyoruz. Bu web sitelerinin operatörleri, içeriklerinden tamamen sorumludur; biz bu konuda hiçbir sorumluluk kabul etmiyoruz.",
+  "نتحقق بعناية من الروابط المؤدية إلى مواقع إلكترونية أخرى. يتحمل مشغلو تلك المواقع المسؤولية الكاملة عن محتواها، ولا نتحمل نحن أي مسؤولية عنه.",
+  "Starannie sprawdzamy linki do innych stron internetowych. Za ich treść odpowiadają wyłącznie operatorzy tych stron; nie ponosimy za nią żadnej odpowiedzialności.",
+  "Мы тщательно проверяем ссылки на другие веб-сайты. Ответственность за их содержание несут исключительно владельцы этих веб-сайтов; мы не несем за это никакой ответственности."
+ ],
+ "So gehen wir mit deinen Daten um.": [
+  "This is how we handle your data.",
+  "Verilerinizi bu şekilde işliyoruz.",
+  "هكذا نتعامل مع بياناتك.",
+  "W ten sposób przetwarzamy Twoje dane.",
+  "Вот как мы обрабатываем ваши данные."
+ ],
+ "Wer verantwortlich ist": [
+  "Who is responsible",
+  "Kim sorumlu?",
+  "من المسؤول",
+  "Kto jest odpowiedzialny",
+  "Кто несёт ответственность?"
+ ],
+ "Tierschutzverein Dog Rescue e.V., vertreten durch Petra Sakar, Gretenberger Str. 65, 31319 Sehnde. Dorthin kannst du dich mit allen Fragen zum Datenschutz wenden.": [
+  "The animal welfare organization Dog Rescue e.V., represented by Petra Sakar, Gretenberger Str. 65, 31319 Sehnde, is responsible for all questions regarding data protection.",
+  "Hayvan refahı örgütü Dog Rescue e.V., Petra Sakar tarafından temsil edilmekte olup, adresi Gretenberger Str. 65, 31319 Sehnde'dir ve veri koruma ile ilgili tüm sorulardan sorumludur.",
+  "تتولى منظمة رعاية الحيوان Dog Rescue e.V.، التي يمثلها بيترا ساكار، Gretenberger Str. 65، 31319 Sehnde، مسؤولية جميع الأسئلة المتعلقة بحماية البيانات.",
+  "Za wszelkie kwestie związane z ochroną danych odpowiada organizacja zajmująca się dobrostanem zwierząt Dog Rescue e.V., reprezentowana przez Petrę Sakar, Gretenberger Str. 65, 31319 Sehnde.",
+  "Ответственность за все вопросы, касающиеся защиты данных, несет организация по защите животных Dog Rescue e.V., представленная Петрой Сакар по адресу: Gretenberger Str. 65, 31319 Sehnde."
+ ],
+ "Wenn du die Website besuchst": [
+  "When you visit the website",
+  "Web sitesini ziyaret ettiğinizde",
+  "عند زيارتك للموقع الإلكتروني",
+  "Kiedy odwiedzasz stronę internetową",
+  "Когда вы посещаете веб-сайт"
+ ],
+ "Die Website liegt bei GitHub, einem Unternehmen in den USA. GitHub speichert bei jedem Besuch technische Daten wie deine IP-Adresse, damit die Seite sicher läuft. Wir selbst sehen diese Daten nicht. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren Website (Art. 6 Abs. 1 f DSGVO).": [
+  "This website is hosted on GitHub, a US-based company. GitHub stores technical data such as your IP address with each visit to ensure the site runs securely. We do not have access to this data ourselves. The legal basis for this is our legitimate interest in a secure website (Art. 6 para. 1 f GDPR).",
+  "Bu web sitesi, ABD merkezli bir şirket olan GitHub'da barındırılmaktadır. GitHub, sitenin güvenli bir şekilde çalışmasını sağlamak için her ziyaretinizde IP adresiniz gibi teknik verileri saklar. Bu verilere kendimiz erişemeyiz. Bunun yasal dayanağı, güvenli bir web sitesine sahip olma konusundaki meşru menfaatimizdir (GDPR Madde 6, paragraf 1, f).",
+  "هذا الموقع مُستضاف على منصة GitHub، وهي شركة أمريكية. تقوم GitHub بتخزين بيانات تقنية، مثل عنوان IP الخاص بك، مع كل زيارة لضمان تشغيل الموقع بأمان. لا نملك صلاحية الوصول إلى هذه البيانات. ويستند هذا الإجراء إلى مصلحتنا المشروعة في توفير موقع إلكتروني آمن (المادة 6، الفقرة 1، البند و من اللائحة العامة لحماية البيانات).",
+  "Ta strona internetowa jest hostowana na platformie GitHub, firmie z siedzibą w USA. GitHub przechowuje dane techniczne, takie jak adres IP, przy każdej wizycie, aby zapewnić bezpieczeństwo witryny. Sami nie mamy dostępu do tych danych. Podstawą prawną jest nasz uzasadniony interes w zapewnieniu bezpieczeństwa witryny (art. 6 ust. 1 lit. f RODO).",
+  "Этот веб-сайт размещен на платформе GitHub, американской компании. GitHub сохраняет технические данные, такие как ваш IP-адрес, при каждом посещении, чтобы обеспечить безопасную работу сайта. Мы сами не имеем доступа к этим данным. Правовой основой для этого является наш законный интерес в обеспечении безопасности веб-сайта (ст. 6, п. 1, f GDPR)."
+ ],
+ "Was auf deinem Gerät bleibt": [
+  "What stays on your device",
+  "Cihazınızda neler kalır?",
+  "ما الذي يبقى على جهازك",
+  "Co pozostaje na Twoim urządzeniu",
+  "Что остаётся на вашем устройстве"
+ ],
+ "Wir setzen keine Cookies und zählen keine Besucher. Dein Browser merkt sich nur auf deinem Gerät, welche Sprache du gewählt hast, welche Hunde du gemerkt hast, welches Design gilt und ob du Animationen ausgeschaltet hast. Deine Fragen an Woofi und deine Suche nach einem Ort bleiben auch auf deinem Gerät.": [
+  "We don't use cookies and we don't count visitors. Your browser only remembers your chosen language, which dogs you've spotted, your current theme, and whether you've disabled animations. Your questions to Woofi and your location searches also remain on your device.",
+  "Çerez kullanmıyoruz ve ziyaretçi sayımı yapmıyoruz. Tarayıcınız yalnızca seçtiğiniz dili, gördüğünüz köpekleri, mevcut temanızı ve animasyonları devre dışı bırakıp bırakmadığınızı hatırlar. Woofi'ye sorduğunuz sorular ve konum aramalarınız da cihazınızda kalır.",
+  "لا نستخدم ملفات تعريف الارتباط ولا نحصي عدد الزوار. يتذكر متصفحك فقط لغتك المختارة، والكلاب التي شاهدتها، ومظهرك الحالي، وما إذا كنت قد عطلت الرسوم المتحركة. كما تبقى أسئلتك لـ Woofi وعمليات البحث عن المواقع على جهازك.",
+  "Nie używamy plików cookie i nie zliczamy odwiedzających. Twoja przeglądarka zapamiętuje jedynie wybrany język, psy, które zauważyłeś, aktualny motyw i informację o tym, czy wyłączyłeś animacje. Twoje pytania do Woofi i wyszukiwanie lokalizacji również pozostają na Twoim urządzeniu.",
+  "Мы не используем файлы cookie и не считаем посетителей. Ваш браузер запоминает только выбранный вами язык, каких собак вы видели, текущую тему оформления и отключена ли анимация. Ваши вопросы к Woofi и результаты поиска местоположения также остаются на вашем устройстве."
+ ],
+ "Wenn du uns schreibst": [
+  "If you write to us",
+  "Bize yazarsanız",
+  "إذا راسلتنا",
+  "Jeśli do nas napiszesz",
+  "Если вы напишете нам"
+ ],
+ "Aus dem Kontaktformular bekommen wir das Thema, deinen Namen, deine Telefonnummer oder E-Mail-Adresse und deine Nachricht. Ein Dienst von Google schickt sie uns als E-Mail. Dabei können Daten in die USA gelangen. Wir nutzen sie nur, um dir zu antworten, und löschen sie, wenn wir sie nicht mehr brauchen (Art. 6 Abs. 1 b und f DSGVO).": [
+  "From the contact form, we receive the topic, your name, your phone number or email address, and your message. A Google service sends this information to us as an email. Data may be transferred to the USA in this process. We only use it to reply to you and delete it when we no longer need it (Art. 6 para. 1 b and f GDPR).",
+  "İletişim formundan konu, adınız, telefon numaranız veya e-posta adresiniz ve mesajınız bize iletilir. Bir Google hizmeti bu bilgileri bize e-posta olarak gönderir. Bu süreçte veriler ABD'ye aktarılabilir. Bu verileri yalnızca size yanıt vermek için kullanırız ve artık ihtiyacımız kalmadığında sileriz (GDPR Madde 6, paragraf 1, b ve f).",
+  "نتلقى من نموذج الاتصال موضوع الرسالة، واسمك، ورقم هاتفك أو بريدك الإلكتروني، ورسالتك. تُرسل إلينا خدمة جوجل هذه المعلومات عبر البريد الإلكتروني. قد تُنقل البيانات إلى الولايات المتحدة الأمريكية خلال هذه العملية. نستخدم هذه البيانات فقط للرد عليك، ونحذفها عندما لا نعود بحاجة إليها (المادة 6، الفقرة 1، البندين ب و و من اللائحة العامة لحماية البيانات).",
+  "Z formularza kontaktowego otrzymujemy temat, Twoje imię i nazwisko, numer telefonu lub adres e-mail oraz wiadomość. Usługa Google przesyła nam te informacje w formie wiadomości e-mail. W tym procesie dane mogą zostać przesłane do Stanów Zjednoczonych. Wykorzystujemy je wyłącznie do udzielenia Ci odpowiedzi i usuwamy, gdy nie są już potrzebne (art. 6 ust. 1 lit. b i f RODO).",
+  "Из формы обратной связи мы получаем тему сообщения, ваше имя, номер телефона или адрес электронной почты, а также ваше сообщение. Сервис Google отправляет нам эту информацию по электронной почте. В процессе передачи данные могут передаваться в США. Мы используем их только для ответа вам и удаляем, когда они нам больше не нужны (ст. 6, п. 1 b и f GDPR)."
+ ],
+ "Dein Eintrag ist öffentlich, dein Vorname, deine E-Mail-Adresse und deine Nummer nicht. Deinen Vornamen sieht, wer mit dir schreibt. Deine Nummer sieht die andere Person erst, wenn ihr beide zustimmt. Der Verein liest Einträge vor der Veröffentlichung und kann Gespräche sehen, wenn etwas gemeldet wird. Die Daten liegen in einer privaten Tabelle bei Google. Einträge löschen wir nach 90 Tagen, Gespräche 30 Tage nach der letzten Nachricht. Eine gesperrte Nummer heben wir ein Jahr auf (Art. 6 Abs. 1 b und f DSGVO).": [
+  "Your profile is public, but your first name, email address, and phone number are not. Anyone who messages you can see your first name. Your phone number is only visible to the other person if you both agree. The organization reads profiles before publication and can view conversations if something is reported. The data is stored in a private spreadsheet on Google. We delete profiles after 90 days and conversations 30 days after the last message. We retain blocked phone numbers for one year (Art. 6 para. 1 b and f GDPR).",
+  "Profiliniz herkese açık, ancak adınız, e-posta adresiniz ve telefon numaranız gizli. Size mesaj gönderen herkes adınızı görebilir. Telefon numaranız yalnızca ikiniz de kabul ederseniz karşı tarafça görülebilir. Kuruluş, yayınlanmadan önce profilleri okur ve bir şey bildirildiğinde konuşmaları görüntüleyebilir. Veriler Google'da özel bir elektronik tabloda saklanır. Profilleri 90 gün sonra, konuşmaları ise son mesajdan 30 gün sonra siliyoruz. Engellenen telefon numaralarını bir yıl boyunca saklıyoruz (GDPR Madde 6, paragraf 1, b ve f).",
+  "ملفك الشخصي عام، لكن اسمك الأول وبريدك الإلكتروني ورقم هاتفك ليست كذلك. يمكن لأي شخص يراسلك رؤية اسمك الأول. رقم هاتفك لا يظهر للشخص الآخر إلا بموافقتكما. تقوم المؤسسة بمراجعة الملفات الشخصية قبل نشرها، ويمكنها الاطلاع على المحادثات في حال الإبلاغ عن أي مخالفة. تُخزَّن البيانات في جدول بيانات خاص على جوجل. نحذف الملفات الشخصية بعد 90 يومًا، والمحادثات بعد 30 يومًا من آخر رسالة. نحتفظ بأرقام الهواتف المحظورة لمدة عام واحد (المادة 6، الفقرة 1، البندين ب و و من اللائحة العامة لحماية البيانات).",
+  "Twój profil jest publiczny, ale Twoje imię, adres e-mail i numer telefonu nie. Każda osoba, która do Ciebie napisze, zobaczy Twoje imię. Twój numer telefonu będzie widoczny dla drugiej osoby tylko za Waszą zgodą. Organizacja odczytuje profile przed publikacją i może przeglądać rozmowy, jeśli coś zostanie zgłoszone. Dane są przechowywane w prywatnym arkuszu kalkulacyjnym w Google. Usuwamy profile po 90 dniach, a rozmowy po 30 dniach od ostatniej wiadomości. Zablokowane numery telefonów przechowujemy przez rok (art. 6 ust. 1 lit. b i f RODO).",
+  "Ваш профиль является общедоступным, но ваше имя, адрес электронной почты и номер телефона — нет. Любой, кто отправляет вам сообщение, может видеть ваше имя. Ваш номер телефона виден другому человеку только с вашего согласия. Организация просматривает профили перед публикацией и может просматривать переписку, если на что-то поступает жалоба. Данные хранятся в закрытой электронной таблице в Google. Мы удаляем профили через 90 дней, а переписку — через 30 дней после последнего сообщения. Мы храним заблокированные номера телефонов в течение одного года (ст. 6 п. 1 b и f GDPR)."
+ ],
+ "Fotos und Telefonnummer eines Besitzers zeigen wir nur, wenn er zugestimmt hat (Art. 6 Abs. 1 a DSGVO). Die Zustimmung kann er jederzeit zurücknehmen. Ist der Hund wieder da, nehmen wir die Nummer von der Website.": [
+  "We only display photos and phone numbers of an owner if they have given their consent (Art. 6 para. 1 a GDPR). They can withdraw their consent at any time. Once the dog is returned, we will remove the number from the website.",
+  "Fotoğraflarını ve telefon numaralarını yalnızca sahiplerinin onay vermesi durumunda yayınlıyoruz (GDPR Madde 6, paragraf 1, a). Sahipler, onaylarını istedikleri zaman geri çekebilirler. Köpek iade edildikten sonra, numarayı web sitesinden kaldıracağız.",
+  "لا نعرض صور وأرقام هواتف المالك إلا بموافقته (المادة 6 الفقرة 1 أ من اللائحة العامة لحماية البيانات). ويحق له سحب موافقته في أي وقت. وبمجرد إعادة الكلب، سنزيل الرقم من الموقع الإلكتروني.",
+  "Zdjęcia i numery telefonów właściciela wyświetlamy tylko wtedy, gdy wyraził on na to zgodę (art. 6 ust. 1 lit. a RODO). Zgodę można w każdej chwili wycofać. Po zwrocie psa usuniemy numer z witryny.",
+  "Мы размещаем фотографии и номера телефонов владельцев только с их согласия (ст. 6, п. 1, а GDPR). Они могут отозвать свое согласие в любое время. После возврата собаки мы удалим номер с сайта."
+ ],
+ "Links zu anderen Diensten": [
+  "Links to other services",
+  "Diğer hizmetlere bağlantılar",
+  "روابط لخدمات أخرى",
+  "Linki do innych usług",
+  "Ссылки на другие сервисы"
+ ],
+ "Wir verlinken zum Beispiel auf PayPal, WhatsApp, Google Maps, YouTube, Facebook, Instagram und TASSO. Erst wenn du den Link antippst, bekommt der Dienst Daten von dir. Dann gelten seine eigenen Regeln.": [
+  "We link to services such as PayPal, WhatsApp, Google Maps, YouTube, Facebook, Instagram, and TASSO. The service only receives your data when you click on the link. Then its own rules apply.",
+  "PayPal, WhatsApp, Google Maps, YouTube, Facebook, Instagram ve TASSO gibi hizmetlere bağlantı veriyoruz. Hizmet, verilerinizi yalnızca bağlantıya tıkladığınızda alır. Ardından kendi kuralları geçerli olur.",
+  "نُقدّم روابط لخدمات مثل باي بال، وواتساب، وخرائط جوجل، ويوتيوب، وفيسبوك، وإنستجرام، وتاسو. لا تتلقى الخدمة بياناتك إلا عند النقر على الرابط، وبعد ذلك تُطبّق قواعدها الخاصة.",
+  "Linkujemy do serwisów takich jak PayPal, WhatsApp, Mapy Google, YouTube, Facebook, Instagram i TASSO. Serwis otrzymuje Twoje dane dopiero po kliknięciu linku. Obowiązują wówczas jego własne zasady.",
+  "Мы размещаем ссылки на такие сервисы, как PayPal, WhatsApp, Google Maps, YouTube, Facebook, Instagram и TASSO. Сервис получает ваши данные только тогда, когда вы переходите по ссылке. После этого применяются его собственные правила."
+ ],
+ "Deine Rechte": [
+  "Your rights",
+  "Haklarınız",
+  "حقوقك",
+  "Twoje prawa",
+  "Ваши права"
+ ],
+ "Du kannst Auskunft über deine Daten verlangen, sie berichtigen, löschen, einschränken oder übertragen lassen und ihrer Nutzung widersprechen. Eine Zustimmung kannst du jederzeit zurücknehmen. Beschweren kannst du dich beim Landesbeauftragten für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover.": [
+  "You can request information about your data, have it corrected, deleted, restricted, or transferred, and object to its use. You can withdraw your consent at any time. You can lodge a complaint with the State Commissioner for Data Protection of Lower Saxony, Prinzenstraße 5, 30159 Hannover, Germany.",
+  "Kişisel verileriniz hakkında bilgi talep edebilir, verilerinizin düzeltilmesini, silinmesini, kısıtlanmasını veya aktarılmasını isteyebilir ve kullanımına itiraz edebilirsiniz. Onayınızı istediğiniz zaman geri çekebilirsiniz. Aşağı Saksonya Eyaleti Veri Koruma Komiserliğine (Prinzenstraße 5, 30159 Hannover, Almanya) şikayette bulunabilirsiniz.",
+  "يمكنك طلب معلومات حول بياناتك، وتصحيحها، وحذفها، وتقييد استخدامها، أو نقلها، والاعتراض على استخدامها. كما يمكنك سحب موافقتك في أي وقت. يمكنك تقديم شكوى إلى مفوض حماية البيانات في ولاية ساكسونيا السفلى، الكائن في برينزنشتراسه 5، 30159 هانوفر، ألمانيا.",
+  "Możesz zażądać informacji o swoich danych, ich poprawienia, usunięcia, ograniczenia lub przeniesienia, a także sprzeciwić się ich wykorzystywaniu. Możesz w każdej chwili wycofać swoją zgodę. Możesz złożyć skargę do Krajowego Komisarza ds. Ochrony Danych Osobowych Dolnej Saksonii, Prinzenstraße 5, 30159 Hanower, Niemcy.",
+  "Вы можете запросить информацию о своих данных, потребовать их исправления, удаления, ограничения или передачи, а также возразить против их использования. Вы можете отозвать свое согласие в любое время. Вы можете подать жалобу в Управление уполномоченного по защите данных Нижней Саксонии по адресу: Prinzenstraße 5, 30159 Hannover, Germany."
  ],
  "Hündin": [
   "bitch",

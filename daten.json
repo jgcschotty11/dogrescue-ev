@@ -966,7 +966,7 @@
   },
   {
    "Stelle": "Impressum Hinweis",
-   "Text": "Der vollständige Text wird vor dem Start übernommen.",
+   "Text": "Verantwortlich für Inhalt und Gestaltung: Petra Sakar, Anschrift wie oben",
    "Seite": "Impressum",
    "Wo": "Letzter Absatz"
   },
@@ -1083,6 +1083,114 @@
    "Text": "Ruf zuerst TASSO an, dort ist Tag und Nacht jemand da. Sag auch der Polizei, der Stadt und den Tierheimen in der Nähe Bescheid. Schick uns dann ein Foto und deine Nummer. Wir prüfen die Meldung und stellen sie hier ein.",
    "Seite": "Für Hundehalter: Vermisste Hunde",
    "Wo": "Schwarzer Bereich, Text"
+  },
+  {
+   "Stelle": "Impressum Haftung",
+   "Text": "Wir prüfen Links zu anderen Websites sorgfältig. Für deren Inhalt sind allein die Betreiber verantwortlich, wir übernehmen dafür keine Haftung.",
+   "Seite": "Impressum",
+   "Wo": "Haftung für Links"
+  },
+  {
+   "Stelle": "Datenschutz Text",
+   "Text": "So gehen wir mit deinen Daten um.",
+   "Seite": "Datenschutz",
+   "Wo": "Ganz oben, Text. Alle Texte dieser Seite bitte rechtlich prüfen lassen"
+  },
+  {
+   "Stelle": "Datenschutz 1 Titel",
+   "Text": "Wer verantwortlich ist",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 1, Überschrift"
+  },
+  {
+   "Stelle": "Datenschutz 1 Text",
+   "Text": "Tierschutzverein Dog Rescue e.V., vertreten durch Petra Sakar, Gretenberger Str. 65, 31319 Sehnde. Dorthin kannst du dich mit allen Fragen zum Datenschutz wenden.",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 1, Text (die E-Mail-Adresse kommt von selbst dazu)"
+  },
+  {
+   "Stelle": "Datenschutz 2 Titel",
+   "Text": "Wenn du die Website besuchst",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 2, Überschrift"
+  },
+  {
+   "Stelle": "Datenschutz 2 Text",
+   "Text": "Die Website liegt bei GitHub, einem Unternehmen in den USA. GitHub speichert bei jedem Besuch technische Daten wie deine IP-Adresse, damit die Seite sicher läuft. Wir selbst sehen diese Daten nicht. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren Website (Art. 6 Abs. 1 f DSGVO).",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 2, Text"
+  },
+  {
+   "Stelle": "Datenschutz 3 Titel",
+   "Text": "Was auf deinem Gerät bleibt",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 3, Überschrift"
+  },
+  {
+   "Stelle": "Datenschutz 3 Text",
+   "Text": "Wir setzen keine Cookies und zählen keine Besucher. Dein Browser merkt sich nur auf deinem Gerät, welche Sprache du gewählt hast, welche Hunde du gemerkt hast, welches Design gilt und ob du Animationen ausgeschaltet hast. Deine Fragen an Woofi und deine Suche nach einem Ort bleiben auch auf deinem Gerät.",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 3, Text"
+  },
+  {
+   "Stelle": "Datenschutz 4 Titel",
+   "Text": "Wenn du uns schreibst",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 4, Überschrift"
+  },
+  {
+   "Stelle": "Datenschutz 4 Text",
+   "Text": "Aus dem Kontaktformular bekommen wir das Thema, deinen Namen, deine Telefonnummer oder E-Mail-Adresse und deine Nachricht. Ein Dienst von Google schickt sie uns als E-Mail. Dabei können Daten in die USA gelangen. Wir nutzen sie nur, um dir zu antworten, und löschen sie, wenn wir sie nicht mehr brauchen (Art. 6 Abs. 1 b und f DSGVO).",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 4, Text"
+  },
+  {
+   "Stelle": "Datenschutz 5 Titel",
+   "Text": "Nachbarschaftshilfe",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 5, Überschrift"
+  },
+  {
+   "Stelle": "Datenschutz 5 Text",
+   "Text": "Dein Eintrag ist öffentlich, dein Vorname, deine E-Mail-Adresse und deine Nummer nicht. Deinen Vornamen sieht, wer mit dir schreibt. Deine Nummer sieht die andere Person erst, wenn ihr beide zustimmt. Der Verein liest Einträge vor der Veröffentlichung und kann Gespräche sehen, wenn etwas gemeldet wird. Die Daten liegen in einer privaten Tabelle bei Google. Einträge löschen wir nach 90 Tagen, Gespräche 30 Tage nach der letzten Nachricht. Eine gesperrte Nummer heben wir ein Jahr auf (Art. 6 Abs. 1 b und f DSGVO).",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 5, Text"
+  },
+  {
+   "Stelle": "Datenschutz 6 Titel",
+   "Text": "Vermisste Hunde",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 6, Überschrift"
+  },
+  {
+   "Stelle": "Datenschutz 6 Text",
+   "Text": "Fotos und Telefonnummer eines Besitzers zeigen wir nur, wenn er zugestimmt hat (Art. 6 Abs. 1 a DSGVO). Die Zustimmung kann er jederzeit zurücknehmen. Ist der Hund wieder da, nehmen wir die Nummer von der Website.",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 6, Text"
+  },
+  {
+   "Stelle": "Datenschutz 7 Titel",
+   "Text": "Links zu anderen Diensten",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 7, Überschrift"
+  },
+  {
+   "Stelle": "Datenschutz 7 Text",
+   "Text": "Wir verlinken zum Beispiel auf PayPal, WhatsApp, Google Maps, YouTube, Facebook, Instagram und TASSO. Erst wenn du den Link antippst, bekommt der Dienst Daten von dir. Dann gelten seine eigenen Regeln.",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 7, Text"
+  },
+  {
+   "Stelle": "Datenschutz 8 Titel",
+   "Text": "Deine Rechte",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 8, Überschrift"
+  },
+  {
+   "Stelle": "Datenschutz 8 Text",
+   "Text": "Du kannst Auskunft über deine Daten verlangen, sie berichtigen, löschen, einschränken oder übertragen lassen und ihrer Nutzung widersprechen. Eine Zustimmung kannst du jederzeit zurücknehmen. Beschweren kannst du dich beim Landesbeauftragten für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover.",
+   "Seite": "Datenschutz",
+   "Wo": "Abschnitt 8, Text"
   }
  ],
  "Hunde": [
