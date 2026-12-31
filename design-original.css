@@ -204,7 +204,7 @@ html[data-design=original] .dock a{color:var(--link)!important}
 html[data-design=original] .th button{border-radius:14px;background:#ddd}
 html[data-design=original] .th button[aria-pressed=true]{border-color:var(--ink)}
 html[data-design=original] .th .ps{color:var(--ink);background:none}
-@media(min-width:861px){html[data-design=original] #stage{height:calc(100svh - 44px - 118px - 118px);min-height:500px;max-height:780px}html[data-design=original] .stage:not(#stage){height:calc(100svh - 44px - 118px - 150px);min-height:400px;max-height:640px}}
+@media(min-width:861px){html[data-design=original] #stage{height:calc(100svh - var(--dr,0px) - var(--va,0px) - 118px - 118px);min-height:500px;max-height:780px}html[data-design=original] .stage:not(#stage){height:calc(100svh - var(--dr,0px) - 118px - 150px);min-height:400px;max-height:640px}}
 @media(max-width:860px){
 html[data-design=original] #stage{height:calc(100svh - 41px - 84px - 172px);min-height:410px;display:grid;grid-template-rows:1fr auto}
 html[data-design=original] .stage:not(#stage){min-height:min(62svh,460px);display:grid;grid-template-rows:1fr auto;height:auto}

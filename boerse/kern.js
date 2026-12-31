@@ -253,6 +253,14 @@ function boerse(h) {
       }
       return A.lesen(d);
     },
+    /* Kontaktformular der Vereinswebsite: geht als E-Mail an den Verein und wird nicht gespeichert. probe = an das Konto der Nachbarschaftshilfe */
+    kontakt: function (d) {
+      var thema = text(d.thema, 'Thema', 80).replace(/\s+/g, ' '), name = text(d.name, 'Name', 80).replace(/\s+/g, ' '), wie = text(d.kontakt, 'Telefon oder E-Mail', 120), t = text(d.text, 'Nachricht', 4000);
+      if (h.zaehler() > 40) throw boerseFehler('Gerade kommen sehr viele Nachrichten an.');
+      h.post(d.probe === true ? h.verein : h.kontakt, 'Website: ' + thema + ' (' + name + ')', 'Nachricht über das Kontaktformular der Website\n\nThema: ' + thema + '\nName: ' + name + '\nTelefon oder E-Mail: ' + wie + (/^[a-z]{2}$/.test(d.sprache || '') && d.sprache !== 'de' ? '\nSprache der Seite: ' + d.sprache : '') + '\n\n' + t,
+        /^[^\s@<>",;:]+@[^\s@<>",;:]+\.[a-z]{2,}$/i.test(wie) ? wie : '');
+      return true;
+    },
     melden: function (d) {
       var f = finde(d.k), g = f.g, grund = text(d.grund, 'Was ist passiert?', 500);
       if (g.status === 'gemeldet') throw boerseFehler('Dieses Gespräch ist schon gemeldet.');

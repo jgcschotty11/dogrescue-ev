@@ -73,8 +73,8 @@ html[data-design=warm] .th button{background:var(--line);border-radius:12px}
 html[data-design=warm] .th button[aria-pressed=true]{border-color:var(--pink)}
 html[data-design=warm] .th .ps{color:var(--ink);background:none}
 @media(min-width:861px){
-html[data-design=warm] #stage{height:calc(100svh - 44px - 76px - 124px);min-height:430px;max-height:780px}
-html[data-design=warm] .stage:not(#stage){height:calc(100svh - 44px - 76px - 150px);min-height:420px;max-height:720px}
+html[data-design=warm] #stage{height:calc(100svh - var(--dr,0px) - var(--va,0px) - 76px - 124px);min-height:430px;max-height:780px}
+html[data-design=warm] .stage:not(#stage){height:calc(100svh - var(--dr,0px) - var(--va,0px) - 76px - 150px);min-height:420px;max-height:720px}
 html[data-design=warm] .pic0{inset:26px max(26px,calc((100vw - 1320px)/2 + 40px)) 26px 52%;border-radius:200px 28px 28px 28px;overflow:hidden}
 html[data-design=warm] .stage .t{padding-top:clamp(34px,8svh,90px)!important;max-width:47%!important}
 html[data-design=warm] #stage .dock{margin-bottom:26px}

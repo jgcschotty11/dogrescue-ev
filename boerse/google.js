@@ -2,6 +2,7 @@
    Das Sheet darf nie freigegeben werden. */
 var SEITE = 'https://jgcschotty11.github.io/dogrescue-ev/boerse/';
 var VEREIN = ''; /* Adresse, an die Hinweise für den Verein gehen */
+var KONTAKT = 'info@dogrescue.de'; /* Adresse, an die das Kontaktformular der Vereinswebsite geht */
 var SPALTEN = {
   Eintraege: ['id', 'status', 'art', 'plz', 'ort', 'zeitraum', 'hund', 'text', 'name', 'email', 'erstellt', 'gemeldet', 'link'],
   Gespraeche: ['id', 'status', 'grund', 'thema', 'aName', 'bName', 'aEmail', 'bEmail', 'aNummer', 'bNummer', 'aNein', 'bNein', 'aMail', 'bMail', 'aSeit', 'bSeit', 'eintrag', 'erstellt', 'zuletzt', 'aLink', 'bLink'],
@@ -51,8 +52,11 @@ function schoen(t) {
 function laden() {
   if (!VEREIN) throw new Error('Bitte oben bei VEREIN eine E-Mail-Adresse eintragen.');
   return boerse({
-    db: DB, seite: SEITE, verein: VEREIN,
+    db: DB, seite: SEITE, verein: VEREIN, kontakt: KONTAKT,
     mail: function (an, b, t) { MailApp.sendEmail({ to: an, subject: b, body: t, htmlBody: schoen(t), name: 'Dog Rescue Nachbarschaftshilfe' }); },
+    post: function (an, b, t, antwortAn) { var m = { to: an, subject: b, body: t, name: 'Dog Rescue Website' }; if (antwortAn) m.replyTo = antwortAn; MailApp.sendEmail(m); },
+    /* Zählt für sechs Stunden mit, damit niemand das Formular überflutet */
+    zaehler: function () { var c = CacheService.getScriptCache(), n = Number(c.get('kontakt') || 0) + 1; c.put('kontakt', String(n), 21600); return n; },
     id: function () { return Utilities.getUuid(); },
     jetzt: function () { return Date.now(); },
     protokoll: function (e) { console.error(e); }

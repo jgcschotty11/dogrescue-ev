@@ -7,6 +7,7 @@
    Das Sheet darf nie freigegeben werden. */
 var SEITE = 'https://jgcschotty11.github.io/dogrescue-ev/boerse/';
 var VEREIN = ''; /* Adresse, an die Hinweise für den Verein gehen */
+var KONTAKT = 'info@dogrescue.de'; /* Adresse, an die das Kontaktformular der Vereinswebsite geht */
 var SPALTEN = {
   Eintraege: ['id', 'status', 'art', 'plz', 'ort', 'zeitraum', 'hund', 'text', 'name', 'email', 'erstellt', 'gemeldet', 'link'],
   Gespraeche: ['id', 'status', 'grund', 'thema', 'aName', 'bName', 'aEmail', 'bEmail', 'aNummer', 'bNummer', 'aNein', 'bNein', 'aMail', 'bMail', 'aSeit', 'bSeit', 'eintrag', 'erstellt', 'zuletzt', 'aLink', 'bLink'],
@@ -56,8 +57,11 @@ function schoen(t) {
 function laden() {
   if (!VEREIN) throw new Error('Bitte oben bei VEREIN eine E-Mail-Adresse eintragen.');
   return boerse({
-    db: DB, seite: SEITE, verein: VEREIN,
+    db: DB, seite: SEITE, verein: VEREIN, kontakt: KONTAKT,
     mail: function (an, b, t) { MailApp.sendEmail({ to: an, subject: b, body: t, htmlBody: schoen(t), name: 'Dog Rescue Nachbarschaftshilfe' }); },
+    post: function (an, b, t, antwortAn) { var m = { to: an, subject: b, body: t, name: 'Dog Rescue Website' }; if (antwortAn) m.replyTo = antwortAn; MailApp.sendEmail(m); },
+    /* Zählt für sechs Stunden mit, damit niemand das Formular überflutet */
+    zaehler: function () { var c = CacheService.getScriptCache(), n = Number(c.get('kontakt') || 0) + 1; c.put('kontakt', String(n), 21600); return n; },
     id: function () { return Utilities.getUuid(); },
     jetzt: function () { return Date.now(); },
     protokoll: function (e) { console.error(e); }
@@ -342,6 +346,14 @@ function boerse(h) {
         mail(f.g[f.du + 'Email'], 'Euer Gespräch ist beendet', 'Hallo ' + f.g[f.du + 'Name'] + ',\n\n' + f.g[f.ich + 'Name'] + ' hat euer Gespräch in der Nachbarschaftshilfe beendet. Es wird in 30 Tagen gelöscht.');
       }
       return A.lesen(d);
+    },
+    /* Kontaktformular der Vereinswebsite: geht als E-Mail an den Verein und wird nicht gespeichert. probe = an das Konto der Nachbarschaftshilfe */
+    kontakt: function (d) {
+      var thema = text(d.thema, 'Thema', 80).replace(/\s+/g, ' '), name = text(d.name, 'Name', 80).replace(/\s+/g, ' '), wie = text(d.kontakt, 'Telefon oder E-Mail', 120), t = text(d.text, 'Nachricht', 4000);
+      if (h.zaehler() > 40) throw boerseFehler('Gerade kommen sehr viele Nachrichten an.');
+      h.post(d.probe === true ? h.verein : h.kontakt, 'Website: ' + thema + ' (' + name + ')', 'Nachricht über das Kontaktformular der Website\n\nThema: ' + thema + '\nName: ' + name + '\nTelefon oder E-Mail: ' + wie + (/^[a-z]{2}$/.test(d.sprache || '') && d.sprache !== 'de' ? '\nSprache der Seite: ' + d.sprache : '') + '\n\n' + t,
+        /^[^\s@<>",;:]+@[^\s@<>",;:]+\.[a-z]{2,}$/i.test(wie) ? wie : '');
+      return true;
     },
     melden: function (d) {
       var f = finde(d.k), g = f.g, grund = text(d.grund, 'Was ist passiert?', 500);
