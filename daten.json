@@ -104,6 +104,11 @@
    "Feld": "Mitgliedschaft zeigen",
    "Wert": "nein",
    "Erklärung": "ja oder nein. nein = Seite, Kachel, Menüpunkt und Woofis Antworten zur Mitgliedschaft sind weg. Erst auf ja stellen, wenn die Fördermitgliedschaft in der Satzung steht."
+  },
+  {
+   "Feld": "TASSO Telefon",
+   "Wert": "+49 6190 937300",
+   "Erklärung": "Notruf von TASSO, Tag und Nacht. Steht bei den vermissten Hunden."
   }
  ],
  "Texte": [
@@ -1036,6 +1041,48 @@
    "Text": "Damit bist du Pfotenfreund. Du kannst jederzeit aufhören.",
    "Seite": "Helfen: Spenden (auch Startseite)",
    "Wo": "Unter dem Betrag, wenn Monatlich oder Jährlich gewählt ist"
+  },
+  {
+   "Stelle": "Vermisst Überschrift",
+   "Text": "Vermisste Hunde",
+   "Seite": "Für Hundehalter: Vermisste Hunde",
+   "Wo": "Ganz oben, große Überschrift"
+  },
+  {
+   "Stelle": "Vermisst Text",
+   "Text": "Halte mit uns die Augen offen. Jeder Hinweis kann helfen.",
+   "Seite": "Für Hundehalter: Vermisste Hunde",
+   "Wo": "Ganz oben, Satz unter der Überschrift"
+  },
+  {
+   "Stelle": "Vermisst Leer",
+   "Text": "Gerade suchen wir hier keinen Hund.",
+   "Seite": "Für Hundehalter: Vermisste Hunde",
+   "Wo": "Wenn gerade kein Hund vermisst wird"
+  },
+  {
+   "Stelle": "Vermisst Regel Überschrift",
+   "Text": "Bitte nicht einfangen",
+   "Seite": "Seite eines vermissten Hundes",
+   "Wo": "Gelber Bereich, Überschrift (nur wenn Nicht einfangen auf ja steht)"
+  },
+  {
+   "Stelle": "Vermisst Regel Text",
+   "Text": "Nicht rufen, nicht hinterherlaufen. Bleib auf Abstand, merk dir Ort und Uhrzeit und ruf sofort an.",
+   "Seite": "Seite eines vermissten Hundes",
+   "Wo": "Gelber Bereich, Text (nur wenn Nicht einfangen auf ja steht)"
+  },
+  {
+   "Stelle": "Vermisst Eigener Überschrift",
+   "Text": "Dein Hund ist weg?",
+   "Seite": "Für Hundehalter: Vermisste Hunde",
+   "Wo": "Schwarzer Bereich, Überschrift"
+  },
+  {
+   "Stelle": "Vermisst Eigener Text",
+   "Text": "Ruf zuerst TASSO an, dort ist Tag und Nacht jemand da. Sag auch der Polizei, der Stadt und den Tierheimen in der Nähe Bescheid. Schick uns dann ein Foto und deine Nummer. Wir prüfen die Meldung und stellen sie hier ein.",
+   "Seite": "Für Hundehalter: Vermisste Hunde",
+   "Wo": "Schwarzer Bereich, Text"
   }
  ],
  "Hunde": [
@@ -5165,9 +5212,9 @@
   },
   {
    "Frage": "Mein Hund ist weg",
-   "Antwort": "Ruf uns an. Melde ihn auch bei der Stadt oder Gemeinde, bei Tierheimen in der Nähe und bei dem Haustierregister, in dem er eingetragen ist.",
+   "Antwort": "Ruf zuerst TASSO an, Tag und Nacht: +49 6190 937300. Melde ihn auch bei der Polizei, bei der Stadt oder Gemeinde und bei Tierheimen in der Nähe. Dann ruf uns an, wir suchen mit.",
    "Stichwörter": "entlaufen, vermisst, weggelaufen",
-   "Knopf führt zu": "",
+   "Knopf führt zu": "Vermisste Hunde",
    "Dazu zeigen": "Telefon",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"
@@ -5891,6 +5938,37 @@
    "Dazu zeigen": "",
    "Am Anfang zeigen": "",
    "Sichtbar": "ja"
+  },
+  {
+   "Frage": "Werden gerade Hunde vermisst?",
+   "Antwort": "Auf der Seite Vermisste Hunde stehen alle, die wir gerade mitsuchen. Siehst du einen davon, fang ihn nicht ein und ruf sofort an.",
+   "Stichwörter": "vermisste Hunde, Suchmeldung, Hund gesichtet, wird gesucht",
+   "Knopf führt zu": "Vermisste Hunde",
+   "Dazu zeigen": "",
+   "Am Anfang zeigen": "",
+   "Sichtbar": "ja"
+  }
+ ],
+ "Vermisst": [
+  {
+   "Name": "Liana",
+   "Status": "vermisst",
+   "Vermisst seit": "31.12.2026",
+   "PLZ": "37627",
+   "Ort": "Lenne",
+   "Straße oder Gegend": "Stadtoldendorfer Straße",
+   "Geschlecht": "Hündin",
+   "Rasse": "Mischling",
+   "Geboren": "7.5.2024",
+   "Farbe": "Wolfsgrau, grau und beige",
+   "Kennzeichen": "Schwarze Gesichtsmaske, helle Brust und heller Bauch",
+   "Wichtig": "Sie ist scheu.",
+   "Nicht einfangen": "ja",
+   "TASSO-Nummer": "S3132820",
+   "Fotos": "",
+   "Telefon für Sichtungen": "",
+   "Besitzer einverstanden": "nein",
+   "Zuletzt geprüft": "31.12.2026"
   }
  ]
 }
