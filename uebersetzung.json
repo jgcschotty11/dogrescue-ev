@@ -640,7 +640,7 @@
   "Donate via bank transfer or PayPal, one-time, monthly, or annually. You can find all the details on the Donations page.",
   "Banka havalesi veya PayPal aracılığıyla tek seferlik, aylık veya yıllık bağış yapabilirsiniz. Tüm detayları Bağışlar sayfasında bulabilirsiniz.",
   "تبرع عبر التحويل المصرفي أو باي بال، لمرة واحدة، أو شهرياً، أو سنوياً. تجد جميع التفاصيل على صفحة التبرعات.",
-  "Przekaż darowiznę przelewem bankowym lub przez PayPal, jednorazowo, co miesiąc lub co rok. Szczegóły znajdziesz na stronie „Darowizny”.",
+  "Przekaż darowiznę przelewem bankowym lub przez PayPal, jednorazowo, miesięcznie lub rocznie. Szczegóły znajdziesz na stronie „Darowizny”.",
   "Пожертвования можно сделать банковским переводом или через PayPal — разово, ежемесячно или ежегодно. Все подробности вы найдете на странице «Пожертвования»."
  ],
  "Geld, spenden, Spende": [
@@ -737,7 +737,7 @@
  "Wie werde ich Mitglied?": [
   "How do I become a member?",
   "Nasıl üye olabilirim?",
-  "كيف أصبح عضواً؟",
+  "كيف يمكنني أن أصبح عضواً؟",
   "Jak zostać członkiem?",
   "Как мне стать членом организации?"
  ],
@@ -910,11 +910,11 @@
   "Сначала позвоните в TASSO в любое время суток: +49 6190 937300. Также сообщите о нем в полицию, городской или муниципальный совет и в ближайшие приюты для животных. Затем позвоните нам; мы поможем в поисках."
  ],
  "entlaufen, vermisst, weggelaufen": [
-  "run away, missing, disappeared",
-  "kaçtı, kayıp, ortadan kayboldu",
-  "هرب، مفقود، اختفى",
-  "uciec, zaginąć, zniknąć",
-  "сбежал, пропал без вести, исчез"
+  "run away, missing, abandoned",
+  "kaçmış, kayıp, terk edilmiş",
+  "يهرب، مفقود، مهجور",
+  "uciec, zaginąć, porzucić",
+  "сбежал, пропал без вести, брошен"
  ],
  "Wer sind Petra und Belinda?": [
   "Who are Petra and Belinda?",
@@ -970,7 +970,7 @@
   "Hayvan hakları aktivistimiz Cristina, tesisimizdeki köpeklerle ilgileniyor. Veteriner hekimlerle birlikte, daha az yavru köpeğin sokaklara düşmesi için kısırlaştırma çalışmaları düzenliyoruz.",
   "تتولى الناشطة في مجال حقوق الحيوان، كريستينا، رعاية الكلاب في الموقع. وبالتعاون مع الأطباء البيطريين، ننظم عمليات تعقيم الكلاب للحد من عدد الجراء التي ينتهي بها المطاف في الشوارع.",
   "Nasza aktywistka na rzecz praw zwierząt, Cristina, opiekuje się psami na miejscu. Wspólnie z weterynarzami organizujemy kastrację i sterylizację, aby mniej szczeniąt trafiało na ulice.",
-  "Наша активистка по защите прав животных Кристина ухаживает за собаками на месте. Вместе с ветеринарами мы организуем стерилизацию, чтобы меньше щенков оказывалось на улице."
+  "Наша активистка по защите прав животных Кристина ухаживает за собаками прямо на месте. Вместе с ветеринарами мы организуем стерилизацию, чтобы меньше щенков оказывалось на улице."
  ],
  "Cristina, Straßenhunde, Ausland": [
   "Cristina, street dogs, abroad",
@@ -1004,7 +1004,7 @@
   "Call or write to us. We work on a voluntary basis and will get back to you as soon as we can.",
   "Bizi arayın veya yazın. Gönüllü olarak çalışıyoruz ve en kısa sürede size geri döneceğiz.",
   "اتصل بنا أو راسلنا. نحن نعمل على أساس تطوعي وسنرد عليك في أقرب وقت ممكن.",
-  "Zadzwoń lub napisz do nas. Pracujemy na zasadzie wolontariatu i skontaktujemy się z Tobą najszybciej, jak to możliwe.",
+  "Zadzwoń lub napisz do nas. Pracujemy na zasadzie wolontariatu i skontaktujemy się z Tobą najszybciej jak to możliwe.",
   "Позвоните или напишите нам. Мы работаем на добровольной основе и свяжемся с вами, как только сможем."
  ],
  "Kontakt, Telefon, Telefonnummer, anrufen, E-Mail, Nummer": [
@@ -1023,7 +1023,7 @@
  ],
  "Der Verein sitzt in Sehnde bei Hannover.": [
   "The club is based in Sehnde near Hanover.",
-  "Kulüp Hannover yakınlarındaki Sehnde'de bulunmaktadır.",
+  "Kulüp Hannover yakınlarındaki Sehnde'de bulunuyor.",
   "يقع مقر النادي في Sehnde بالقرب من هانوفر.",
   "Siedziba klubu mieści się w Sehnde niedaleko Hanoweru.",
   "Клуб базируется в Зенде недалеко от Ганновера."
@@ -1065,7 +1065,7 @@
  ],
  "Sprich mit uns darüber. Wichtig ist, dass du den Hund vorher kennenlernst und wir dein Zuhause sehen können.": [
   "Talk to us about it. It's important that you get to know the dog beforehand and that we can see your home.",
-  "Lütfen bizimle bu konuda konuşun. Köpeği önceden tanımanız ve evinizi görmemiz önemli.",
+  "Lütfen bu konuda bizimle konuşun. Köpeği önceden tanımanız ve evinizi görmemiz önemli.",
   "تحدث إلينا بشأن ذلك. من المهم أن تتعرف على الكلب مسبقاً وأن نتمكن من رؤية منزلك.",
   "Porozmawiaj z nami o tym. Ważne jest, żebyś poznał psa wcześniej i żebyśmy mogli zobaczyć Twój dom.",
   "Расскажите нам об этом. Важно, чтобы вы заранее познакомились с собакой, и чтобы мы могли осмотреть ваш дом."
@@ -1145,7 +1145,7 @@
   "Neden önceden evime geliyorsunuz?",
   "لماذا تزورني في المنزل مسبقاً؟",
   "Dlaczego odwiedzasz mnie wcześniej w domu?",
-  "Почему вы собираетесь навестить меня дома заранее?"
+  "Почему вы приехали ко мне домой заранее?"
  ],
  "So sehen wir gemeinsam, ob der Hund und dein Zuhause zusammenpassen. Du kannst dabei alles fragen, was dir noch unklar ist.": [
   "Together we can see if the dog and your home are a good match. You can ask anything that's still unclear to you.",
@@ -1192,7 +1192,7 @@
  "Ein Hund sollte nicht den ganzen Tag allein sein. Überleg vorher, wer sich kümmert, wenn du arbeitest: Familie, Hundesitter oder ein Büro, in das er mitdarf. Sprich mit uns, welcher Hund dazu passt.": [
   "A dog shouldn't be alone all day. Think about who will look after him while you're at work: family, a dog sitter, or an office where he's allowed. Talk to us about which dog would be a good fit.",
   "Bir köpek bütün gün yalnız bırakılmamalıdır. İşteyken ona kimin bakacağını düşünün: aile, köpek bakıcısı veya izin verilen bir ofis ortamı. Hangi köpek türünün size uygun olacağı konusunda bizimle konuşun.",
-  "لا ينبغي ترك الكلب وحيدًا طوال اليوم. فكّر في من سيعتني به أثناء وجودك في العمل: أحد أفراد العائلة، أو جليسة كلاب، أو مكتب يُسمح فيه بدخوله. تواصل معنا لنساعدك في اختيار الكلب الأنسب لك.",
+  "لا ينبغي ترك الكلب وحيدًا طوال اليوم. فكّر فيمن سيعتني به أثناء وجودك في العمل: أحد أفراد العائلة، أو جليسة كلاب، أو مكتب يُسمح فيه بدخوله. تواصل معنا لنساعدك في اختيار الكلب الأنسب لك.",
   "Pies nie powinien być sam przez cały dzień. Zastanów się, kto zaopiekuje się nim, gdy będziesz w pracy: rodzina, opiekunka do psów, czy biuro, gdzie jest to dozwolone. Porozmawiaj z nami, który pies będzie odpowiedni.",
   "Собака не должна оставаться одна весь день. Подумайте, кто присмотрит за ней, пока вы на работе: семья, няня для собак или офис, где ей разрешено находиться. Обсудите с нами, какая собака лучше всего подойдет."
  ],
@@ -1383,7 +1383,7 @@
   "Aşağı Saksonya'da, köpeğinizin altı aylık olduktan sonra mikroçip ve sorumluluk sigortasına sahip olması gerekir. Ayrıca, Aşağı Saksonya köpek kayıt bürosuna ve köpek vergisi işlemleri için de kaydettirmeniz gerekmektedir. İlk kez köpek sahibi olanların ise yeterlilik belgesine ihtiyacı vardır.",
   "في ولاية ساكسونيا السفلى، يحتاج كلبك إلى شريحة إلكترونية وتأمين ضد المسؤولية المدنية ابتداءً من عمر ستة أشهر. كما يجب عليك تسجيله لدى سجل الكلاب في ساكسونيا السفلى ولأغراض ضريبة الكلاب. ويحتاج مالكو الكلاب الجدد إلى شهادة كفاءة.",
   "W Dolnej Saksonii pies musi mieć mikroczip i ubezpieczenie od odpowiedzialności cywilnej od szóstego miesiąca życia. Należy go również zarejestrować w dolnosaksońskim rejestrze psów oraz w celu uiszczenia podatku od psów. Osoby, które po raz pierwszy posiadają psa, muszą posiadać certyfikat kwalifikacyjny.",
-  "В Нижней Саксонии вашей собаке с шестимесячного возраста необходим микрочип и страховка гражданской ответственности. Также необходимо зарегистрировать собаку в реестре собак Нижней Саксонии и для целей уплаты собачьего налога. Владельцам собак, приобретающим питомца впервые, требуется свидетельство о праве на содержание."
+  "В Нижней Саксонии вашей собаке с шестимесячного возраста необходим микрочип и страховка гражданской ответственности. Также необходимо зарегистрировать собаку в реестре собак Нижней Саксонии и для целей уплаты собачьего налога. Владельцам собак, которые заводят питомца впервые, требуется свидетельство о праве на содержание."
  ],
  "Gesetz, Vorschriften, Regeln, Hundegesetz, Recht": [
   "Law, regulations, rules, dog law, legal",
@@ -1401,7 +1401,7 @@
  ],
  "In Niedersachsen meistens ja, wenn es dein erster Hund ist. Er heißt dort Sachkundenachweis. Die Theorieprüfung machst du, bevor der Hund einzieht, die Praxisprüfung im ersten Jahr. Wer schon länger einen Hund hatte, ist oft befreit. Auskunft gibt deine Stadt oder Gemeinde.": [
   "In Lower Saxony, yes, usually if it's your first dog. It's called a certificate of competence there. You take the theory test before bringing the dog home, and the practical test in the first year. Those who have owned a dog for a longer period are often exempt. Your local city or town hall can provide more information.",
-  "Aşağı Saksonya'da, evet, genellikle ilk köpeğinizse. Orada buna yeterlilik belgesi deniyor. Köpeği eve getirmeden önce teorik sınava, ilk yıl ise pratik sınava giriyorsunuz. Daha uzun süredir köpek sahibi olanlar genellikle muaf tutuluyor. Yerel belediyeniz veya kasabanız daha fazla bilgi sağlayabilir.",
+  "Aşağı Saksonya'da, evet, genellikle ilk köpeğinizse geçerli. Orada buna \"yeterlilik belgesi\" deniyor. Köpeği eve getirmeden önce teorik sınava, ilk yıl ise pratik sınava giriyorsunuz. Daha uzun süredir köpek sahibi olanlar genellikle muaf tutuluyor. Yerel belediyeniz veya kasabanız daha fazla bilgi sağlayabilir.",
   "في ولاية ساكسونيا السفلى، نعم، عادةً ما يكون ذلك مطلوبًا إذا كان هذا كلبك الأول. يُطلق عليه هناك اسم \"شهادة الكفاءة\". تخضع لاختبار نظري قبل إحضار الكلب إلى المنزل، واختبار عملي في السنة الأولى. غالبًا ما يُعفى من يمتلكون كلبًا لفترة أطول. يمكنك الحصول على مزيد من المعلومات من بلدية مدينتك أو مجلس بلديتك.",
   "W Dolnej Saksonii tak, zazwyczaj jeśli to Twój pierwszy pies. Nazywa się to tam certyfikatem kompetencji. Egzamin teoretyczny zdajesz przed sprowadzeniem psa do domu, a egzamin praktyczny w pierwszym roku. Osoby, które posiadają psa od dłuższego czasu, często są zwolnione z tego obowiązku. Więcej informacji można uzyskać w lokalnym urzędzie miasta lub gminy.",
   "В Нижней Саксонии — да, обычно, если это ваша первая собака. Там это называется свидетельством о компетентности. Теоретический экзамен сдают до того, как забрать собаку домой, а практический — в первый год. Те, кто владеет собакой дольше, часто освобождаются от этого требования. Более подробную информацию можно получить в местной мэрии."
@@ -1444,7 +1444,7 @@
  "In Niedersachsen ist eine Haftpflichtversicherung Pflicht, sobald der Hund älter als sechs Monate ist. Sie muss mindestens 500.000 Euro für Personenschäden und 250.000 Euro für Sachschäden abdecken. Eine Krankenversicherung ist freiwillig.": [
   "In Lower Saxony, liability insurance is mandatory once a dog is older than six months. It must cover at least €500,000 for personal injury and €250,000 for property damage. Health insurance is optional.",
   "Aşağı Saksonya'da, bir köpek altı aylıktan büyük olduğunda sorumluluk sigortası zorunludur. Bu sigorta, kişisel yaralanmalar için en az 500.000 € ve mal hasarı için 250.000 €'yu kapsamalıdır. Sağlık sigortası isteğe bağlıdır.",
-  "في ولاية ساكسونيا السفلى، يُصبح التأمين ضد المسؤولية إلزاميًا للكلاب التي تتجاوز أعمارها ستة أشهر. ويجب أن يُغطي هذا التأمين ما لا يقل عن 500,000 يورو للإصابات الشخصية و250,000 يورو لأضرار الممتلكات. أما التأمين الصحي فهو اختياري.",
+  "في ولاية ساكسونيا السفلى، يُصبح التأمين ضد المسؤولية إلزاميًا للكلاب التي تتجاوز ستة أشهر من العمر. ويجب أن يُغطي هذا التأمين ما لا يقل عن 500,000 يورو للإصابات الشخصية و250,000 يورو لأضرار الممتلكات. أما التأمين الصحي فهو اختياري.",
   "W Dolnej Saksonii ubezpieczenie od odpowiedzialności cywilnej jest obowiązkowe, gdy pies ukończy sześć miesięcy. Musi ono obejmować co najmniej 500 000 euro za obrażenia ciała i 250 000 euro za szkody materialne. Ubezpieczenie zdrowotne jest opcjonalne.",
   "В Нижней Саксонии страхование гражданской ответственности является обязательным для собак старше шести месяцев. Оно должно покрывать как минимум 500 000 евро в случае причинения вреда здоровью и 250 000 евро в случае повреждения имущества. Медицинское страхование является необязательным."
  ],
@@ -1522,7 +1522,7 @@
   "What do I need before the dog arrives?",
   "Köpek gelmeden önce nelere ihtiyacım var?",
   "ما الذي أحتاجه قبل وصول الكلب؟",
-  "Czego potrzebuję przed przybyciem psa?",
+  "Czego będę potrzebować przed przybyciem psa?",
   "Что мне понадобится до приезда собаки?"
  ],
  "Ein Sicherheitsgeschirr und eine Leine, Näpfe, einen ruhigen Schlafplatz und zuerst das Futter, das er schon kennt. Auch eine Box oder ein Gurt fürs Auto gehört dazu. Frag uns, was dein Hund gewohnt ist.": [
@@ -1674,7 +1674,7 @@
  ],
  "Ruf sofort eine Tierarztpraxis oder Tierklinik an, auch wenn er noch gesund wirkt. Bring ihn nicht selbst zum Erbrechen. Nimm die Verpackung oder einen Rest davon mit.": [
   "Call a veterinary clinic or animal hospital immediately, even if he seems healthy. Do not induce vomiting yourself. Take the packaging or any remaining contents with you.",
-  "Sağlıklı görünse bile, derhal bir veteriner kliniği veya hayvan hastanesini arayın. Kusturma işlemini kendiniz yapmayın. Ambalajı veya içinde kalan içeriği yanınızda götürün.",
+  "Sağlıklı görünse bile, derhal bir veteriner kliniği veya hayvan hastanesini arayın. Kusturmayı kendiniz tetiklemeyin. Ambalajı veya içinde kalan içeriği yanınızda götürün.",
   "اتصل بعيادة بيطرية أو مستشفى للحيوانات فورًا، حتى لو بدا بصحة جيدة. لا تحاول إجباره على التقيؤ بنفسك. خذ العبوة أو أي محتويات متبقية معك.",
   "Natychmiast skontaktuj się z kliniką weterynaryjną lub szpitalem dla zwierząt, nawet jeśli zwierzę wydaje się zdrowe. Nie wywołuj wymiotów samodzielnie. Zabierz ze sobą opakowanie lub pozostałą zawartość.",
   "Немедленно позвоните в ветеринарную клинику или больницу для животных, даже если он выглядит здоровым. Не вызывайте рвоту самостоятельно. Заберите с собой упаковку или остатки содержимого."
@@ -1696,7 +1696,7 @@
  "Geh am Tag eine lange Runde und halte ihn immer an der Leine, auch im Garten. Mach abends Fenster und Rollläden zu, lass leise Musik laufen und bleib bei ihm. Beruhigungsmittel gibst du nur nach Rat aus der Tierarztpraxis.": [
   "Take him for a long walk during the day and keep him on a leash at all times, even in the garden. Close the windows and blinds in the evening, play soft music, and stay with him. Only give him sedatives on the advice of your veterinarian.",
   "Gündüzleri onu uzun bir yürüyüşe çıkarın ve bahçede bile her zaman tasmasını takılı tutun. Akşamları pencereleri ve perdeleri kapatın, hafif müzik çalın ve onunla birlikte kalın. Sadece veterinerinizin tavsiyesi üzerine sakinleştirici ilaç verin.",
-  "اصطحبه في نزهة طويلة خلال النهار، وأبقِه مربوطًا طوال الوقت، حتى في الحديقة. أغلق النوافذ والستائر في المساء، وشغّل موسيقى هادئة، وابقى معه. لا تُعطه أي مهدئات إلا بناءً على نصيحة الطبيب البيطري.",
+  "اصطحبه في نزهة طويلة خلال النهار، وأبقِه مربوطًا طوال الوقت، حتى في الحديقة. أغلق النوافذ والستائر في المساء، وشغّل موسيقى هادئة، وابقَ معه. لا تُعطه أي مهدئات إلا بناءً على نصيحة الطبيب البيطري.",
   "Zabierz go na długi spacer w ciągu dnia i trzymaj go cały czas na smyczy, nawet w ogrodzie. Wieczorem zamknij okna i rolety, włącz spokojną muzykę i bądź z nim. Podawaj mu środki uspokajające tylko po konsultacji z lekarzem weterynarii.",
   "Выводите его на длительные прогулки в течение дня и всегда держите на поводке, даже в саду. Вечером закрывайте окна и жалюзи, включайте тихую музыку и оставайтесь с ним. Давайте ему успокоительные средства только по рекомендации ветеринара."
  ],
@@ -1716,7 +1716,7 @@
  ],
  "Bei Wärme nie, auch nicht kurz. Schon bei 20 Grad draußen wird es im Auto schnell lebensgefährlich. Siehst du einen Hund in einem heißen Auto, ruf die 110.": [
   "Never leave a car in hot weather, not even for a short time. Even at 20 degrees Celsius outside, it can quickly become life-threatening inside a car. If you see a dog in a hot car, call 110 (the German emergency number).",
-  "Sıcak havalarda, kısa bir süre için bile olsa, asla arabadan inmeyin. Dışarıda 20 derece bile olsa, arabanın içi hızla hayati tehlike oluşturabilir. Sıcak bir arabanın içinde bir köpek görürseniz, 110'u (Almanya acil durum numarası) arayın.",
+  "Sıcak havalarda, kısa bir süre için bile olsa, asla arabadan inmeyin. Dışarıda 20 derece bile olsa, arabanın içi hızla hayati tehlike oluşturabilir. Sıcak bir arabanın içinde köpek görürseniz, 110'u (Almanya acil durum numarası) arayın.",
   "لا تترك سيارتك أبدًا في الطقس الحار، ولو لفترة قصيرة. حتى في درجة حرارة ٢٠ درجة مئوية في الخارج، قد يصبح الوضع داخل السيارة خطيرًا للغاية. إذا رأيت كلبًا في سيارة ساخنة، فاتصل برقم ١١٠ (رقم الطوارئ الألماني).",
   "Nigdy nie zostawiaj samochodu w upale, nawet na krótko. Nawet przy 20 stopniach Celsjusza na zewnątrz, sytuacja w samochodzie może szybko stać się zagrożeniem dla życia. Jeśli zobaczysz psa w rozgrzanym samochodzie, zadzwoń pod numer 110 (niemiecki numer alarmowy).",
   "Никогда не оставляйте машину в жаркую погоду, даже на короткое время. Даже при температуре 20 градусов Цельсия внутри автомобиля может быстро стать опасно для жизни. Если вы видите собаку в раскаленной машине, позвоните по номеру 110 (немецкий номер экстренной помощи)."
@@ -2090,7 +2090,7 @@
   "Serbest dönüş mekanizması nerede?",
   "أين العجلة الحرة؟",
   "Gdzie jest wolnobieg?",
-  "Где находится свободный ход?"
+  "Где же свободный ход?"
  ],
  "Auf unserem Gelände in Haimar, einem Ortsteil von Sehnde.": [
   "On our premises in Haimar, a district of Sehnde.",
@@ -2114,11 +2114,11 @@
   "Сколько стоит трещотка?"
  ],
  "Der Freilauf ist kostenlos. Spenden sind immer willkommen.": [
-  "Free play is free. Donations are always welcome.",
-  "Ücretsiz oyun ücretsizdir. Bağışlar her zaman memnuniyetle karşılanır.",
-  "اللعب مجاني. التبرعات مرحب بها دائماً.",
-  "Darmowa gra jest darmowa. Darowizny są zawsze mile widziane.",
-  "Игра бесплатная. Пожертвования всегда приветствуются."
+  "The off-leash area is free. Donations are always welcome.",
+  "Köpeklerin tasmasız gezebileceği alan ücretsizdir. Bağışlar her zaman memnuniyetle karşılanır.",
+  "المنطقة المخصصة للكلاب بدون قيود مجانية. التبرعات مرحب بها دائماً.",
+  "Strefa bez smyczy jest bezpłatna. Darowizny są zawsze mile widziane.",
+  "Зона для выгула собак без поводка бесплатна. Пожертвования всегда приветствуются."
  ],
  "Eintritt, Freilauf Gebühr, kostenlos": [
   "Entry fee, free play fee, free",
@@ -2159,7 +2159,7 @@
   "Please call briefly if the weather is bad. These are the planned times:",
   "Hava kötü olursa lütfen kısaca arayın. Planlanan saatler şunlardır:",
   "يرجى الاتصال بنا باختصار في حال سوء الأحوال الجوية. هذه هي الأوقات المخطط لها:",
-  "W razie złej pogody prosimy o krótki kontakt telefoniczny. Oto planowane godziny:",
+  "Proszę o krótki kontakt telefoniczny w przypadku złej pogody. Oto planowane godziny:",
   "Пожалуйста, ненадолго позвоните, если погода будет плохой. Планируемое время:"
  ],
  "Regen, Schnee, Wetter, fällt aus, abgesagt, Feiertag": [
@@ -2208,7 +2208,7 @@
   "Stock market trust, stock market liability, risk, stock market security",
   "Borsa güveni, borsa yükümlülüğü, risk, borsa güvenliği",
   "الثقة في سوق الأسهم، مسؤولية سوق الأسهم، المخاطر، أمن سوق الأسهم",
-  "Zaufanie do rynku akcji, odpowiedzialność na rynku akcji, ryzyko, bezpieczeństwo na rynku akcji",
+  "Zaufanie do rynku akcji, odpowiedzialność na rynku akcji, ryzyko, papiery wartościowe na rynku akcji",
   "Доверие фондового рынка, ответственность фондового рынка, риск, ценные бумаги фондового рынка"
  ],
  "Sieht jemand meine Telefonnummer in der Nachbarschaftshilfe?": [
@@ -2264,7 +2264,7 @@
   "Since 2018. Since 2019 we have had our own premises in Haimar, and since 2021 we have also been supporting Smeura in Romania.",
   "2018'den beri. 2019'dan beri Haimar'da kendi tesislerimiz var ve 2021'den beri Romanya'daki Smeura'ya da destek veriyoruz.",
   "منذ عام 2018. ومنذ عام 2019 أصبح لدينا مقرنا الخاص في هايمار، ومنذ عام 2021 ونحن ندعم أيضًا Smeura في رومانيا.",
-  "Od 2018 roku. Od 2019 roku posiadamy własną siedzibę w Haimarze, a od 2021 roku wspieramy również firmę Smeura w Rumunii.",
+  "Od 2018 roku. Od 2019 roku posiadamy własną siedzibę w Haimarze, a od 2021 roku wspieramy również Smeurę w Rumunii.",
   "С 2018 года. С 2019 года у нас есть собственное помещение в Хаймаре, а с 2021 года мы также оказываем поддержку компании Smeura в Румынии."
  ],
  "gegründet, Gründung, Geschichte des Vereins, Jahr": [
@@ -2480,7 +2480,7 @@
  "Woofi, Roboter, Bot, KI, ChatGPT, Mensch": [
   "Woofi, robot, bot, AI, ChatGPT, human",
   "Woofi, robot, bot, yapay zeka, ChatGPT, insan",
-  "Woofi، الروبوت، الروبوت، الذكاء الاصطناعي، ChatGPT، الإنسان",
+  "ووفي، الروبوت، الروبوت، الذكاء الاصطناعي، ChatGPT، الإنسان",
   "Woofi, robot, bot, sztuczna inteligencja, ChatGPT, człowiek",
   "Woofi, робот, бот, AI, ChatGPT, человек"
  ],
@@ -2513,11 +2513,11 @@
   "Спасибо"
  ],
  "Gern! Wuff!": [
-  "Gladly! Woof!",
-  "Memnuniyetle! Hav hav!",
-  "بكل سرور! هوف!",
-  "Z przyjemnością! Hau!",
-  "С удовольствием! Гав!"
+  "Sure! Woof!",
+  "Elbette! Hav hav!",
+  "بالتأكيد! هوف!",
+  "Jasne! Hau!",
+  "Конечно! Гав!"
  ],
  "Vielen Dank, super, toll, dankeschön": [
   "Thank you so much, great, wonderful, thank you",
