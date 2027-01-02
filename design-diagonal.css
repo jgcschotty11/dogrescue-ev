@@ -290,3 +290,6 @@ html[data-design=diagonal] .ok img{border-radius:0}
 html[data-design=diagonal] .fx{clip-path:none}
 html[data-design=diagonal] .s[style*="background"] h2{color:inherit}
 html[data-design=diagonal] .top>.w:not(.two,.find) p{margin-inline:auto}
+html[data-design=diagonal] .fx.fx.fx{clip-path:none;margin-top:0}
+html[data-design=diagonal] .top.top>.w:not(.two,.find) p{margin-inline:auto!important;text-align:center}
+html[data-design=diagonal] .fx.fx+*{margin-top:0!important}
