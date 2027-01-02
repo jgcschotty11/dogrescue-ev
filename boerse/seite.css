@@ -1,4 +1,4 @@
-/* Nachbarschaftshilfe als eigene Website. Drei Designs wie auf der Website: Kräftig, Warm, Original */
+/* Nachbarschaftshilfe als eigene Website. Designs wie auf der Website: Kräftig, Warm, Original, Diagonal */
 @font-face{font-family:Ar;src:url(schrift/schrift.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 @font-face{font-family:Ar;src:url(schrift/schrift-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1EFF,U+20A0-20AB}
 @font-face{font-family:Vollkorn;src:url(schrift/vollkorn-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
@@ -11,6 +11,7 @@
 @font-face{font-family:Montserrat;src:url(schrift/montserrat-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0d0d12);--ink:light-dark(#0d0d12,#f6f6f8);--mut:light-dark(#55555f,#b4b4be);--line:light-dark(#dcdce2,#34343e);--pink:#d9105f;--nacht:#0d0d12;--link:light-dark(#b80d50,#ff8fb8);--regel:#ffd21f;--feld:light-dark(#74747f,#8b8b97);--text:Ar,system-ui,sans-serif;--titel:Ar,system-ui,sans-serif;--rund:20px;--knopf:99px}
 [data-design=warm]{color-scheme:light;--bg:#fbf7f0;--ink:#2a2b22;--mut:#5f5b4c;--line:#ddd2bf;--pink:#a23c22;--nacht:#23392c;--link:#8a3018;--regel:#f6e3bd;--text:Nunito,system-ui,sans-serif;--titel:Vollkorn,Georgia,serif;--knopf:14px}
+[data-design=diagonal]{color-scheme:light;--bg:#fff;--ink:#2b2e34;--mut:#585d65;--line:#d8dee4;--pink:#a51d4f;--nacht:#1d4a6b;--link:#951a47;--regel:#e3eef6;--text:Nunito,system-ui,sans-serif;--titel:Nunito,system-ui,sans-serif;--knopf:3px;--rund:3px}
 [data-design=original]{color-scheme:light;--bg:#fff;--ink:#2b292a;--mut:#5c5a5b;--line:#d9d9d9;--pink:#b5262c;--nacht:#2b292a;--link:#a81f27;--regel:#f3f3f3;--text:Karla,system-ui,sans-serif;--titel:Montserrat,system-ui,sans-serif;--rund:0px}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--text)}[hidden]{display:none!important}
 h1,h2,h3{font-family:var(--titel);font-weight:800;font-stretch:112%;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(1.55rem,7.4vw,4.2rem);overflow-wrap:break-word}h2{font-size:clamp(1.7rem,4vw,2.7rem)}h3{font-size:1.3rem}h1:focus,h2:focus,main:focus{outline:0}

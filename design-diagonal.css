@@ -1,0 +1,292 @@
+/* Design „Diagonal“ für Dog Rescue e.V.: weiße Seite, schräge Farbbänder, große leichte Schrift. Ändert nur das Aussehen, nie Inhalte. Farben oben unter Grundton, abgeleitet aus Rosa und Hellblau im Logo. Schrift: Nunito Sans (SIL Open Font License, liegt in schrift-warm). Erster Teil gleich aufgebaut wie design-warm.css. */
+@font-face{font-family:"Nunito W";src:url(schrift-warm/nunito-latin.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Nunito W";src:url(schrift-warm/nunito-latin-ext.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Nunito W";src:url(schrift-warm/nunito-cyrillic.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+/* Grundton */
+html[data-design=diagonal] {color-scheme:light;--bg:#fff;--ink:#2b2e34;--mut:#585d65;--line:#d8dee4;--tint:#edf4f9;--pink:#a51d4f;--night:#1d4a6b;--link:#951a47;--wald:#1d4a6b;--honig:#bfe0f2;--salbei:#dcecf6;--rose:#fbe6ee}
+html[data-design=diagonal] body{font-size:17.5px;line-height:1.6;background:var(--bg)}
+html[data-design=diagonal] body *{font-family:"Nunito W",Ar,system-ui,sans-serif!important}
+html[data-design=diagonal] body :is(h1,h2,h3,.nm,.dock .i b,.di>b,.tl b,.ab b,#menu a){font-family:"Nunito W",Ar,system-ui,sans-serif!important;font-stretch:100%!important;letter-spacing:-.012em!important}
+html[data-design=diagonal] :is(h1,h2,h3){font-weight:650;line-height:1.1}
+html[data-design=diagonal] :is(h1,h2,h3) *{font-family:"Nunito W",Ar,system-ui,sans-serif!important;font-weight:inherit;font-stretch:100%!important;letter-spacing:inherit!important;word-spacing:0!important}
+html[data-design=diagonal] :is(h1,h2,h3,.tl b,.nm){font-variant-numeric:lining-nums}
+html[data-design=diagonal] h2{font-size:clamp(1.95rem,4vw,3.1rem)}
+html[data-design=diagonal] h3{font-size:1.4rem}
+html[data-design=diagonal] a{text-underline-offset:3px}
+/* Kopf: ruhige, helle Leiste */
+html[data-design=diagonal] header{background:#fffffff7;color:var(--ink);box-shadow:0 1px 0 var(--line);margin-bottom:0}
+html[data-design=diagonal].sc header,html[data-design=diagonal] .sc header{background:#fffffff7}
+html[data-design=diagonal] header nav a{color:var(--ink);font-weight:650}
+html[data-design=diagonal] header nav a[aria-current]{border-color:var(--pink)}
+html[data-design=diagonal] header .w>.b{background:var(--pink);color:#fff}
+html[data-design=diagonal] #lgb{color:var(--ink);border-color:#7d858d}
+html[data-design=diagonal] .tag i{display:none}
+html[data-design=diagonal] .tag span{animation:none!important}
+html[data-design=diagonal] .tag,html[data-design=diagonal] .tag img{width:98px}
+html[data-design=diagonal] .tag img{margin-top:8px;filter:none}
+html[data-design=diagonal] .gp>div{background:#fff;box-shadow:0 14px 40px #1420302e}
+html[data-design=diagonal] header nav .gp>div a:hover{background:var(--tint)}
+html[data-design=diagonal] .draft button{color:var(--link)}
+/* Knöpfe */
+html[data-design=diagonal] .b{border-radius:3px;font-weight:750;background:var(--wald);color:#fff}
+html[data-design=diagonal] .b.p{background:var(--pink);color:#fff}
+html[data-design=diagonal] .b.wh{background:var(--wald);color:#fff}
+html[data-design=diagonal] .b.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+html[data-design=diagonal] :is(.night,.ok,.trip,.dke) .b.wh,html[data-design=diagonal] .dke .b{background:#fff;color:var(--wald)}
+html[data-design=diagonal] .ch{border-radius:3px;border-color:#8d969f;font-weight:650}
+html[data-design=diagonal] .ch[aria-pressed=true]{background:var(--wald);border-color:var(--wald);color:#fff}
+html[data-design=diagonal] .night .ch{border-color:#8fb0c6}
+html[data-design=diagonal] .night .ch[aria-pressed=true]{background:var(--honig);border-color:var(--honig);color:#16222c}
+/* Seitenköpfe: helle Flächen mit dunkler Schrift */
+html[data-design=diagonal] .top{background:var(--salbei)!important;color:var(--ink);padding-top:clamp(30px,6vw,72px)!important;padding-bottom:clamp(28px,5vw,60px)!important}
+html[data-design=diagonal] .top a:not(.b){color:var(--link)}
+html[data-design=diagonal] .top .fl0{color:inherit}
+html[data-design=diagonal] .top[style*="#d2400a"]{background:#e3eef6!important}
+html[data-design=diagonal] .top[style*="#1557ff"],html[data-design=diagonal] .top[style*="#6a35f0"]{background:var(--rose)!important}
+html[data-design=diagonal] .top.night{background:var(--wald)!important;color:#fff}
+html[data-design=diagonal] .top.night a:not(.b),html[data-design=diagonal] .top.night .fl0{color:#fff}
+html[data-design=diagonal] .pk{background:var(--rose)!important;color:var(--ink)}
+html[data-design=diagonal] .pk a:not(.b){color:var(--link)}
+html[data-design=diagonal] .top h1{font-size:clamp(2.2rem,4.8vw,4.2rem)!important}
+html[data-design=diagonal] .find h1,html[data-design=diagonal] .find h2,html[data-design=diagonal] .top.pk h1{font-size:clamp(2rem,3.9vw,3.4rem)!important}
+html[data-design=diagonal] .top .big{max-width:52ch}
+html[data-design=diagonal] .night{background:var(--wald)}
+html[data-design=diagonal] .fx{background:var(--tint);color:var(--ink)}
+html[data-design=diagonal] .fx span{opacity:1;color:var(--mut)}
+html[data-design=diagonal] .map,html[data-design=diagonal] .hzk{background:#123049}
+html[data-design=diagonal] .pin{background:var(--pink)}
+html[data-design=diagonal] .pin.g{background:#2f6f99}
+/* Startbild: großes Foto neben ruhigem Text */
+html[data-design=diagonal] .stage,html[data-design=diagonal] #stage{background:var(--salbei)!important;color:var(--ink)}
+html[data-design=diagonal] .stage .gn{display:none}
+html[data-design=diagonal] .stage .k{border-radius:3px!important;object-fit:cover!important;object-position:50% 24%!important;max-width:none!important;width:100%;height:100%!important;inset:0;translate:none!important;scale:none!important;animation:dk 1s ease!important}
+@keyframes dk{from{opacity:0}}
+html[data-design=diagonal] .stage h1 b{animation:none!important}
+html[data-design=diagonal] .stage h1{font-size:clamp(2.5rem,min(5vw,9svh),4.7rem)!important;line-height:1.06!important}
+html[data-design=diagonal] .stage .bd{background:#fff;color:#8a1742}
+html[data-design=diagonal] .dock{background:#fff;color:var(--ink);border-radius:3px;box-shadow:0 10px 34px #14203024}
+html[data-design=diagonal] .dock a{color:var(--link)!important}
+html[data-design=diagonal] .th button{background:var(--line);border-radius:3px}
+html[data-design=diagonal] .th button[aria-pressed=true]{border-color:var(--pink)}
+html[data-design=diagonal] .th .ps{color:var(--ink);background:none}
+@media(min-width:861px){
+html[data-design=diagonal] #stage{height:calc(100svh - var(--dr,0px) - var(--va,0px) - 76px - 124px);min-height:430px;max-height:780px}
+html[data-design=diagonal] .stage:not(#stage){height:calc(100svh - var(--dr,0px) - var(--va,0px) - 76px - 150px);min-height:420px;max-height:720px}
+html[data-design=diagonal] .pic0{inset:26px max(26px,calc((100vw - 1320px)/2 + 40px)) 26px 52%;border-radius:3px;overflow:hidden}
+html[data-design=diagonal] .stage .t{padding-top:clamp(34px,8svh,90px)!important;max-width:47%!important}
+html[data-design=diagonal] #stage .dock{margin-bottom:26px}
+html[data-design=diagonal][dir=rtl] .pic0{inset:26px 52% 26px max(26px,calc((100vw - 1320px)/2 + 40px));border-radius:3px}
+}
+@media(max-width:860px){
+html[data-design=diagonal] #stage,html[data-design=diagonal] .stage:not(#stage){height:auto;min-height:0;display:flex;flex-direction:column}
+html[data-design=diagonal] .stage .pic0{order:0!important;flex:none!important;position:relative;height:clamp(200px,31svh,380px)!important;margin:0!important;border-radius:3px;overflow:hidden;background:var(--line)}
+html[data-design=diagonal][dir=rtl] .stage .pic0{border-radius:3px}
+html[data-design=diagonal] .stage .t0{order:1}
+html[data-design=diagonal] .stage .t{padding-top:20px!important}
+html[data-design=diagonal] #stage h1{font-size:min(9.6vw,3.2rem)!important}
+html[data-design=diagonal] #stage .pic0{height:clamp(180px,calc(100svh - 580px),380px)!important}
+html[data-design=diagonal] #stage .t{padding-top:14px!important}
+html[data-design=diagonal] #stage .t1{order:2;position:static!important;padding:12px 18px 18px!important;width:100%!important}
+html[data-design=diagonal] #stage .dock{display:flex;width:100%;justify-content:space-between;align-items:center;gap:10px;background:none;box-shadow:none;border-top:1px solid #c98aa3;border-radius:3px;padding:12px 0 0;margin:0}
+html[data-design=diagonal] #stage .dock .i{line-height:1.35;font-size:.98rem}
+html[data-design=diagonal] #stage .dock .i b{font-size:1.45rem}
+html[data-design=diagonal] #stage .th{gap:6px}
+html[data-design=diagonal] #stage .th .ar,html[data-design=diagonal] #stage .th .ps{background:var(--wald);color:#fff;border-radius:3px;width:44px;height:44px}
+html[data-design=diagonal] .stage:not(#stage) .t0{padding-bottom:26px}
+}
+@media(max-width:1000px) and (max-height:500px) and (orientation:landscape){
+html[data-design=diagonal] #stage,html[data-design=diagonal] .stage:not(#stage){display:block;height:auto;min-height:0}
+html[data-design=diagonal] #stage .pic0,html[data-design=diagonal] .stage .pic0{position:absolute!important;height:auto!important;inset:0 0 0 54%!important;border-radius:3px!important}
+html[data-design=diagonal][dir=rtl] .stage .pic0{inset:0 54% 0 0!important;border-radius:3px!important}
+html[data-design=diagonal] .stage .t0,html[data-design=diagonal] #stage .t1{width:54%!important;margin:0!important;padding-inline-end:18px!important}
+html[data-design=diagonal] .stage .t{max-width:none!important;padding-top:18px!important}
+html[data-design=diagonal] #stage h1{font-size:2.1rem!important}
+html[data-design=diagonal] .stage .r{margin-top:12px}
+html[data-design=diagonal] #stage .dock{background:none;box-shadow:none;padding:12px 0}
+html[data-design=diagonal] #stage .th :is(.ar,.ps){background:var(--wald);color:#fff}
+html[data-design=diagonal] .tag,html[data-design=diagonal] .tag img{width:84px}
+}
+/* Drei Wege */
+html[data-design=diagonal] .rt{gap:0;background:var(--bg)}
+html[data-design=diagonal] .rt a{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line);border-inline-start:1px solid var(--line)}
+html[data-design=diagonal] .rt a:first-child{border-inline-start:0}
+html[data-design=diagonal] .rt a:hover{filter:none;background:var(--tint)}
+html[data-design=diagonal] .rt h2{color:var(--link)}
+/* Unterseiten-Leiste */
+html[data-design=diagonal] .sub{background:var(--bg);border-bottom:1px solid var(--line)}
+html[data-design=diagonal] .sub a{border-radius:3px}
+html[data-design=diagonal] .sub a[aria-current]{background:var(--tint);color:var(--link)}
+/* Hundekarten: Foto mit Text darunter, ohne Kasten */
+html[data-design=diagonal] .dog{background:none;border-radius:3px;overflow:visible}
+html[data-design=diagonal] .dog .im{border-radius:3px;background:#cfe3ee}
+html[data-design=diagonal] .dog .im,html[data-design=diagonal] .grid .dog .im{aspect-ratio:1}
+html[data-design=diagonal] .dog .ph{transition:transform .8s ease}
+html[data-design=diagonal] .dog:hover .ph{transform:scale(1.035)}
+html[data-design=diagonal] .dog .nf,html[data-design=diagonal] .grid .dog .nf{padding:14px 4px 18px}
+html[data-design=diagonal] .dog .nm{font-size:1.75rem;margin-top:6px;font-weight:650}
+html[data-design=diagonal] .kt{font-weight:500}
+html[data-design=diagonal] .cs i{border-color:#a9b2ba}
+html[data-design=diagonal] .fav{border-radius:3px;box-shadow:none;background:#fffffff2}
+html[data-design=diagonal] .fav svg{stroke:var(--pink)}
+html[data-design=diagonal] .fav[aria-pressed=true] svg{fill:var(--pink)}
+html[data-design=diagonal] .zm{border-radius:3px;background:#1d4a6bd9}
+html[data-design=diagonal] .zm:hover{background:var(--pink)}
+html[data-design=diagonal] .bd{border-radius:3px;background:var(--rose);color:#8a1742;padding:3px 10px}
+html[data-design=diagonal] .bd.ok{background:var(--salbei);color:#1d4a6b}
+html[data-design=diagonal] .bd.un{background:#e3eef6;color:#23435c}
+html[data-design=diagonal] .bd.re{background:var(--honig);color:#2b2e34}
+html[data-design=diagonal] .lab,html[data-design=diagonal] .lab.x{border-radius:3px;background:#e3eef6;color:#23435c}
+html[data-design=diagonal] .lab.x{background:var(--pink);color:#fff}
+/* Wischkarten */
+html[data-design=diagonal] .dc .bg{background:#cfe3ee!important}
+html[data-design=diagonal] .dc em{display:none}
+html[data-design=diagonal] .dc,html[data-design=diagonal] .dc .bg,html[data-design=diagonal] .dke{border-radius:3px}
+html[data-design=diagonal] .dc>.ph{border-radius:3px;height:calc(100% - 150px)}
+html[data-design=diagonal] .di{border-radius:3px;background:#fff}
+html[data-design=diagonal] .dkb button{border-radius:3px}
+html[data-design=diagonal] .dks{background:var(--tint)}
+/* Moshus Reise */
+html[data-design=diagonal] .trip{background:#173a54}
+html[data-design=diagonal] .wash{background:#24567a!important}
+/* Flächen und Kacheln */
+html[data-design=diagonal] .ok:not(.bd){background:var(--wald)!important}
+html[data-design=diagonal] .ok img{border-radius:3px}
+html[data-design=diagonal] .wg a,html[data-design=diagonal] .fw>div{background:var(--tint);color:var(--ink)!important;border-radius:3px}
+html[data-design=diagonal] .wg a:nth-child(3n+1),html[data-design=diagonal] .fw>div:nth-child(1){background:var(--rose)}
+html[data-design=diagonal] .wg a:nth-child(3n+2){background:var(--salbei)}
+html[data-design=diagonal] .wg a:nth-child(3n),html[data-design=diagonal] .fw>div:nth-child(2){background:#e3eef6}
+html[data-design=diagonal] .wg b{color:var(--link)}
+html[data-design=diagonal] .fg>div{border-color:var(--honig)}
+html[data-design=diagonal] .pz>div{background:var(--salbei);color:var(--ink);border-radius:3px}
+html[data-design=diagonal] .pz>div+div{background:#e3eef6;color:var(--ink)}
+html[data-design=diagonal] .ask,html[data-design=diagonal] .cmp{border-radius:3px}
+html[data-design=diagonal] .give{border-radius:3px;background:#fff}
+html[data-design=diagonal] .give .ch[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}
+html[data-design=diagonal] .tl b,html[data-design=diagonal] .ab b{font-weight:600;color:var(--pink)}
+html[data-design=diagonal] .st{border-radius:3px}
+html[data-design=diagonal] .st div{background:linear-gradient(transparent,#0e1c28f0 62%)}
+html[data-design=diagonal] .st .pl{background:var(--pink)}
+html[data-design=diagonal] .pic,html[data-design=diagonal] figure img,html[data-design=diagonal] .gal img{border-radius:3px}
+html[data-design=diagonal] .pic[style*="#d9105f"]{background:var(--rose)!important;color:var(--ink)!important}
+html[data-design=diagonal] input,html[data-design=diagonal] select,html[data-design=diagonal] textarea,html[data-design=diagonal] .qb input,html[data-design=diagonal] #gq,html[data-design=diagonal] #wu,html[data-design=diagonal] #bq{border-radius:3px}
+html[data-design=diagonal] .hzt b{color:#bfe0f2}
+html[data-design=diagonal] .hz svg{fill:#d23a6f}
+html[data-design=diagonal] .hz[aria-pressed=true] b{color:#951a47}
+/* Fuß, Leiste unten, Menü */
+html[data-design=diagonal] footer{background:var(--wald)}
+html[data-design=diagonal] #bar{background:#fff;color:var(--ink);box-shadow:0 6px 26px #14203038;border-radius:3px}
+html[data-design=diagonal] #bar :is(a,button){color:#4a4e55;border-radius:3px}
+html[data-design=diagonal] #bar [aria-current]{background:var(--wald);color:#fff}
+html[data-design=diagonal] #menu{background:var(--wald)}
+html[data-design=diagonal] #menu a{font-weight:600}
+html[data-design=diagonal] .ruh{border-radius:3px}
+html[data-design=diagonal] .lds{background:var(--salbei)}
+html[data-design=diagonal] .lds i{background:var(--wald)}
+html[data-design=diagonal] .sich{border:2px solid var(--wald);border-radius:3px;background:#fff}
+html[data-design=diagonal] .regel{background:#e3eef6;color:var(--ink);border-radius:3px}
+
+/* ===== Eigenheiten von Diagonal: schräge Farbbänder, Linien über und unter dem aktiven Menüpunkt, Kernsatz im umgekehrten Kasten ===== */
+html[data-design=diagonal]{--sk:clamp(22px,4.4vw,68px);--band:polygon(0 var(--sk),100% 0,100% calc(100% - var(--sk)),0 100%)}
+html[data-design=diagonal] body :is(h1,h2,h3,.nm,.dock .i b,.di>b,.tl b,.ab b,#menu a){letter-spacing:-.005em!important}
+html[data-design=diagonal] :is(h1,h2){font-weight:400;line-height:1.14}
+html[data-design=diagonal] h3{font-weight:650}
+html[data-design=diagonal] h2{font-size:clamp(1.9rem,3.5vw,2.9rem)}
+html[data-design=diagonal] .s:not(.night,.pk,.ok) h2{color:var(--pink)}
+html[data-design=diagonal] .s.night h2{color:#fff}
+/* Kopf */
+html[data-design=diagonal] header{box-shadow:none}
+html[data-design=diagonal] header.sc,html[data-design=diagonal].sc header{box-shadow:0 1px 0 var(--line)}
+html[data-design=diagonal] header nav .gp>a{text-transform:uppercase;font-size:.94rem;font-weight:500;letter-spacing:.03em;color:#4a4e55;border:0!important;padding:9px 12px!important;height:auto!important;line-height:1.3;box-shadow:none;position:relative}
+html[data-design=diagonal] header nav .gp>a::before,html[data-design=diagonal] header nav .gp>a::after{content:"";position:absolute;inset-inline:0;height:3px;background:var(--pink);scale:0 1;transition:scale .25s}
+html[data-design=diagonal] header nav .gp>a::before{top:0}html[data-design=diagonal] header nav .gp>a::after{bottom:0;display:block!important}
+html[data-design=diagonal] header nav .gp>a[aria-current]{color:var(--pink);font-weight:650}
+html[data-design=diagonal] header nav .gp>a:is([aria-current],:hover)::before,html[data-design=diagonal] header nav .gp>a:is([aria-current],:hover)::after{scale:1 1}
+/* Farbbänder */
+html[data-design=diagonal] :is(.top,.s.night,.s.pk,.s.tint,.s.ok,.fx,.trip){clip-path:var(--band)}
+html[data-design=diagonal] :is(.s.night,.s.pk,.s.tint,.s.ok){padding-top:calc(clamp(46px,6vw,84px) + var(--sk))!important;padding-bottom:calc(clamp(46px,6vw,84px) + var(--sk))!important}
+html[data-design=diagonal] :is(.top,.s.night,.s.pk,.s.tint,.s.ok,.fx,.trip)+:is(.s.night,.s.pk,.s.tint,.s.ok,.fx,.trip),html[data-design=diagonal] #stage+.s.night{margin-top:calc(var(--sk)*-1)}
+html[data-design=diagonal] .pk{background:var(--pink)!important;color:#fff}
+html[data-design=diagonal] .s.pk>.w :is(h2,.big,p):not(.give *){color:#fff}
+html[data-design=diagonal] .pk a:not(.b):not(.give *){color:#fff}
+html[data-design=diagonal] .s.pk>.w>div>.r>.b{background:#fff;color:var(--pink)}
+html[data-design=diagonal] .top,html[data-design=diagonal] .top[style]{background:var(--pink)!important;color:#fff;padding-top:calc(clamp(30px,4.4vw,60px) + var(--sk))!important;padding-bottom:calc(clamp(30px,4.4vw,60px) + var(--sk))!important}
+html[data-design=diagonal] .top.night,html[data-design=diagonal] .top[style*="#1557ff"],html[data-design=diagonal] .top[style*="#00708a"],html[data-design=diagonal] .top[style*="#08785a"]{background:var(--wald)!important}
+html[data-design=diagonal] .top a:not(.b){color:#fff}
+html[data-design=diagonal] .top .b.wh,html[data-design=diagonal] .top .b:not(.o,.p){background:#fff;color:var(--ink)}
+html[data-design=diagonal] .top .b.p{background:#fff;color:var(--pink)}
+html[data-design=diagonal] .top>.w:not(.two,.find,.hd){text-align:center}
+html[data-design=diagonal] .top>.w:not(.two,.find) .big{margin-inline:auto}
+html[data-design=diagonal] .top>.w:not(.two,.find) .r{justify-content:center}
+/* Startbild */
+html[data-design=diagonal] .stage,html[data-design=diagonal] #stage{background:var(--pink)!important;color:#fff;clip-path:var(--band)}
+html[data-design=diagonal] .stage h1{font-weight:400!important}
+html[data-design=diagonal] .stage h1 :is(br~span,span:last-of-type){background:#fff;color:var(--pink);padding-inline:.17em;margin-inline:-.13em}
+html[data-design=diagonal] .stage h1 span:not(br~span):last-of-type{margin-inline-start:0}
+html[data-design=diagonal] .stage h1 br~span *{color:inherit}
+html[data-design=diagonal] .stage .b.wh{background:#fff;color:var(--pink)}
+html[data-design=diagonal] .stage .bd{background:#fff}
+html[data-design=diagonal] .dock{box-shadow:none}
+@media(min-width:861px){
+html[data-design=diagonal] #stage{height:calc(100svh - var(--dr,0px) - var(--va,0px) - 76px - 104px);min-height:500px;max-height:800px}
+html[data-design=diagonal] .stage:not(#stage){min-height:500px}
+html[data-design=diagonal] .pic0{inset:0 0 0 50%!important;border-radius:0!important;clip-path:polygon(16% 0,100% 0,100% 100%,0 100%)}
+html[data-design=diagonal][dir=rtl] .pic0{inset:0 50% 0 0!important;clip-path:polygon(0 0,84% 0,100% 100%,0 100%)}
+html[data-design=diagonal] .stage .t{padding-top:calc(var(--sk) + clamp(18px,5svh,56px))!important}
+html[data-design=diagonal] #stage .dock{margin-bottom:calc(var(--sk) + 6px);max-width:640px}
+html[data-design=diagonal] .stage h1{font-size:clamp(2.5rem,min(4.7vw,8.6svh),4.5rem)!important;line-height:1.2!important}
+}
+@media(max-width:860px){
+html[data-design=diagonal] .stage .pic0{border-radius:0!important;background:none!important}
+html[data-design=diagonal] #stage .pic0{height:clamp(190px,calc(100svh - 560px),400px)!important}
+html[data-design=diagonal] .stage .t{text-align:center;padding-top:20px!important}
+html[data-design=diagonal] .stage .t .r{justify-content:center}
+html[data-design=diagonal] #stage h1{line-height:1.24!important}
+html[data-design=diagonal] #stage .t1{padding-bottom:calc(var(--sk) + 14px)!important}
+html[data-design=diagonal] #stage .dock{color:#fff;border-color:#ffffff59}
+html[data-design=diagonal] #stage .dock a{color:#fff!important}
+html[data-design=diagonal] #stage .th :is(.ar,.ps){background:#fff!important;color:var(--pink)!important}
+html[data-design=diagonal] .stage:not(#stage) .t0{padding-bottom:calc(var(--sk) + 24px)!important}
+}
+@media(max-width:1000px) and (max-height:500px) and (orientation:landscape){
+html[data-design=diagonal] .stage .pic0{clip-path:polygon(16% 0,100% 0,100% 100%,0 100%);border-radius:0!important}
+html[data-design=diagonal] .stage .t{text-align:start;padding-top:calc(var(--sk) + 8px)!important}
+html[data-design=diagonal] .stage .t .r{justify-content:start}
+html[data-design=diagonal] #stage .dock{color:#fff}html[data-design=diagonal] #stage .dock a{color:#fff!important}
+html[data-design=diagonal] #stage .t1{padding-bottom:calc(var(--sk) + 8px)!important}
+}
+/* Drei Wege: ruhig, mittig, Linie oben und unten */
+html[data-design=diagonal] .rt{background:var(--bg);gap:clamp(8px,3vw,48px);padding-inline:clamp(10px,4vw,60px)}
+html[data-design=diagonal] .rt a{border:0;text-align:center;background:none;position:relative;padding-inline:8px}
+html[data-design=diagonal] .rt h2{font-weight:600;color:var(--link)!important}
+html[data-design=diagonal] .rt a::before,html[data-design=diagonal] .rt a::after{content:"";position:absolute;inset-inline:0;height:3px;background:var(--pink);scale:0 1;transition:scale .3s}
+html[data-design=diagonal] .rt a::before{top:6px}html[data-design=diagonal] .rt a::after{bottom:6px}
+html[data-design=diagonal] .rt a:hover{background:none}
+html[data-design=diagonal] .rt a:is(:hover,:focus-visible)::before,html[data-design=diagonal] .rt a:is(:hover,:focus-visible)::after{scale:1 1}
+/* Leiste der Unterseiten */
+html[data-design=diagonal] .sub{background:#fff;border:0}
+html[data-design=diagonal] .sub .w{justify-content:safe center}
+html[data-design=diagonal] .sub a{border-radius:0;border-block:3px solid transparent}
+html[data-design=diagonal] .sub a[aria-current]{background:none;color:var(--pink);border-color:var(--pink)}
+/* Karten: Foto unten schräg */
+html[data-design=diagonal] .dog .im{border-radius:0;clip-path:polygon(0 0,100% 0,100% 90%,0 100%)}
+html[data-design=diagonal] .dog .nm{font-weight:500}
+html[data-design=diagonal] .dc,html[data-design=diagonal] .dc .bg,html[data-design=diagonal] .dke{border-radius:3px}
+html[data-design=diagonal] .dc>.ph{border-radius:3px 3px 0 0}
+html[data-design=diagonal] .b{border-radius:3px;font-weight:700}
+html[data-design=diagonal] .b.o{box-shadow:inset 0 0 0 2px currentColor}
+html[data-design=diagonal] .st,html[data-design=diagonal] .wg a,html[data-design=diagonal] .fw>div,html[data-design=diagonal] .pz>div{border-radius:0}
+html[data-design=diagonal] footer{background:#fff;color:var(--ink);border-top:3px solid var(--pink)}
+html[data-design=diagonal] footer :is(a,h2,p){color:var(--ink)!important}
+html[data-design=diagonal] footer .ruh{color:var(--ink);border-color:#7d858d}
+@media(max-width:860px){html[data-design=diagonal] footer{padding-bottom:110px}}
+@media(prefers-reduced-motion:reduce){html[data-design=diagonal] :is(nav .gp>a,.rt a):is(::before,::after){transition:none}}
+html[data-design=diagonal] :is(.ok:not(.bd),.trip) :is(h1,h2){color:#fff!important}
+html[data-design=diagonal] .top .give .b:not(.o,.p){background:var(--wald);color:#fff}
+html[data-design=diagonal] .top .give .b.p{background:var(--pink);color:#fff}
+html[data-design=diagonal] .top .give a:not(.b){color:var(--link)}
+html[data-design=diagonal] .ok:not(.bd){padding-top:var(--sk)}
+html[data-design=diagonal] .ok img{border-radius:0}
+@media(max-width:860px){html[data-design=diagonal] #stage .pic0{height:clamp(170px,calc(100svh - 628px),400px)!important}html[data-design=diagonal] .rt h2{font-size:1rem}html[data-design=diagonal] .rt a{padding-block:16px}}
+html[data-design=diagonal] .fx{clip-path:none}
+html[data-design=diagonal] .s[style*="background"] h2{color:inherit}
+html[data-design=diagonal] .top>.w:not(.two,.find) p{margin-inline:auto}
